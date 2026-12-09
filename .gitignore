@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Quarto
+/.quarto/
+/_site/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
+
+# Local editor settings
+/.vscode/
