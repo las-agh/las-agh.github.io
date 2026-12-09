@@ -4,6 +4,8 @@
 # Quarto
 /.quarto/
 /_site/
+/_freeze/
+# Katalog docs/ jest wersjonowany na potrzeby GitHub Pages.
 
 # R
 .Rhistory
@@ -27,4 +29,5 @@ __pycache__/
 
 # Local editor settings
 /.vscode/
+/.positron/
 **/*.quarto_ipynb

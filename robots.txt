@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://las-agh.github.io/sitemap.xml

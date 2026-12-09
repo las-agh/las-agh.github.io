@@ -1,32 +1,49 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - en/index.qmd
+  resources:
+    - assets/fonts/
+    - assets/images/
+    - "!assets/**/.gitkeep"
 
 website:
-  title: "Laboratorium Analityki Społecznej"
+  title: "laboratorium analityki społecznej"
   site-url: "https://las-agh.github.io"
-  description: "Laboratorium Analityki Społecznej - Social Analytics Lab, Wydział Humanistyczny AGH."
-  search: true
-  open-graph: true
-
-  navbar:
-    left:
-      - href: index.qmd
-        text: Strona główna
-      - href: about.qmd
-        text: O nas
-      - href: members.qmd
-        text: Zespół
-      - href: contact.qmd
-        text: Kontakt
-
-  page-footer:
-    center: "Laboratorium Analityki Społecznej | WH AGH"
+  description: "grupa badawcza wydziału humanistycznego agh zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych."
+  favicon: assets/images/placeholders/favicon-placeholder.svg
+  search: false
+  open-graph:
+    locale: pl_PL
+  llms-txt: true
 
 format:
   html:
-    theme: cosmo
-    css: styles.css
-    toc: false
+    # Minimalny zestaw funkcji Quarto z motywem potrzebnym do spisu treści.
+    theme: default
+    minimal: true
+    fig-responsive: true
+    css: assets/css/styles.css
+    template-partials:
+      - /_includes/title-block.html
+      - /_includes/toc.html
+    canonical-url: true
+    page-layout: article
+    grid:
+      body-width: 760px
+      sidebar-width: 112px
+      margin-width: 220px
+      gutter-width: 32px
+    toc: true
+    toc-location: right-body
+    toc-depth: 2
 
 lang: pl
+language-switch-label: "wybór języka"
+language:
+  skip-to-content: "przejdź do treści głównej"
+  toc-title-website: "spis treści"
+search: false
+image: false

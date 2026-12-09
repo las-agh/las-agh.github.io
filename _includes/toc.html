@@ -1,0 +1,14 @@
+<nav id="$idprefix$TOC" role="doc-toc" aria-label="$toc-title$">
+  $table-of-contents$
+  <div class="language-switch" role="group" aria-label="$language-switch-label$">
+    $if(english)$
+      <a href="/" hreflang="pl" lang="pl" aria-label="polski">pl</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="true">en</span>
+    $else$
+      <span aria-current="true">pl</span>
+      <span aria-hidden="true">/</span>
+      <a href="/en/" hreflang="en" lang="en" aria-label="english">en</a>
+    $endif$
+  </div>
+</nav>

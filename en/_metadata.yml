@@ -1,0 +1,12 @@
+lang: en
+english: true
+language-switch-label: "language selection"
+language:
+  skip-to-content: "skip to main content"
+  toc-title-website: "table of contents"
+open-graph:
+  site-name: "social analytics lab"
+  locale: en_US
+format:
+  html:
+    title-prefix: "social analytics lab"
