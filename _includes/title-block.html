@@ -1,5 +1,60 @@
 <header class="site-logo quarto-title-block" id="top" tabindex="-1">
   <h1 class="title">
-    <img src="/assets/images/logo/logo.svg" alt="$title$">
+    $if(english)$
+    <img src="/assets/images/logo/03-pieczec-zaawansowana/Manrope/EN/pieczec-zaawansowana--Manrope--EN-sal--litery-male--sygnet-z-nazwa-po-prawej--nazwa-mala.svg" alt="$title$">
+    $else$
+    <img src="/assets/images/logo/03-pieczec-zaawansowana/Manrope/PL/pieczec-zaawansowana--Manrope--PL-las--litery-male--sygnet-z-nazwa-po-prawej--nazwa-mala.svg" alt="$title$">
+    $endif$
   </h1>
 </header>
+
+<fieldset id="brand-preview" hidden aria-describedby="brand-preview-note">
+  $if(english)$
+  <legend>logo and font preview for the team</legend>
+  <p id="brand-preview-note">try different combinations below. this panel will be removed once the team chooses a logo.</p>
+  $else$
+  <legend>podgląd logo i&nbsp;fontów dla zespołu</legend>
+  <p id="brand-preview-note">wypróbuj różne połączenia. panel zniknie po wyborze logo przez zespół.</p>
+  $endif$
+  <div class="brand-preview-options">
+    <label>
+      logo
+      <select name="logo">
+        <option value="01-akronim-1">$if(english)$letters 1$else$litery 1$endif$</option>
+        <option value="02-akronim-2">$if(english)$letters 2$else$litery 2$endif$</option>
+        <option value="03-pieczec-zaawansowana" data-quicksand selected>$if(english)$seal 1$else$pieczęć 1$endif$</option>
+        <option value="04-pieczec-prosta" data-quicksand>$if(english)$seal 2$else$pieczęć 2$endif$</option>
+      </select>
+    </label>
+    <label>
+      $if(english)$logo layout$else$układ logo$endif$
+      <select name="layout">
+        <option value="full">$if(english)$symbol with name$else$sygnet z&nbsp;nazwą$endif$</option>
+        <option value="symbol">$if(english)$symbol only$else$sam sygnet$endif$</option>
+      </select>
+    </label>
+    <label>
+      $if(english)$letter case$else$wielkość liter$endif$
+      <select name="lettering">
+        <option value="upper">$if(english)$uppercase$else$wielkie$endif$</option>
+        <option value="lower" selected>$if(english)$lowercase$else$małe$endif$</option>
+      </select>
+    </label>
+    <label>
+      $if(english)$logo and heading font$else$font logo i&nbsp;nagłówków$endif$
+      <select name="heading">
+        <option value="Manrope">manrope</option>
+        <option value="Quicksand">quicksand</option>
+      </select>
+    </label>
+    <label>
+      $if(english)$body font$else$font tekstu$endif$
+      <select name="body">
+        <option value="Manrope">manrope</option>
+        <option value="Quicksand">quicksand</option>
+        <option value="JetBrains Mono" selected>jetbrains mono</option>
+      </select>
+    </label>
+  </div>
+</fieldset>
+<script src="/assets/js/brand-preview.js"></script>

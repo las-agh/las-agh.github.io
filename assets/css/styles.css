@@ -18,14 +18,20 @@
   --gutter: clamp(1rem, 3vw, 2rem);
   --section-gap: clamp(2.5rem, 6vw, 5rem);
   --logo-width: 22rem;
-  --portrait-width: 7rem;
-  --portrait-height: 8.75rem;
+  --portrait-width: clamp(11rem, 27vw, 14rem);
 }
 
 @font-face {
   font-family: "Manrope";
   src: url("../fonts/Manrope.ttf") format("truetype");
   font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Quicksand";
+  src: url("../fonts/Quicksand.ttf") format("truetype");
+  font-weight: 300 700;
   font-display: swap;
 }
 
@@ -83,6 +89,70 @@ a:focus-visible, #top:focus-visible {
   display: block;
   width: min(100%, var(--logo-width));
   height: auto;
+}
+
+.site-logo img.logo-symbol {
+  width: auto;
+  max-width: 100%;
+  max-height: 8rem;
+}
+
+/* Tymczasowy podgląd logo i typografii */
+:root[data-preview-heading="Quicksand"] { --font-heading: "Quicksand", system-ui, sans-serif; }
+:root[data-preview-body="Manrope"] { --font-text: "Manrope", system-ui, sans-serif; }
+:root[data-preview-body="Quicksand"] { --font-text: "Quicksand", system-ui, sans-serif; }
+
+#brand-preview {
+  min-width: 0;
+  margin: 0 0 1.5rem;
+  padding: .8rem 1rem 1rem;
+  border: 1px solid var(--pine);
+  border-radius: .5rem;
+  background: var(--lichen);
+  color: var(--forest);
+  font-size: .875rem;
+}
+
+#brand-preview legend {
+  float: none;
+  width: auto;
+  margin: 0;
+  padding-inline: .4rem;
+  font: 700 1rem/1.3 var(--font-heading);
+}
+
+#brand-preview-note {
+  margin: 0 0 .85rem;
+  color: var(--muted);
+}
+
+.brand-preview-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .75rem;
+}
+
+.brand-preview-options label {
+  display: grid;
+  gap: .25rem;
+  min-width: 0;
+  font-weight: 700;
+}
+
+.brand-preview-options select {
+  width: 100%;
+  padding: .4rem;
+  border: 1px solid var(--pine);
+  border-radius: .25rem;
+  background: var(--background);
+  color: var(--forest);
+  font: inherit;
+  font-weight: 400;
+}
+
+.brand-preview-options select:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
 }
 
 #top { scroll-margin-top: 2rem; }
@@ -169,15 +239,17 @@ section.page-section {
   border-top: 1px solid var(--sage);
 }
 
-#TOC .language-switch a, #TOC-body .language-switch a {
+:is(#TOC, #TOC-body) .language-switch a {
   color: var(--pine);
   padding: .2rem .25rem;
-  text-decoration: underline;
+  font-weight: 400;
+  text-decoration: none;
 }
 
-.language-switch [aria-current] {
+:is(#TOC, #TOC-body) .language-switch a[aria-current="page"] {
   color: var(--forest);
   font-weight: 700;
+  text-decoration: underline;
 }
 
 /* Profile zespołu */
@@ -190,18 +262,26 @@ section.page-section {
 }
 
 .profile:last-child { border-bottom: 0; }
+.profile > p { margin: 0; }
 
 .profile-photo {
   display: block;
   width: var(--portrait-width);
-  height: var(--portrait-height);
   max-width: 100%;
-  object-fit: cover;
+  height: auto;
+  aspect-ratio: 1500 / 2247;
+  object-fit: contain;
 }
 
+.profile-details {
+  align-self: end;
+  overflow-wrap: anywhere;
+}
+
+.profile-bio { grid-column: 1 / -1; }
 .profile h3 { margin: 0 0 .45rem; }
 .profile h3 + p { color: var(--muted); }
-.profile p:last-child { margin-bottom: 0; }
+.profile :is(.profile-details, .profile-bio) > :last-child { margin-bottom: 0; }
 
 /* Powrót na początek strony */
 .quarto-margin-footer {

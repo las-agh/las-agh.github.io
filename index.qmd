@@ -3,8 +3,10 @@ title: "laboratorium analityki społecznej"
 description: "laboratorium analityki społecznej agh prowadzi badania społeczne z wykorzystaniem sondaży, statystyki i metod obliczeniowych."
 include-in-header:
   text: |
+    <meta name="robots" content="noindex, nofollow, noimageindex, nosnippet">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://las-agh.github.io/">
+    <link rel="canonical" href="https://las-agh.github.io/">
     <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">
     <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
     <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
@@ -50,51 +52,59 @@ laboratorium działa w katedrze studiów nad społeczeństwem i technologią n
 
 [tomaslyk@agh.edu.pl](mailto:tomaslyk@agh.edu.pl)
 
-lorem ipsum dolor sit amet, consectetur adipiscing elit. proin id urna scelerisque, accumsan purus in, condimentum erat. suspendisse ante turpis, pharetra a dolor sit amet, interdum rhoncus felis. pellentesque feugiat nisl in nibh hendrerit elementum. proin varius nulla eget dui aliquet, sit amet molestie ante congue. suspendisse congue elit a ullamcorper luctus. in aliquet scelerisque aliquam. praesent eget leo facilisis, aliquet nunc vitae, posuere felis. duis quis libero a est sagittis volutpat. integer ornare ligula sed molestie tempor. in purus est, viverra ut lacinia eget, rhoncus vel mauris. nullam convallis dolor egestas enim vestibulum faucibus.
-
 [profil agh](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/tomaslyk) · [orcid](https://orcid.org/0000-0001-9901-5859)
+:::
+
+::: {.profile-bio}
+lorem ipsum dolor sit amet, consectetur adipiscing elit. proin id urna scelerisque, accumsan purus in, condimentum erat. suspendisse ante turpis, pharetra a dolor sit amet, interdum rhoncus felis. pellentesque feugiat nisl in nibh hendrerit elementum. proin varius nulla eget dui aliquet, sit amet molestie ante congue. suspendisse congue elit a ullamcorper luctus. in aliquet scelerisque aliquam. praesent eget leo facilisis, aliquet nunc vitae, posuere felis. duis quis libero a est sagittis volutpat. integer ornare ligula sed molestie tempor. in purus est, viverra ut lacinia eget, rhoncus vel mauris. nullam convallis dolor egestas enim vestibulum faucibus.
 :::
 ::::
 
 :::: {.profile}
-![](assets/images/placeholders/portrait-placeholder.svg){.profile-photo fig-alt="miejsce na portret"}
+![](assets/images/members/dszklarczyk.png){.profile-photo fig-alt="portret dariusza szklarczyka"}
 
 ::: {.profile-details}
 ### dr dariusz szklarczyk
 
 [dszklarczyk@agh.edu.pl](mailto:dszklarczyk@agh.edu.pl)
 
-lorem ipsum dolor sit amet, consectetur adipiscing elit. proin id urna scelerisque, accumsan purus in, condimentum erat. suspendisse ante turpis, pharetra a dolor sit amet, interdum rhoncus felis. pellentesque feugiat nisl in nibh hendrerit elementum. proin varius nulla eget dui aliquet, sit amet molestie ante congue. suspendisse congue elit a ullamcorper luctus. in aliquet scelerisque aliquam. praesent eget leo facilisis, aliquet nunc vitae, posuere felis. duis quis libero a est sagittis volutpat. integer ornare ligula sed molestie tempor. in purus est, viverra ut lacinia eget, rhoncus vel mauris. nullam convallis dolor egestas enim vestibulum faucibus.
-
 [profil agh](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/dszklarczyk) · [orcid](https://orcid.org/0000-0001-8859-9932)
+:::
+
+::: {.profile-bio}
+lorem ipsum dolor sit amet, consectetur adipiscing elit. proin id urna scelerisque, accumsan purus in, condimentum erat. suspendisse ante turpis, pharetra a dolor sit amet, interdum rhoncus felis. pellentesque feugiat nisl in nibh hendrerit elementum. proin varius nulla eget dui aliquet, sit amet molestie ante congue. suspendisse congue elit a ullamcorper luctus. in aliquet scelerisque aliquam. praesent eget leo facilisis, aliquet nunc vitae, posuere felis. duis quis libero a est sagittis volutpat. integer ornare ligula sed molestie tempor. in purus est, viverra ut lacinia eget, rhoncus vel mauris. nullam convallis dolor egestas enim vestibulum faucibus.
 :::
 ::::
 
 :::: {.profile}
-![](assets/images/placeholders/portrait-placeholder.svg){.profile-photo fig-alt="miejsce na portret"}
+![](assets/images/members/amichalska-sabal.png){.profile-photo fig-alt="portret antoniny michalskiej-sabal"}
 
 ::: {.profile-details}
 ### mgr antonina michalska-sabal
 
 [michalskasabal@agh.edu.pl](mailto:michalskasabal@agh.edu.pl)
 
-doktorantka szkoły doktorskiej agh, socjolożka i badaczka społeczna. jej zainteresowania badawcze koncentrują się wokół problematyki rynku pracy, jego przemian i uwarunkowań społeczno-ekonomicznych, nowych technologii w kontekście zawodowym, a także polityk publicznych w obszarze pracy i edukacji dorosłych. entuzjastka badań sondażowych, analizy danych zastanych, statystyki publicznej oraz mieszanych metod badawczych. lubi poszukiwać i wykorzystywać niestandardowe źródła danych w badaniach społecznych. interesuje ją m.in. łączenie metod i narzędzi analityki biznesowej z warsztatem badacza społecznego. posiada wieloletnie doświadczenie biznesowe w obszarze analizy i zarządzania danymi oraz automatyzacji procesów. jej kompetencje obejmują statystyczną analizę danych, ich przetwarzanie i wizualizację, automatyzację raportowania oraz wykorzystanie sztucznej inteligencji w pracy analitycznej. ma również doświadczenie w zwinnym zarządzaniu projektami, doradztwie oraz dydaktyce osób dorosłych. zainteresowania naukowe skutecznie konkurują z jej zamiłowaniem do perkusji, jazzu, spotkań z przyjaciółmi i leśnych wędrówek. w lesie czuje się dobrze!
-
 [lista doktorantów wydziału humanistycznego agh](https://wh.agh.edu.pl/wydzial/doktoranci)
+:::
+
+::: {.profile-bio}
+doktorantka szkoły doktorskiej agh, socjolożka i badaczka społeczna. jej zainteresowania badawcze koncentrują się wokół problematyki rynku pracy, jego przemian i uwarunkowań społeczno-ekonomicznych, nowych technologii w kontekście zawodowym, a także polityk publicznych w obszarze pracy i edukacji dorosłych. entuzjastka badań sondażowych, analizy danych zastanych, statystyki publicznej oraz mieszanych metod badawczych. lubi poszukiwać i wykorzystywać niestandardowe źródła danych w badaniach społecznych. interesuje ją m.in. łączenie metod i narzędzi analityki biznesowej z warsztatem badacza społecznego. posiada wieloletnie doświadczenie biznesowe w obszarze analizy i zarządzania danymi oraz automatyzacji procesów. jej kompetencje obejmują statystyczną analizę danych, ich przetwarzanie i wizualizację, automatyzację raportowania oraz wykorzystanie sztucznej inteligencji w pracy analitycznej. ma również doświadczenie w zwinnym zarządzaniu projektami, doradztwie oraz dydaktyce osób dorosłych. zainteresowania naukowe skutecznie konkurują z jej zamiłowaniem do perkusji, jazzu, spotkań z przyjaciółmi i leśnych wędrówek. w lesie czuje się dobrze!
 :::
 ::::
 
 :::: {.profile}
-![](assets/images/placeholders/portrait-placeholder.svg){.profile-photo fig-alt="miejsce na portret"}
+![](assets/images/members/kstawarz.png){.profile-photo fig-alt="portret krzysztofa tomasza stawarza"}
 
 ::: {.profile-details}
 ### mgr krzysztof tomasz stawarz
 
 [stawarzk@outlook.com](mailto:stawarzk@outlook.com)
 
-lorem ipsum dolor sit amet, consectetur adipiscing elit. proin id urna scelerisque, accumsan purus in, condimentum erat. suspendisse ante turpis, pharetra a dolor sit amet, interdum rhoncus felis. pellentesque feugiat nisl in nibh hendrerit elementum. proin varius nulla eget dui aliquet, sit amet molestie ante congue. suspendisse congue elit a ullamcorper luctus. in aliquet scelerisque aliquam. praesent eget leo facilisis, aliquet nunc vitae, posuere felis. duis quis libero a est sagittis volutpat. integer ornare ligula sed molestie tempor. in purus est, viverra ut lacinia eget, rhoncus vel mauris. nullam convallis dolor egestas enim vestibulum faucibus.
-
 [profil agh](https://wh.agh.edu.pl/dla-mediow/kstawarz)
+:::
+
+::: {.profile-bio}
+lorem ipsum dolor sit amet, consectetur adipiscing elit. proin id urna scelerisque, accumsan purus in, condimentum erat. suspendisse ante turpis, pharetra a dolor sit amet, interdum rhoncus felis. pellentesque feugiat nisl in nibh hendrerit elementum. proin varius nulla eget dui aliquet, sit amet molestie ante congue. suspendisse congue elit a ullamcorper luctus. in aliquet scelerisque aliquam. praesent eget leo facilisis, aliquet nunc vitae, posuere felis. duis quis libero a est sagittis volutpat. integer ornare ligula sed molestie tempor. in purus est, viverra ut lacinia eget, rhoncus vel mauris. nullam convallis dolor egestas enim vestibulum faucibus.
 :::
 ::::
 
