@@ -2,6 +2,7 @@
 title: "Projects"
 description: "Research and analytical projects at the Social Analytics Lab, AGH University of Krakow."
 publication-archive: true
+archive-translation-url: /projekty/
 toc: false
 include-in-header:
   text: |

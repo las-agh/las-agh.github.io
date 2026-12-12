@@ -1,14 +1,17 @@
 ---
 title: "Social Analytics Lab"
+pagetitle: &home-title "Social Analytics Lab | AGH University of Krakow"
+title-prefix: *home-title
 description: "The Social Analytics Lab at AGH University of Krakow uses surveys, statistics and computational methods to study society."
 include-in-header:
-  text: |
-    <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/logo/favicon-en.png">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://las-agh.github.io/en/">
-    <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">
-    <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
-    <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
+  - ../_includes/site-data.html
+  - text: |
+      <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/logo/favicon-en.png">
+      <meta property="og:type" content="website">
+      <meta property="og:url" content="https://las-agh.github.io/en/">
+      <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">
+      <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
+      <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
 listing:
   - id: project-list
     contents: "projects/*/index.qmd"
@@ -46,14 +49,14 @@ Our research interests and areas of expertise include:
 ::: {#project-list}
 :::
 
-[All projects](projects/index.qmd)
+[All projects](/en/projects/)
 
 ## News {#news .page-section}
 
 ::: {#news-list}
 :::
 
-[All news](news/index.qmd)
+[All news](/en/news/)
 
 ## Team {#team .page-section}
 
@@ -80,7 +83,7 @@ A sociologist and university professor at the Faculty of Humanities, AGH Univers
 :::::
 
 ::::: {.profile}
-![](../assets/images/members/dszklarczyk.png){.profile-photo fig-alt="Portrait of Dariusz Szklarczyk"}
+![](../assets/images/members/dszklarczyk.webp){.profile-photo fig-alt="Portrait of Dariusz Szklarczyk"}
 
 :::: {.profile-details}
 ### dr Dariusz Szklarczyk
@@ -100,7 +103,7 @@ An organisational sociologist and assistant professor at the Faculty of Humaniti
 :::::
 
 ::::: {.profile}
-![](../assets/images/members/amichalska-sabal.png){.profile-photo fig-alt="Portrait of Antonina Michalska-Sabal"}
+![](../assets/images/members/amichalska-sabal.webp){.profile-photo fig-alt="Portrait of Antonina Michalska-Sabal"}
 
 :::: {.profile-details}
 ### mgr Antonina Michalska-Sabal
@@ -120,7 +123,7 @@ A PhD student at the AGH Doctoral School, sociologist, and social researcher. He
 :::::
 
 ::::: {.profile}
-![](../assets/images/members/kstawarz.png){.profile-photo fig-alt="Portrait of Krzysztof Tomasz Stawarz"}
+![](../assets/images/members/kstawarz.webp){.profile-photo fig-alt="Portrait of Krzysztof Tomasz Stawarz"}
 
 :::: {.profile-details}
 ### mgr Krzysztof Tomasz Stawarz

@@ -1,4 +1,4 @@
-[← Home](../../en/)
+[← Home](../../en/) [Polski](../../projekty/)
 
 # Projects
 

@@ -2,6 +2,7 @@
 title: "Projekty"
 description: "Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH."
 publication-archive: true
+archive-translation-url: /en/projects/
 toc: false
 include-in-header:
   text: |

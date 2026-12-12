@@ -11,6 +11,7 @@ language:
 open-graph:
   site-name: "Social Analytics Lab"
   locale: en_US
+  image-alt: "Social Analytics Lab logo"
 format:
   html:
     title-prefix: "Social Analytics Lab"

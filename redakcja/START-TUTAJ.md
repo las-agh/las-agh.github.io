@@ -2,7 +2,7 @@
 
 Otwórz główny folder pobranego repozytorium w Positronie przez **File → Open Folder**. Szablony są w folderze [szablony](szablony/).
 
-Jeśli konfigurujesz komputer po raz pierwszy, zainstaluj [Positron](https://positron.posit.co/) i [Quarto](https://quarto.org/docs/get-started/).
+Jeśli konfigurujesz komputer po raz pierwszy, zainstaluj [Positron](https://positron.posit.co/), [Quarto](https://quarto.org/docs/get-started/) i [Python 3.9 lub nowszy](https://www.python.org/downloads/). Quarto używa Pythona po renderze do aktualizacji mapy witryny i odnośników językowych.
 
 ## 1. Skopiuj folder szablonu
 
@@ -20,6 +20,8 @@ Każdy wpis trafia na listę w języku, w którym go dodano. Tłumaczenie możes
 ## 2. Uzupełnij plik
 
 Otwórz `index.qmd` w nowym folderze. Na górze, między liniami z trzema myślnikami, wpisz tytuł, jedno- lub dwuzdaniowy opis oraz datę publikacji w formacie `RRRR-MM-DD`. Krótki opis pojawi się na listach i w metadanych strony. Zostaw `draft: true` na czas pracy.
+
+Jeśli wpis ma tłumaczenie, usuń `#` na początku przykładowego wiersza `translation-url` i wpisz w cudzysłowie ścieżkę do drugiej wersji, z ukośnikiem na końcu. Przykład dla polskiego projektu to `translation-url: "/en/projects/travel-survey/"`. Wystarczy wpisać adres na jednej z dwóch stron. Po pełnym renderze odnośnik pojawi się w obu wersjach, gdy obie są gotowe do publikacji. Jeśli wpis ma jedną wersję językową, zostaw przykładowy wiersz z `#`.
 
 Pod nagłówkami wpisz właściwą treść. Możesz zmienić nazwy nagłówków, a Quarto samo zaktualizuje spis treści. Linia zaczynająca się od `## ` tworzy pozycję w spisie. Zostaw przynajmniej jeden taki nagłówek.
 

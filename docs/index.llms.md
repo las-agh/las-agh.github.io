@@ -1,4 +1,4 @@
-# ![Laboratorium Analityki Społecznej](./assets/images/logo/logo-pl.svg)
+# Laboratorium Analityki Społecznej ![](./assets/images/logo/logo-pl.svg)
 
 [↑ Wróć na górę](#top)
 
@@ -32,11 +32,11 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 
 ## Projekty
 
-[Wszystkie projekty](projekty/index.llms.md)
+[Wszystkie projekty](./projekty/)
 
 ## Aktualności
 
-[Wszystkie aktualności](aktualnosci/index.llms.md)
+[Wszystkie aktualności](./aktualnosci/)
 
 ## Zespół
 
@@ -62,7 +62,7 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 
 Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyką związaną z aktywnością obywatelską, zaufaniem społecznym i instytucjonalnym, partycypacją polityczną oraz postawami wobec instytucji państwa. Prowadzi badania nad społecznym funkcjonowaniem osób z niepełnosprawnościami, w szczególności ich podmiotowością, uczestnictwem w życiu publicznym, sieciami wsparcia społecznego i sytuacją na rynku pracy. Jego zainteresowania badawcze obejmują także spójność społeczną oraz zmiany społeczne na obszarach wiejskich. Specjalizuje się w metodologii badań społecznych, ze szczególnym uwzględnieniem ilościowej analizy danych empirycznych, w tym danych sondażowych. W swoich badaniach wykorzystuje metody taksonomiczne, wielowymiarową analizę danych oraz techniki modelowania statystycznego.
 
-![Portret Dariusza Szklarczyka](assets/images/members/dszklarczyk.png)
+![Portret Dariusza Szklarczyka](assets/images/members/dszklarczyk.webp)
 
 ### Dr Dariusz Szklarczyk
 
@@ -84,7 +84,7 @@ Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyk�
 
 Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się w zagadnieniach socjologii ekonomicznej i badaniach innowacji. Zajmuje się współpracą międzysektorową w modelach helisowych, innowacjami społecznymi i regionalną polityką innowacyjną. Posiada bogate doświadczenie w analizie i ewaluacji polityk publicznych, w szczególności dotyczących innowacyjności, rozwoju gospodarczego i rynku pracy. Prowadzi również badania organizacji związane z kompetencjami liderskimi, dobrostanem pracowników oraz rezyliencją. Specjalista i konsultant w dziedzinie metodologii badań społecznych i analizy danych (ilościowych, jakościowych, mieszanych). Interesuje się m.in. metodologią badań sondażowych, doborem próby, metodologią studium przypadku i QCA oraz statystyczną analizą danych w środowisku R, w tym technikami modelowania i wnioskowania z danych niepełnych i niedoskonałych (np. prób nielosowych). Dużo biega po lesie, uwielbia Las Wolski i jego mieszkańców.
 
-![Portret Antoniny Michalskiej-Sabal](assets/images/members/amichalska-sabal.png)
+![Portret Antoniny Michalskiej-Sabal](assets/images/members/amichalska-sabal.webp)
 
 ### Mgr Antonina Michalska-Sabal
 
@@ -99,7 +99,7 @@ Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się 
 
 Doktorantka Szkoły Doktorskiej AGH, socjolożka i badaczka społeczna. Jej zainteresowania badawcze koncentrują się wokół problematyki rynku pracy, jego przemian i uwarunkowań społeczno-ekonomicznych, nowych technologii w kontekście zawodowym, a także polityk publicznych w obszarze pracy i edukacji dorosłych. Entuzjastka badań sondażowych, analizy danych zastanych, statystyki publicznej oraz mieszanych metod badawczych. Lubi poszukiwać i wykorzystywać niestandardowe źródła danych w badaniach społecznych. Interesuje ją m.in. łączenie metod i narzędzi analityki biznesowej z warsztatem badacza społecznego. Posiada wieloletnie doświadczenie biznesowe w obszarze analizy i zarządzania danymi oraz automatyzacji procesów. Jej kompetencje obejmują statystyczną analizę danych, ich przetwarzanie i wizualizację, automatyzację raportowania oraz wykorzystanie sztucznej inteligencji w pracy analitycznej. Ma również doświadczenie w zwinnym zarządzaniu projektami, doradztwie oraz dydaktyce osób dorosłych. Zainteresowania naukowe skutecznie konkurują z jej zamiłowaniem do perkusji, jazzu, spotkań z przyjaciółmi i leśnych wędrówek. W lesie czuje się dobrze!
 
-![Portret Krzysztofa Tomasza Stawarza](assets/images/members/kstawarz.png)
+![Portret Krzysztofa Tomasza Stawarza](assets/images/members/kstawarz.webp)
 
 ### Mgr Krzysztof Tomasz Stawarz
 

@@ -89,6 +89,13 @@ a:focus-visible, #top:focus-visible {
   font-size: .875rem;
 }
 
+.publication-back {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+}
+
 .publication-description { margin-bottom: .5rem; }
 .publication-title > :last-child { margin-bottom: 0; }
 

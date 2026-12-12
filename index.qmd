@@ -1,14 +1,17 @@
 ---
 title: "Laboratorium Analityki Społecznej"
+pagetitle: &home-title "Laboratorium Analityki Społecznej AGH"
+title-prefix: *home-title
 description: "Laboratorium Analityki Społecznej AGH prowadzi badania społeczne z wykorzystaniem sondaży, statystyki i metod obliczeniowych."
 include-in-header:
-  text: |
-    <link rel="icon" type="image/svg+xml" href="/assets/images/logo/favicon.svg">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://las-agh.github.io/">
-    <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">
-    <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
-    <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
+  - _includes/site-data.html
+  - text: |
+      <link rel="icon" type="image/svg+xml" href="/assets/images/logo/favicon.svg">
+      <meta property="og:type" content="website">
+      <meta property="og:url" content="https://las-agh.github.io/">
+      <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">
+      <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
+      <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
 listing:
   - id: lista-projektow
     contents: "projekty/*/index.qmd"
@@ -47,14 +50,14 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 ::: {#lista-projektow}
 :::
 
-[Wszystkie projekty](projekty/index.qmd)
+[Wszystkie projekty](/projekty/)
 
 ## Aktualności {#news .page-section}
 
 ::: {#lista-aktualnosci}
 :::
 
-[Wszystkie aktualności](aktualnosci/index.qmd)
+[Wszystkie aktualności](/aktualnosci/)
 
 ## Zespół {#team .page-section}
 
@@ -81,7 +84,7 @@ Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyk�
 :::::
 
 ::::: {.profile}
-![](assets/images/members/dszklarczyk.png){.profile-photo fig-alt="Portret Dariusza Szklarczyka"}
+![](assets/images/members/dszklarczyk.webp){.profile-photo fig-alt="Portret Dariusza Szklarczyka"}
 
 :::: {.profile-details}
 ### Dr Dariusz Szklarczyk
@@ -101,7 +104,7 @@ Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się 
 :::::
 
 ::::: {.profile}
-![](assets/images/members/amichalska-sabal.png){.profile-photo fig-alt="Portret Antoniny Michalskiej-Sabal"}
+![](assets/images/members/amichalska-sabal.webp){.profile-photo fig-alt="Portret Antoniny Michalskiej-Sabal"}
 
 :::: {.profile-details}
 ### Mgr Antonina Michalska-Sabal
@@ -121,7 +124,7 @@ Doktorantka Szkoły Doktorskiej AGH, socjolożka i badaczka społeczna. Jej zai
 :::::
 
 ::::: {.profile}
-![](assets/images/members/kstawarz.png){.profile-photo fig-alt="Portret Krzysztofa Tomasza Stawarza"}
+![](assets/images/members/kstawarz.webp){.profile-photo fig-alt="Portret Krzysztofa Tomasza Stawarza"}
 
 :::: {.profile-details}
 ### Mgr Krzysztof Tomasz Stawarz

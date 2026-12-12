@@ -3,6 +3,7 @@ title: "Tytuł aktualności do uzupełnienia"
 description: "Wpisz jedno lub dwa zdania o tym, czego dotyczy wpis."
 date: "2000-01-01" # Zastąp datą publikacji w formacie RRRR-MM-DD.
 draft: true
+# translation-url: "/en/news/nazwa-wpisu/"
 ---
 
 ## Co się wydarzyło

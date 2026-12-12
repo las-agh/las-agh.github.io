@@ -2,6 +2,7 @@
 title: "Aktualności"
 description: "Wiadomości, relacje z wydarzeń i informacje o działalności Laboratorium Analityki Społecznej AGH."
 publication-archive: true
+archive-translation-url: /en/news/
 toc: false
 include-in-header:
   text: |

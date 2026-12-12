@@ -1,4 +1,4 @@
-# ![Social Analytics Lab](../assets/images/logo/logo-en.svg)
+# Social Analytics Lab ![](../assets/images/logo/logo-en.svg)
 
 [↑ Back to top](#top)
 
@@ -32,11 +32,11 @@ Our research interests and areas of expertise include:
 
 ## Projects
 
-[All projects](../en/projects/index.llms.md)
+[All projects](../en/projects/)
 
 ## News
 
-[All news](../en/news/index.llms.md)
+[All news](../en/news/)
 
 ## Team
 
@@ -62,7 +62,7 @@ Our research interests and areas of expertise include:
 
 A sociologist and university professor at the Faculty of Humanities, AGH University of Krakow. His research focuses on civic engagement, social and institutional trust, political participation, and attitudes towards state institutions. He conducts research on the social functioning of people with disabilities, with particular emphasis on their agency, participation in public life, social support networks, and labour market situation. His research interests also include social cohesion and social change in rural areas. He specialises in social research methodology, with a particular focus on the quantitative analysis of empirical data, including survey data. In his research, he employs taxonomic methods, multivariate data analysis, and statistical modelling techniques.
 
-![Portrait of Dariusz Szklarczyk](../assets/images/members/dszklarczyk.png)
+![Portrait of Dariusz Szklarczyk](../assets/images/members/dszklarczyk.webp)
 
 ### dr Dariusz Szklarczyk
 
@@ -84,7 +84,7 @@ A sociologist and university professor at the Faculty of Humanities, AGH Univers
 
 An organisational sociologist and assistant professor at the Faculty of Humanities, AGH University of Krakow. He specialises in economic sociology and innovation studies. His research focuses on cross-sector collaboration within helix models, social innovation, and regional innovation policy. He has extensive experience in the analysis and evaluation of public policies, particularly those related to innovation, economic development, and the labour market. He also conducts organisational research on leadership competencies, employee well-being, and resilience. A specialist and consultant in social research methodology and data analysis, covering quantitative, qualitative, and mixed methods. His interests include survey methodology, sampling, case study methodology, qualitative comparative analysis (QCA), and statistical data analysis in R, including modelling and statistical inference based on incomplete and imperfect data (e.g. non-probability samples). He frequently goes running in the forest and loves the Wolski Forest and its inhabitants.
 
-![Portrait of Antonina Michalska-Sabal](../assets/images/members/amichalska-sabal.png)
+![Portrait of Antonina Michalska-Sabal](../assets/images/members/amichalska-sabal.webp)
 
 ### mgr Antonina Michalska-Sabal
 
@@ -99,7 +99,7 @@ An organisational sociologist and assistant professor at the Faculty of Humaniti
 
 A PhD student at the AGH Doctoral School, sociologist, and social researcher. Her research interests focus on the labour market, its transformations and socioeconomic determinants, emerging technologies in the workplace, and public policies in the fields of employment and adult education. She is an enthusiast of survey research, secondary data analysis, official statistics, and mixed research methods. She enjoys exploring and using unconventional data sources in social research. Her interests include integrating business analytics methods and tools into social research practice. She has extensive professional experience in data analysis, data management, and process automation. Her competencies include statistical data analysis, data processing and visualisation, reporting automation, and the application of artificial intelligence in analytical work. She also has experience in agile project management, consulting, and adult education. Her academic interests compete successfully with her passion for playing the drums, jazz, spending time with friends, and forest walks. She feels at home in the forest!
 
-![Portrait of Krzysztof Tomasz Stawarz](../assets/images/members/kstawarz.png)
+![Portrait of Krzysztof Tomasz Stawarz](../assets/images/members/kstawarz.webp)
 
 ### mgr Krzysztof Tomasz Stawarz
 

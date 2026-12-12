@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  post-render: _scripts/finalize-site.py
   render:
     - index.qmd
     - en/index.qmd
@@ -9,6 +10,7 @@ project:
     - "en/projects/**/*.qmd"
     - "en/news/**/*.qmd"
   resources:
+    - googled308191f1c24d66c.html
     - assets/fonts/
     - assets/images/
     - "!assets/**/.gitkeep"
@@ -21,6 +23,8 @@ website:
   search: false
   open-graph:
     locale: pl_PL
+    image: assets/images/logo/social-preview.png
+    image-alt: "Logo Laboratorium Analityki Społecznej AGH"
   llms-txt: true
 
 format:

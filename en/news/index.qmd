@@ -2,6 +2,7 @@
 title: "News"
 description: "News, event reports and updates from the Social Analytics Lab, AGH University of Krakow."
 publication-archive: true
+archive-translation-url: /aktualnosci/
 toc: false
 include-in-header:
   text: |
