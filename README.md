@@ -10,17 +10,17 @@ Statyczna, dwujęzyczna witryna Wydziału Humanistycznego AGH. Quarto 1.11.9 gen
 | `_quarto.yml`, `en/_metadata.yml` | Konfiguracja witryny i ustawienia językowe |
 | `_includes/` | Logo, spis treści z wyborem języka i przyciski powrotu na górę |
 | `assets/css/styles.css` | Paleta, typografia i układ |
-| `assets/fonts/`, `assets/images/`, `assets/js/` | Fonty z licencjami OFL, grafiki i skrypt podglądu wyglądu |
+| `assets/fonts/`, `assets/images/` | Font Quicksand z licencją OFL i grafiki |
 | `robots.txt`, `.nojekyll` | Wskazówki dla crawlerów i obsługa przez GitHub Pages |
 | `docs/` | Gotowa witryna generowana przez Quarto i udostępniana przez GitHub Pages |
 
 ## Treść i wygląd
 
 - Oba pliki QMD mają te same kotwice `#about`, `#team` i `#contact`. Spis treści powstaje z nagłówków `##`. Tytuł i opis w metadanych to pola `title` i `description`. Tytuł służy też jako opis alternatywny logo.
-- Tekst na stronie jest zapisany małymi literami. Twarde spacje (U+00A0) łączą polskie jednoliterowe spójniki i przyimki z następnym słowem oraz separator „·” z tekstem przed nim w obu językach.
+- Wielkie litery stosujemy zgodnie z pisownią każdego języka. Twarde spacje (U+00A0) łączą polskie jednoliterowe spójniki i przyimki z następnym słowem oraz separator „·” z tekstem przed nim w obu językach.
 - Profil w sekcji zespołu to blok `:::: {.profile}` z portretem, danymi kontaktowymi w `::: {.profile-details}` i biogramem w `::: {.profile-bio}`. Portrety znajdują się w `assets/images/members/`. Ścieżki w polskim pliku zaczynają się od `assets/`, a w angielskim od `../assets/`. Opis alternatywny obrazu jest w `fig-alt`.
-- Domyślne logo dla obu języków wskazuje `_includes/title-block.html`. Warianty panelu zespołu znajdują się w `assets/images/logo/`. Ścieżka faviconu jest w `website.favicon` w konfiguracji.
-- Zmienne na początku arkusza CSS określają fonty, kolory oraz wymiary logo i portretów. Manrope, Quicksand i JetBrains Mono są ładowane z lokalnych plików przez deklaracje `@font-face`. Szerokość treści i marginesu ustala blok `grid` w `_quarto.yml`.
+- `_includes/title-block.html` wybiera polskie lub angielskie logo z `assets/images/logo/`. Oba znaki wykorzystują pieczęć 1 z wielkimi literami i nazwą obok sygnetu. Ikonę karty wskazuje `website.favicon` w konfiguracji.
+- Logo zawiera kontury liter Quicksand. Dla nagłówków i pozostałego tekstu przeglądarka ładuje Quicksand z lokalnego pliku przez deklarację `@font-face`. Szerokość treści i marginesu ustala blok `grid` w `_quarto.yml`.
 
 ## Podgląd i publikacja
 

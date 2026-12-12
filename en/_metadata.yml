@@ -1,12 +1,12 @@
 lang: en
 english: true
-language-switch-label: "language selection"
+language-switch-label: "Language selection"
 language:
-  skip-to-content: "skip to main content"
-  toc-title-website: "table of contents"
+  skip-to-content: "Skip to main content"
+  toc-title-website: "Table of contents"
 open-graph:
-  site-name: "social analytics lab"
+  site-name: "Social Analytics Lab"
   locale: en_US
 format:
   html:
-    title-prefix: "social analytics lab"
+    title-prefix: "Social Analytics Lab"

@@ -7,15 +7,14 @@ project:
   resources:
     - assets/fonts/
     - assets/images/
-    - assets/js/brand-preview.js
     - "!assets/**/.gitkeep"
     - "!assets/**/.DS_Store"
 
 website:
-  title: "laboratorium analityki społecznej"
+  title: "Laboratorium Analityki Społecznej"
   # W podglądzie pomijamy site-url, żeby Quarto nie generowało mapy witryny.
-  description: "grupa badawcza wydziału humanistycznego agh zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych."
-  favicon: assets/images/placeholders/favicon-placeholder.svg
+  description: "Grupa badawcza Wydziału Humanistycznego AGH zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych."
+  favicon: assets/images/logo/favicon.svg
   search: false
   open-graph:
     locale: pl_PL
@@ -42,9 +41,9 @@ format:
     toc-depth: 2
 
 lang: pl
-language-switch-label: "wybór języka"
+language-switch-label: "Wybór języka"
 language:
-  skip-to-content: "przejdź do treści głównej"
-  toc-title-website: "spis treści"
+  skip-to-content: "Przejdź do treści głównej"
+  toc-title-website: "Spis treści"
 search: false
 image: false

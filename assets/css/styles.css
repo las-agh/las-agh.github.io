@@ -1,8 +1,7 @@
 /* Ustawienia witryny */
 :root {
   /* Typografia */
-  --font-heading: "Manrope", system-ui, sans-serif;
-  --font-text: "JetBrains Mono", ui-monospace, monospace;
+  --font-family: "Quicksand", system-ui, sans-serif;
   --text-size: 1rem;
 
   /* Paleta */
@@ -22,38 +21,16 @@
 }
 
 @font-face {
-  font-family: "Manrope";
-  src: url("../fonts/Manrope.ttf") format("truetype");
-  font-weight: 200 800;
-  font-display: swap;
-}
-
-@font-face {
   font-family: "Quicksand";
   src: url("../fonts/Quicksand.ttf") format("truetype");
   font-weight: 300 700;
   font-display: swap;
 }
 
-@font-face {
-  font-family: "JetBrains Mono";
-  src: url("../fonts/JetBrainsMono.ttf") format("truetype");
-  font-weight: 100 800;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "JetBrains Mono";
-  src: url("../fonts/JetBrainsMono-Italic.ttf") format("truetype");
-  font-weight: 100 800;
-  font-style: italic;
-  font-display: swap;
-}
-
 body {
   background: var(--background);
   color: var(--text);
-  font: var(--text-size)/1.7 var(--font-text);
+  font: var(--text-size)/1.7 var(--font-family);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -91,70 +68,6 @@ a:focus-visible, #top:focus-visible {
   height: auto;
 }
 
-.site-logo img.logo-symbol {
-  width: auto;
-  max-width: 100%;
-  max-height: 8rem;
-}
-
-/* Tymczasowy podgląd logo i typografii */
-:root[data-preview-heading="Quicksand"] { --font-heading: "Quicksand", system-ui, sans-serif; }
-:root[data-preview-body="Manrope"] { --font-text: "Manrope", system-ui, sans-serif; }
-:root[data-preview-body="Quicksand"] { --font-text: "Quicksand", system-ui, sans-serif; }
-
-#brand-preview {
-  min-width: 0;
-  margin: 0 0 1.5rem;
-  padding: .8rem 1rem 1rem;
-  border: 1px solid var(--pine);
-  border-radius: .5rem;
-  background: var(--lichen);
-  color: var(--forest);
-  font-size: .875rem;
-}
-
-#brand-preview legend {
-  float: none;
-  width: auto;
-  margin: 0;
-  padding-inline: .4rem;
-  font: 700 1rem/1.3 var(--font-heading);
-}
-
-#brand-preview-note {
-  margin: 0 0 .85rem;
-  color: var(--muted);
-}
-
-.brand-preview-options {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
-  gap: .75rem;
-}
-
-.brand-preview-options label {
-  display: grid;
-  gap: .25rem;
-  min-width: 0;
-  font-weight: 700;
-}
-
-.brand-preview-options select {
-  width: 100%;
-  padding: .4rem;
-  border: 1px solid var(--pine);
-  border-radius: .25rem;
-  background: var(--background);
-  color: var(--forest);
-  font: inherit;
-  font-weight: 400;
-}
-
-.brand-preview-options select:focus-visible {
-  outline: 2px solid var(--forest);
-  outline-offset: 2px;
-}
-
 #top { scroll-margin-top: 2rem; }
 
 #quarto-document-content {
@@ -165,8 +78,7 @@ a:focus-visible, #top:focus-visible {
 /* Hierarchia nagłówków */
 h1, h2, h3 {
   color: var(--forest);
-  font-family: var(--font-heading);
-  font-weight: 750;
+  font-weight: 700;
   line-height: 1.15;
 }
 
@@ -184,7 +96,7 @@ h3 {
 
 section[id] { scroll-margin-top: 1rem; }
 
-/* Nagłówek „o nas” pozostaje dostępny dla spisu treści i czytników ekranu. */
+/* Nagłówek „O nas” pozostaje dostępny dla spisu treści i czytników ekranu. */
 #about > h2 {
   position: absolute;
   width: 1px;

@@ -1,6 +1,6 @@
 ---
-title: "social analytics lab"
-description: "the social analytics lab at agh university of krakow uses surveys, statistics and computational methods to study society."
+title: "Social Analytics Lab"
+description: "The Social Analytics Lab at AGH University of Krakow uses surveys, statistics and computational methods to study society."
 include-in-header:
   text: |
     <meta name="robots" content="noindex, nofollow, noimageindex, nosnippet">
@@ -14,130 +14,118 @@ include-after-body: ../_includes/back-to-top-en.html
 margin-footer: ../_includes/back-to-top-en.html
 ---
 
-## about {#about}
+## About {#about}
 
-the social analytics lab (las) is a research group at the faculty of humanities, agh university of krakow. we combine survey research, statistical analysis and computational methods to study society.
+The Social Analytics Lab (SAL) is a research group at the Faculty of Humanities, AGH University of Krakow. We combine survey research, statistical analysis and computational methods to study society.
 
-### mission
+### Mission
 
-we aim to build a better understanding of social phenomena through data and develop expertise in social analytics at the agh faculty of humanities.
+We aim to build a better understanding of social phenomena through data and develop expertise in social analytics at the AGH Faculty of Humanities.
 
-### objectives
+### Objectives
 
-- conduct academic research and analytical projects.
-- analyze data for the university and external partners.
-- develop collaborations with public institutions, organizations and other academic units.
+- Conduct academic research and analytical projects.
+- Analyze data for the university and external partners.
+- Develop collaborations with public institutions, organizations and other academic units.
 
-### research areas
+### Research areas
 
-our work spans social research methodology and computational social science, including computational sociology.
+Our work spans social research methodology and computational social science, including computational sociology.
 
-### methods and expertise
+### Methods and expertise
 
-we design survey studies and use statistical analysis and computational methods to work with social data.
+We design survey studies and use statistical analysis and computational methods to work with social data.
 
-### affiliation
+### Affiliation
 
-the lab is based in the department of society and technology studies at the [faculty of humanities, agh university of krakow](https://wh.agh.edu.pl/).
+The lab is based in the Department of Society and Technology Studies at the [Faculty of Humanities, AGH University of Krakow](https://wh.agh.edu.pl/).
 
-[lab profile in the agh research offer](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/)
+[Lab profile in the AGH research offer](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/)
 
-## team {#team .page-section}
+## Team {#team .page-section}
 
 :::: {.profile}
-![](../assets/images/placeholders/portrait-placeholder.svg){.profile-photo fig-alt="portrait placeholder"}
+![](../assets/images/placeholders/portrait-placeholder.svg){.profile-photo fig-alt="Portrait placeholder"}
 
 ::: {.profile-details}
-### tomasz masłyk
+### dr hab. Tomasz Masłyk, prof. AGH
 
-agh professor · lab lead
+**lab lead**
 
 [tomaslyk@agh.edu.pl](mailto:tomaslyk@agh.edu.pl)
 
-[agh profile](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/tomaslyk) · [orcid](https://orcid.org/0000-0001-9901-5859)
+[AGH profile](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/tomaslyk) · [ORCID](https://orcid.org/0000-0001-9901-5859)
 :::
 
 ::: {.profile-bio}
-he works in the department of society and technology studies at the agh faculty of humanities.
-
-**research interests** · sociology of politics, the internet, new media and disability.
+A sociologist and university professor at the Faculty of Humanities, AGH University of Krakow. His research focuses on civic engagement, social and institutional trust, political participation, and attitudes towards state institutions. He conducts research on the social functioning of people with disabilities, with particular emphasis on their agency, participation in public life, social support networks, and labour market situation. His research interests also include social cohesion and social change in rural areas. He specialises in social research methodology, with a particular focus on the quantitative analysis of empirical data, including survey data. In his research, he employs taxonomic methods, multivariate data analysis, and statistical modelling techniques.
 :::
 ::::
 
 :::: {.profile}
-![](../assets/images/members/amichalska-sabal.png){.profile-photo fig-alt="portrait of antonina michalska-sabal"}
+![](../assets/images/members/dszklarczyk.png){.profile-photo fig-alt="Portrait of Dariusz Szklarczyk"}
 
 ::: {.profile-details}
-### antonina michalska-sabal
-
-master’s degree · lab member
-
-[michalskasabal@agh.edu.pl](mailto:michalskasabal@agh.edu.pl)
-
-[agh faculty of humanities doctoral student directory](https://wh.agh.edu.pl/wydzial/doktoranci)
-:::
-
-::: {.profile-bio}
-she is a doctoral student affiliated with the department of society and technology studies at the agh faculty of humanities.
-
-**research interests** · *to be added.*
-:::
-::::
-
-:::: {.profile}
-![](../assets/images/members/dszklarczyk.png){.profile-photo fig-alt="portrait of dariusz szklarczyk"}
-
-::: {.profile-details}
-### dariusz szklarczyk
-
-phd · lab member
+### dr Dariusz Szklarczyk
 
 [dszklarczyk@agh.edu.pl](mailto:dszklarczyk@agh.edu.pl)
 
-[agh profile](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/dszklarczyk) · [orcid](https://orcid.org/0000-0001-8859-9932)
+[AGH profile](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/dszklarczyk) · [ORCID](https://orcid.org/0000-0001-8859-9932)
 :::
 
 ::: {.profile-bio}
-he works in the department of society and technology studies at the agh faculty of humanities.
-
-**research interests** · economic and organizational sociology, innovation policy, survey research, case studies and data analysis.
+An organisational sociologist and assistant professor at the Faculty of Humanities, AGH University of Krakow. He specialises in economic sociology and innovation studies. His research focuses on cross-sector collaboration within helix models, social innovation, and regional innovation policy. He has extensive experience in the analysis and evaluation of public policies, particularly those related to innovation, economic development, and the labour market. He also conducts organisational research on leadership competencies, employee well-being, and resilience. A specialist and consultant in social research methodology and data analysis, covering quantitative, qualitative, and mixed methods. His interests include survey methodology, sampling, case study methodology, qualitative comparative analysis (QCA), and statistical data analysis in R, including modelling and statistical inference based on incomplete and imperfect data (e.g. non-probability samples). He frequently goes running in the forest and loves the Wolski Forest and its inhabitants.
 :::
 ::::
 
 :::: {.profile}
-![](../assets/images/members/kstawarz.png){.profile-photo fig-alt="portrait of krzysztof tomasz stawarz"}
+![](../assets/images/members/amichalska-sabal.png){.profile-photo fig-alt="Portrait of Antonina Michalska-Sabal"}
 
 ::: {.profile-details}
-### krzysztof tomasz stawarz
+### mgr Antonina Michalska-Sabal
 
-master’s degree · lab member
+[michalskasabal@agh.edu.pl](mailto:michalskasabal@agh.edu.pl)
 
-[stawarzk@outlook.com](mailto:stawarzk@outlook.com)
-
-[agh profile](https://wh.agh.edu.pl/dla-mediow/kstawarz)
+[AGH Faculty of Humanities doctoral student directory](https://wh.agh.edu.pl/wydzial/doktoranci)
 :::
 
 ::: {.profile-bio}
-he graduated in social informatics from the agh faculty of humanities. his master’s thesis examined public understanding of official statistics and communication of open data in poland.
-
-**research interests** · data communication and visualization, official statistics, open data, artificial intelligence, and the relationship between technology and society.
+A PhD student at the AGH Doctoral School, sociologist, and social researcher. Her research interests focus on the labour market, its transformations and socioeconomic determinants, emerging technologies in the workplace, and public policies in the fields of employment and adult education. She is an enthusiast of survey research, secondary data analysis, official statistics, and mixed research methods. She enjoys exploring and using unconventional data sources in social research. Her interests include integrating business analytics methods and tools into social research practice. She has extensive professional experience in data analysis, data management, and process automation. Her competencies include statistical data analysis, data processing and visualisation, reporting automation, and the application of artificial intelligence in analytical work. She also has experience in agile project management, consulting, and adult education. Her academic interests compete successfully with her passion for playing the drums, jazz, spending time with friends, and forest walks. She feels at home in the forest!
 :::
 ::::
 
-## contact {#contact .page-section}
+:::: {.profile}
+![](../assets/images/members/kstawarz.png){.profile-photo fig-alt="Portrait of Krzysztof Tomasz Stawarz"}
 
-**social analytics lab**\
-department of society and technology studies\
-[faculty of humanities, agh university of krakow](https://wh.agh.edu.pl/)
+::: {.profile-details}
+### mgr Krzysztof Tomasz Stawarz
 
-### contact the lab
+Master’s degree · lab member
 
-postal address
-: *to be added.*
+[stawarzk@outlook.com](mailto:stawarzk@outlook.com)
 
-email
-: *to be added.*
+[AGH profile](https://wh.agh.edu.pl/dla-mediow/kstawarz)
+:::
 
-### communication channels
+::: {.profile-bio}
+A graduate of the Faculty of Humanities, AGH University of Krakow, with a master's degree in Social Informatics (specialisation: Artificial Intelligence and Data Mining). His research interests lie at the intersection of social sciences and information science. He is particularly interested in data visualisation, information perception and communication, official statistics, open data, and the general public's ability to understand and use data. He has some experience in conducting research projects using quantitative, qualitative, and mixed methods. In his analytical work, he primarily uses the R and Python programming languages. He is a co-author of academic publications addressing the social, ethical, and legal aspects of artificial intelligence, its applications in the social sciences and humanities, and the use of virtual reality as a medium for philosophical experience and reflection. An admirer of functional design, minimalist aesthetics, and good typography. Outside academia, he is an enthusiast of mechanical keyboards, Casio watches, and, more recently, city cars market. His favourite forest to visit is Lasek Złotoryjski.
+:::
+::::
 
-*links to be added.*
+## Contact {#contact .page-section}
+
+**Social Analytics Lab**\
+Department of Society and Technology Studies\
+[Faculty of Humanities, AGH University of Krakow](https://wh.agh.edu.pl/)
+
+### Contact the lab
+
+Postal address
+: *To be added.*
+
+Email
+: *To be added.*
+
+### Communication channels
+
+*Links to be added.*
