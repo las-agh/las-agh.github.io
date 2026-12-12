@@ -56,7 +56,7 @@ laboratorium działa w katedrze studiów nad społeczeństwem i technologią n
 :::
 
 ::: {.profile-bio}
-lorem ipsum dolor sit amet, consectetur adipiscing elit. proin id urna scelerisque, accumsan purus in, condimentum erat. suspendisse ante turpis, pharetra a dolor sit amet, interdum rhoncus felis. pellentesque feugiat nisl in nibh hendrerit elementum. proin varius nulla eget dui aliquet, sit amet molestie ante congue. suspendisse congue elit a ullamcorper luctus. in aliquet scelerisque aliquam. praesent eget leo facilisis, aliquet nunc vitae, posuere felis. duis quis libero a est sagittis volutpat. integer ornare ligula sed molestie tempor. in purus est, viverra ut lacinia eget, rhoncus vel mauris. nullam convallis dolor egestas enim vestibulum faucibus.
+Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyką związaną z aktywnością obywatelską, zaufaniem społecznym i instytucjonalnym, partycypacją polityczną oraz postawami wobec instytucji państwa. Prowadzi badania nad społecznym funkcjonowaniem osób z niepełnosprawnościami, w szczególności ich podmiotowością, uczestnictwem w życiu publicznym, sieciami wsparcia społecznego i sytuacją na rynku pracy. Jego zainteresowania badawcze obejmują także spójność społeczną oraz zmiany społeczne na obszarach wiejskich. Specjalizuje się w metodologii badań społecznych, ze szczególnym uwzględnieniem ilościowej analizy danych empirycznych, w tym danych sondażowych. W swoich badaniach wykorzystuje metody taksonomiczne, wielowymiarową analizę danych oraz techniki modelowania statystycznego.
 :::
 ::::
 
@@ -72,7 +72,7 @@ lorem ipsum dolor sit amet, consectetur adipiscing elit. proin id urna scelerisq
 :::
 
 ::: {.profile-bio}
-lorem ipsum dolor sit amet, consectetur adipiscing elit. proin id urna scelerisque, accumsan purus in, condimentum erat. suspendisse ante turpis, pharetra a dolor sit amet, interdum rhoncus felis. pellentesque feugiat nisl in nibh hendrerit elementum. proin varius nulla eget dui aliquet, sit amet molestie ante congue. suspendisse congue elit a ullamcorper luctus. in aliquet scelerisque aliquam. praesent eget leo facilisis, aliquet nunc vitae, posuere felis. duis quis libero a est sagittis volutpat. integer ornare ligula sed molestie tempor. in purus est, viverra ut lacinia eget, rhoncus vel mauris. nullam convallis dolor egestas enim vestibulum faucibus.
+Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się w zagadnieniach socjologii ekonomicznej i badaniach innowacji: zajmuje się współpracą międzysektorową w modelach helisowych, innowacjami społecznymi i regionalną polityką innowacyjną. Posiada bogate doświadczenie w analizie i ewaluacji polityk publicznych, w szczególności dotyczących innowacyjności, rozwoju gospodarczego i rynku pracy. Prowadzi również badania organizacji związane z kompetencjami liderskimi, dobrostanem pracowników oraz rezyliencją. Specjalista i konsultant w dziedzinie metodologii badań społecznych i analizy danych (ilościowych, jakościowych, mieszanych). Interesuje się m.in. metodologią badań sondażowych, doborem próby, metodologią studium przypadku i QCA oraz statystyczną analizą danych w środowisku R, w tym technikami modelowania i wnioskowania z danych niepełnych i niedoskonałych (np. prób nielosowych). Dużo biega po lesie, uwielbia Las Wolski i jego mieszkańców.
 :::
 ::::
 
