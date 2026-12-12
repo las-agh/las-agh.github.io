@@ -45,7 +45,7 @@ The lab is based in the Department of Society and Technology Studies at the [Fac
 ## Team {#team .page-section}
 
 :::: {.profile}
-![](../assets/images/placeholders/portrait-placeholder.svg){.profile-photo fig-alt="Portrait placeholder"}
+![](../assets/images/placeholders/placeholder.png){.profile-photo fig-alt="Portrait placeholder"}
 
 ::: {.profile-details}
 ### dr hab. Tomasz Masłyk, prof. AGH

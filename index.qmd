@@ -16,34 +16,28 @@ margin-footer: _includes/back-to-top-pl.html
 
 ## O nas {#about}
 
-Laboratorium Analityki Społecznej (LAS) to grupa badawcza Wydziału Humanistycznego AGH. Prowadzimy badania społeczne, łącząc badania sondażowe i analizę statystyczną z metodami obliczeniowymi.
+Laboratorium Analityki Społecznej (LAS) to grupa badawcza działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). Specjalizujemy się w metodologii badań społecznych oraz zastosowaniu metod ilościowych i obliczeniowych w naukach społecznych. Łączymy klasyczne podejścia badawcze z metodami socjologii obliczeniowej (*computational sociology*), wykorzystując różnorodne źródła danych do opisu, wyjaśniania i modelowania zjawisk oraz procesów społecznych.  
+  
+Naszym celem jest prowadzenie badań naukowych i stosowanych, realizacja projektów badawczo-analitycznych oraz dostarczanie rzetelnej wiedzy empirycznej na potrzeby środowiska akademickiego, instytucji publicznych, organizacji społecznych i podmiotów gospodarczych. Dążymy do rozwijania i upowszechniania metod analitycznych w naukach społecznych oraz budowania współpracy interdyscyplinarnej na styku nauk społecznych i technologii.
 
-### Misja
+Nasze zainteresowania badawcze i kompetencje obejmują:  
 
-Chcemy dostarczać wiedzy o zjawiskach społecznych opartej na danych i rozwijać kompetencje w zakresie analityki społecznej na Wydziale Humanistycznym AGH.
-
-### Cele działalności
-
-- Prowadzenie badań naukowych i projektów analitycznych.
-- Analiza danych na potrzeby uczelni i partnerów zewnętrznych.
-- Rozwijanie współpracy z instytucjami publicznymi, organizacjami i innymi jednostkami akademickimi.
-
-### Obszary badawcze
-
-Zajmujemy się metodologią badań społecznych oraz obliczeniowymi naukami społecznymi, w tym socjologią obliczeniową.
-
-### Metody i kompetencje
-
-Projektujemy badania sondażowe i wykorzystujemy analizę statystyczną oraz metody obliczeniowe do pracy z danymi społecznymi.
-
-### Afiliacja
-
-Laboratorium działa w Katedrze Studiów nad Społeczeństwem i Technologią na [Wydziale Humanistycznym AGH](https://wh.agh.edu.pl/) w Krakowie.
+- metodologię i projektowanie badań społecznych;
+- badania sondażowe oraz analizę danych zastanych;
+- analizę statystyczną i modelowanie statystyczne;
+- wielowymiarową i konfiguracyjną analizę danych (QCA);
+- obliczeniowe nauki społeczne (*computational social science*);
+- analizę sieci społecznych (SNA);
+- pozyskiwanie i analizę danych ze źródeł cyfrowych;
+- zastosowanie uczenia maszynowego i sztucznej inteligencji w badaniach społecznych;
+- integrację metod ilościowych i jakościowych (*mixed methods*);
+- badania diagnostyczne i ewaluacyjne;
+- wizualizację danych i komunikację wyników badań.
 
 ## Zespół {#team .page-section}
 
 :::: {.profile}
-![](assets/images/placeholders/portrait-placeholder.svg){.profile-photo fig-alt="Miejsce na portret"}
+![](assets/images/placeholders/placeholder.png){.profile-photo fig-alt="Miejsce na portret"}
 
 ::: {.profile-details}
 ### Dr hab. Tomasz Masłyk, prof. AGH
