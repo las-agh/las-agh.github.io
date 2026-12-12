@@ -9,6 +9,7 @@
 <meta name="description" content="The Social Analytics Lab at AGH&nbsp;University of Krakow uses surveys, statistics and computational methods to study society.">
 
 <title>Social Analytics Lab | AGH University of Krakow</title>
+<link rel="preload" href="../assets/fonts/Quicksand.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -30,16 +31,16 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-listing/list.min.js"></script>
-<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="../site_libs/quarto-nav/quarto-nav.js" defer></script>
+<script src="../site_libs/quarto-listing/list.min.js" defer></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js" defer></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="../site_libs/quarto-html/popper.min.js"></script>
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js" defer></script>
+<script src="../site_libs/bootstrap/bootstrap.min.js" defer></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-9cc5b12e095c30e03c918aaa1011eb63.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9cc5b12e095c30e03c918aaa1011eb63.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -59,7 +60,7 @@ ul.task-list li input[type="checkbox"] {
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-project-list .list');
-    if (!listingTargetEl) {
+    if (!listingTargetEl?.firstElementChild) {
       // No listing discovered, do not attach.
       return; 
     }
@@ -81,7 +82,7 @@ ul.task-list li input[type="checkbox"] {
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-news-list .list');
-    if (!listingTargetEl) {
+    if (!listingTargetEl?.firstElementChild) {
       // No listing discovered, do not attach.
       return; 
     }
@@ -152,35 +153,6 @@ ul.task-list li input[type="checkbox"] {
 <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
 <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="../assets/css/site.css">
 <meta property="og:title" content="Social Analytics Lab | AGH University of Krakow">
@@ -211,9 +183,9 @@ window.Quarto = {
   <li><a href="#contact" id="toc-contact" class="nav-link" data-scroll-target="#contact">Contact</a></li>
   </ul>
   <div class="language-switch" role="group" aria-label="Language selection">
-    <a href="../" hreflang="pl" lang="pl" aria-label="Polski">PL</a>
+    <a href="../" hreflang="pl" lang="pl" aria-label="PL — Polski">PL</a>
     <span aria-hidden="true">/</span>
-    <a href="../en/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+    <a href="../en/" hreflang="en" lang="en" aria-label="EN — English" aria-current="page">EN</a>
   </div>
 </nav>
     <div class="quarto-margin-footer"><div class="margin-footer-item">
@@ -228,7 +200,7 @@ window.Quarto = {
 <header class="site-logo quarto-title-block" id="top" tabindex="-1">
   <h1 class="title display-7">
     <span class="visually-hidden">Social Analytics Lab</span>
-        <img src="../assets/images/logo/logo-en.svg" alt="">
+        <img src="../assets/images/logo/logo-en.svg" width="790" height="300" fetchpriority="high" alt="">
       </h1>
 </header>
 <a class="back-to-top" href="#top">
@@ -244,9 +216,9 @@ window.Quarto = {
   <li><a href="#contact" id="toc-contact-body">Contact</a></li>
   </ul>
   <div class="language-switch" role="group" aria-label="Language selection">
-    <a href="../" hreflang="pl" lang="pl" aria-label="Polski">PL</a>
+    <a href="../" hreflang="pl" lang="pl" aria-label="PL — Polski">PL</a>
     <span aria-hidden="true">/</span>
-    <a href="../en/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+    <a href="../en/" hreflang="en" lang="en" aria-label="EN — English" aria-current="page">EN</a>
   </div>
 </nav>
 <section id="about" class="level2">
@@ -291,7 +263,7 @@ window.Quarto = {
 <section id="team" class="level2 page-section">
 <h2 class="page-section" data-anchor-id="team">Team</h2>
 <div class="profile">
-<p><img src="../assets/images/placeholders/placeholder.png" class="profile-photo img-fluid" alt="Portrait placeholder"></p>
+<p><img src="../assets/images/placeholders/placeholder.png" class="profile-photo img-fluid" loading="lazy" decoding="async" alt="Portrait placeholder"></p>
 <section id="dr-hab.-tomasz-masłyk-prof.-agh" class="level3 profile-details">
 <h3 data-anchor-id="dr-hab.-tomasz-masłyk-prof.-agh">dr hab. Tomasz Masłyk, prof. AGH</h3>
 <p><strong>Lab lead</strong></p>
@@ -316,7 +288,7 @@ window.Quarto = {
 </div>
 </div>
 <div class="profile">
-<p><img src="../assets/images/members/dszklarczyk.webp" class="profile-photo img-fluid" alt="Portrait of Dariusz Szklarczyk"></p>
+<p><img src="../assets/images/members/dszklarczyk.webp" class="profile-photo img-fluid" loading="lazy" decoding="async" alt="Portrait of Dariusz Szklarczyk"></p>
 <section id="dr-dariusz-szklarczyk" class="level3 profile-details">
 <h3 data-anchor-id="dr-dariusz-szklarczyk">dr Dariusz Szklarczyk</h3>
 <p><a href="mailto:dszklarczyk@agh.edu.pl">dszklarczyk@agh.edu.pl</a></p>
@@ -342,7 +314,7 @@ window.Quarto = {
 </div>
 </div>
 <div class="profile">
-<p><img src="../assets/images/members/amichalska-sabal.webp" class="profile-photo img-fluid" alt="Portrait of Antonina Michalska-Sabal"></p>
+<p><img src="../assets/images/members/amichalska-sabal.webp" class="profile-photo img-fluid" loading="lazy" decoding="async" alt="Portrait of Antonina Michalska-Sabal"></p>
 <section id="mgr-antonina-michalska-sabal" class="level3 profile-details">
 <h3 data-anchor-id="mgr-antonina-michalska-sabal">mgr Antonina Michalska-Sabal</h3>
 <p><a href="mailto:michalskasabal@agh.edu.pl">michalskasabal@agh.edu.pl</a></p>
@@ -361,7 +333,7 @@ window.Quarto = {
 </div>
 </div>
 <div class="profile">
-<p><img src="../assets/images/members/kstawarz.webp" class="profile-photo img-fluid" alt="Portrait of Krzysztof Tomasz Stawarz"></p>
+<p><img src="../assets/images/members/kstawarz.webp" class="profile-photo img-fluid" loading="lazy" decoding="async" alt="Portrait of Krzysztof Tomasz Stawarz"></p>
 <section id="mgr-krzysztof-tomasz-stawarz" class="level3 profile-details">
 <h3 data-anchor-id="mgr-krzysztof-tomasz-stawarz">mgr Krzysztof Tomasz Stawarz</h3>
 <p><a href="mailto:stawarzk@outlook.com">stawarzk@outlook.com</a></p>
@@ -406,7 +378,7 @@ window.Quarto = {
 </section>
 
 </main> <!-- /main -->
-<script type="application/javascript">
+<script>
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->

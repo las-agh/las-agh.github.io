@@ -25,6 +25,8 @@ Jeśli wpis ma tłumaczenie, usuń `#` na początku przykładowego wiersza `tran
 
 Pod nagłówkami wpisz właściwą treść. Możesz zmienić nazwy nagłówków, a Quarto samo zaktualizuje spis treści. Linia zaczynająca się od `## ` tworzy pozycję w spisie. Zostaw przynajmniej jeden taki nagłówek.
 
+Wzory możesz zapisywać jako `$...$` w wierszu lub `$$...$$` w osobnym bloku. Domyślnie przeglądarka wyświetla je w formacie MathML. Jeśli konkretny wpis wymaga MathJax, dodaj w jego metadanych `html-math-method: mathjax`.
+
 Zdjęcie skopiuj do folderu obok `index.qmd`. Użyj prostej nazwy, np. `zdjecie.jpg`, i dodaj je do tekstu tak:
 
 ```markdown

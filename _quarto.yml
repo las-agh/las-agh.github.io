@@ -32,6 +32,7 @@ format:
     # Minimalny zestaw funkcji Quarto z motywem potrzebnym do spisu treści.
     theme: default
     minimal: true
+    html-math-method: mathml
     fig-responsive: true
     css: assets/css/site.css
     canonical-url: true

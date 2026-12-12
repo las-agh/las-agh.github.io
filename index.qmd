@@ -62,7 +62,7 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 ## Zespół {#team .page-section}
 
 ::::: {.profile}
-![](assets/images/placeholders/placeholder.png){.profile-photo fig-alt="Miejsce na portret"}
+![](assets/images/placeholders/placeholder.png){.profile-photo loading="lazy" decoding="async" fig-alt="Miejsce na portret"}
 
 :::: {.profile-details}
 ### Dr hab. Tomasz Masłyk, prof. AGH
@@ -84,7 +84,7 @@ Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyk�
 :::::
 
 ::::: {.profile}
-![](assets/images/members/dszklarczyk.webp){.profile-photo fig-alt="Portret Dariusza Szklarczyka"}
+![](assets/images/members/dszklarczyk.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Dariusza Szklarczyka"}
 
 :::: {.profile-details}
 ### Dr Dariusz Szklarczyk
@@ -104,7 +104,7 @@ Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się 
 :::::
 
 ::::: {.profile}
-![](assets/images/members/amichalska-sabal.webp){.profile-photo fig-alt="Portret Antoniny Michalskiej-Sabal"}
+![](assets/images/members/amichalska-sabal.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Antoniny Michalskiej-Sabal"}
 
 :::: {.profile-details}
 ### Mgr Antonina Michalska-Sabal
@@ -124,7 +124,7 @@ Doktorantka Szkoły Doktorskiej AGH, socjolożka i badaczka społeczna. Jej zai
 :::::
 
 ::::: {.profile}
-![](assets/images/members/kstawarz.webp){.profile-photo fig-alt="Portret Krzysztofa Tomasza Stawarza"}
+![](assets/images/members/kstawarz.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Krzysztofa Tomasza Stawarza"}
 
 :::: {.profile-details}
 ### Mgr Krzysztof Tomasz Stawarz

@@ -13,6 +13,13 @@ SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 LANGUAGE_NAMES = {"pl": "Polski", "en": "English"}
 TRANSLATION_START = "<!-- translation-link:start -->"
 TRANSLATION_END = "<!-- translation-link:end -->"
+QUARTO_DEFERRED_SCRIPTS = {
+    "quarto-nav/quarto-nav.js",
+    "quarto-listing/list.min.js",
+    "quarto-listing/quarto-listing.js",
+    "quarto-html/popper.min.js",
+    "bootstrap/bootstrap.min.js",
+}
 
 
 class Page(HTMLParser):
@@ -26,7 +33,7 @@ class Page(HTMLParser):
         self.translation = ""
         self.draft = False
         self.open_graph = set()
-        self.anchors = []
+        self.tags = []
         self.line_offsets = [0] + [match.end() for match in re.finditer("\n", self.html)]
         self.feed(self.html)
 
@@ -41,10 +48,10 @@ class Page(HTMLParser):
         elif tag == "header" and "data-publication" in attributes:
             self.publication = True
             self.translation = attributes.get("data-translation-url", "")
-        elif tag == "a" and attributes.get("href"):
+        if tag in {"a", "link", "script"}:
             line, column = self.getpos()
-            self.anchors.append(
-                (self.line_offsets[line - 1] + column, self.get_starttag_text(), attributes["href"])
+            self.tags.append(
+                (self.line_offsets[line - 1] + column, self.get_starttag_text(), tag, attributes)
             )
         if attributes.get("id") == "quarto-draft-alert":
             self.draft = True
@@ -101,27 +108,65 @@ def find_translations(pages):
     return pairs
 
 
-def normalize_links(page, pages):
+def normalize_anchor(tag, href, canonical, pages):
+    parts = urlsplit(href)
+    path = "./" if parts.path == "index.html" else directory_url(parts.path)
+    if path == parts.path:
+        return tag
+    target = urlsplit(urljoin(canonical, href))
+    if directory_url(target._replace(query="", fragment="").geturl()) not in pages:
+        return tag
+    updated = escape(urlunsplit(parts._replace(path=path)), quote=True)
+    return re.sub(r'(\shref=")[^"]*', lambda match: match[1] + updated, tag, count=1)
+
+
+def optimize_tag(tag, kind, attributes):
+    if kind == "link" and attributes.get("id") == "quarto-bootstrap":
+        # Quarto has already added the hash to the stylesheet filename.
+        return re.sub(r'\sappend-hash="true"', "", tag, count=1)
+    if kind != "script":
+        return tag
+    script_type = attributes.get("type")
+    if script_type not in {None, "application/javascript", "text/javascript"}:
+        return tag
+    if script_type in {"application/javascript", "text/javascript"}:
+        tag = re.sub(r'\stype="(?:application|text)/javascript"', "", tag, count=1)
+    src = attributes.get("src", "")
+    library = src.partition("site_libs/")[2]
+    if library in QUARTO_DEFERRED_SCRIPTS and not {"defer", "async"} & attributes.keys():
+        return tag[:-1] + " defer>"
+    return tag
+
+
+def normalize_markup(page, pages, output):
     html = page.html
-    for offset, tag, href in reversed(page.anchors):
-        parts = urlsplit(href)
-        path = directory_url(parts.path)
-        if parts.path == "index.html":
-            path = "./"
-        if path == parts.path:
-            continue
-        target = urlsplit(urljoin(page.canonical, href))
-        canonical = directory_url(target._replace(query="", fragment="").geturl())
-        if canonical not in pages:
-            continue
-        updated = escape(urlunsplit(parts._replace(path=path)), quote=True)
-        new_tag = re.sub(r'(\shref=")[^"]*', lambda match: match[1] + updated, tag, count=1)
-        html = html[:offset] + new_tag + html[offset + len(tag):]
+    for offset, tag, kind, attributes in reversed(page.tags):
+        if kind == "a" and attributes.get("href"):
+            updated = normalize_anchor(tag, attributes["href"], page.canonical, pages)
+        else:
+            updated = optimize_tag(tag, kind, attributes)
+        if updated != tag:
+            html = html[:offset] + updated + html[offset + len(tag):]
+
+    # List.js cannot infer an item template from an empty Quarto listing.
+    html = re.sub(
+        r"(const listingTargetEl = window\.document\.querySelector\([^;\n]+\);\n\s*)"
+        r"if \(!listingTargetEl\) \{",
+        r"\1if (!listingTargetEl?.firstElementChild) {",
+        html,
+    )
+
+    font = output / "assets/fonts/Quicksand.woff2"
+    if font.is_file():
+        href = escape(Path(os.path.relpath(font, page.path.parent)).as_posix(), quote=True)
+        preload = f'<link rel="preload" href="{href}" as="font" type="font/woff2" crossorigin>'
+        if preload not in html:
+            html = html.replace("</title>", f"</title>\n{preload}", 1)
     return html
 
 
-def finalize_page(page, pages, translation):
-    html = normalize_links(page, pages)
+def finalize_page(page, pages, translation, output):
+    html = normalize_markup(page, pages, output)
     head = []
     if "og:url" not in page.open_graph:
         head.append(f'<meta property="og:url" content="{escape(page.canonical, quote=True)}">')
@@ -163,7 +208,7 @@ def main():
                     pages.setdefault(page.canonical, page)
     pairs = find_translations(pages)
     for canonical, page in pages.items():
-        finalize_page(page, pages, pairs.get(canonical))
+        finalize_page(page, pages, pairs.get(canonical), output)
     ET.register_namespace("", SITEMAP_NS)
     ET.indent(tree, space="  ")
     path.write_bytes(ET.tostring(tree.getroot(), encoding="UTF-8", xml_declaration=True) + b"\n")
