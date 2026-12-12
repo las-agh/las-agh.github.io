@@ -15,32 +15,23 @@ margin-footer: ../_includes/back-to-top-en.html
 ---
 
 ## About {#about}
+The Social Analytics Lab (SAL) is a research group based at the Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow. We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with methods drawn from computational sociology, using diverse data sources to describe, explain and model social phenomena and processes.
 
-The Social Analytics Lab (SAL) is a research group at the Faculty of Humanities, AGH University of Krakow. We combine survey research, statistical analysis and computational methods to study society.
+Our aim is to conduct fundamental and applied research, carry out research and analytical projects, and provide reliable empirical evidence for academic institutions, public institutions, civil society organisations and businesses. We are committed to developing and promoting analytical methods in the social sciences and fostering interdisciplinary collaboration at the intersection of society and technology.
 
-### Mission
+Our research interests and areas of expertise include:
 
-We aim to build a better understanding of social phenomena through data and develop expertise in social analytics at the AGH Faculty of Humanities.
-
-### Objectives
-
-- Conduct academic research and analytical projects.
-- Analyze data for the university and external partners.
-- Develop collaborations with public institutions, organizations and other academic units.
-
-### Research areas
-
-Our work spans social research methodology and computational social science, including computational sociology.
-
-### Methods and expertise
-
-We design survey studies and use statistical analysis and computational methods to work with social data.
-
-### Affiliation
-
-The lab is based in the Department of Society and Technology Studies at the [Faculty of Humanities, AGH University of Krakow](https://wh.agh.edu.pl/).
-
-[Lab profile in the AGH research offer](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/)
+- Social research methodology and research design;
+- Survey research and secondary data analysis;
+- Statistical analysis and statistical modelling;
+- Multivariate data analysis and qualitative comparative analysis (QCA);
+- Computational social science;
+- Social network analysis (SNA);
+- Digital data collection and analysis;
+- Applications of machine learning and artificial intelligence in social research;
+- Integration of quantitative and qualitative research methods (mixed methods);
+- Diagnostic and evaluation research;
+- Data visualisation and research communication.
 
 ## Team {#team .page-section}
 
