@@ -32,6 +32,8 @@ ul.task-list li input[type="checkbox"] {
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <link href="../assets/images/logo/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -54,20 +56,93 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<meta name="robots" content="noindex, nofollow, noimageindex, nosnippet">
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-project-list .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-description','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: [],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-project-list'] = new List('listing-project-list', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-news-list .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-description','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: [],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-news-list'] = new List('listing-news-list', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://las-agh.github.io/en/">
-<link rel="canonical" href="https://las-agh.github.io/en/">
 <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">
 <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
 <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
-<link rel="stylesheet" href="../assets/css/styles-v2.css">
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../assets/css/site.css">
 <meta property="og:title" content="Social Analytics Lab">
 <meta property="og:description" content="The Social Analytics Lab at AGH&nbsp;University of Krakow uses surveys, statistics and computational methods to study society.">
 <meta property="og:site_name" content="Social Analytics Lab">
 <meta property="og:locale" content="en_US">
+<link rel="canonical" href="https://las-agh.github.io/en/">
 </head>
 
 <body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -81,6 +156,8 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" aria-label="Table of contents" class="toc-active">
   <ul class="collapse">
   <li><a href="#about" id="toc-about" class="nav-link active" data-scroll-target="#about">About</a></li>
+  <li><a href="#projects" id="toc-projects" class="nav-link" data-scroll-target="#projects">Projects</a></li>
+  <li><a href="#news" id="toc-news" class="nav-link" data-scroll-target="#news">News</a></li>
   <li><a href="#team" id="toc-team" class="nav-link" data-scroll-target="#team">Team</a></li>
   <li><a href="#contact" id="toc-contact" class="nav-link" data-scroll-target="#contact">Contact</a></li>
   </ul>
@@ -104,10 +181,15 @@ ul.task-list li input[type="checkbox"] {
         <img src="../assets/images/logo/logo-en.svg" alt="Social Analytics Lab">
       </h1>
 </header>
+<a class="back-to-top" href="#top">
+  <span aria-hidden="true">↑</span> Back to top
+</a>
 
 <nav id="TOC-body" role="doc-toc" aria-label="Table of contents">
   <ul>
   <li><a href="#about" id="toc-about-body">About</a></li>
+  <li><a href="#projects" id="toc-projects-body">Projects</a></li>
+  <li><a href="#news" id="toc-news-body">News</a></li>
   <li><a href="#team" id="toc-team-body">Team</a></li>
   <li><a href="#contact" id="toc-contact-body">Contact</a></li>
   </ul>
@@ -119,7 +201,7 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <section id="about" class="level2">
 <h2 data-anchor-id="about">About</h2>
-<p>The Social Analytics Lab (SAL) is a research group based at the Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow. We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with methods drawn from computational sociology, using diverse data sources to describe, explain and model social phenomena and processes.</p>
+<p><strong>The Social Analytics Lab (SAL)</strong> is a research group based at the <a href="https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia">Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow</a>. We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with methods drawn from computational sociology, using diverse data sources to describe, explain and model social phenomena and processes.</p>
 <p>Our aim is to conduct fundamental and applied research, carry out research and analytical projects, and provide reliable empirical evidence for academic institutions, public institutions, civil society organisations and businesses. We are committed to developing and promoting analytical methods in the social sciences and fostering interdisciplinary collaboration at the intersection of society and technology.</p>
 <p>Our research interests and areas of expertise include:</p>
 <ul>
@@ -136,15 +218,48 @@ ul.task-list li input[type="checkbox"] {
 <li>Data visualisation and research communication.</li>
 </ul>
 </section>
+<section id="projects" class="level2 page-section">
+<h2 class="page-section" data-anchor-id="projects">Projects</h2>
+<div id="listing-project-list" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+
+</div>
+<div class="listing-no-matching d-none">There are no published entries yet.</div>
+</div>
+<p><a href="../en/projects/index.html">All projects</a></p>
+</section>
+<section id="news" class="level2 page-section">
+<h2 class="page-section" data-anchor-id="news">News</h2>
+<div id="listing-news-list" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+
+</div>
+<div class="listing-no-matching d-none">There are no published entries yet.</div>
+</div>
+<p><a href="../en/news/index.html">All news</a></p>
+</section>
 <section id="team" class="level2 page-section">
 <h2 class="page-section" data-anchor-id="team">Team</h2>
 <div class="profile">
 <p><img src="../assets/images/placeholders/placeholder.png" class="profile-photo img-fluid" alt="Portrait placeholder"></p>
 <section id="dr-hab.-tomasz-masłyk-prof.-agh" class="level3 profile-details">
 <h3 data-anchor-id="dr-hab.-tomasz-masłyk-prof.-agh">dr hab. Tomasz Masłyk, prof. AGH</h3>
-<p><strong>lab lead</strong></p>
+<p><strong>Lab lead</strong></p>
 <p><a href="mailto:tomaslyk@agh.edu.pl">tomaslyk@agh.edu.pl</a></p>
-<p><a href="https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/tomaslyk">AGH profile</a>&nbsp;· <a href="https://orcid.org/0000-0001-9901-5859">ORCID</a></p>
+<div class="profile-links">
+<p><strong>Profiles</strong></p>
+<ul>
+<li><a href="https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/tomaslyk">WH AGH</a></li>
+<li><a href="https://skos.agh.edu.pl/osoba/tomasz-maslyk-5923.html">SkOs AGH</a></li>
+<li><a href="https://badap.agh.edu.pl/autor/maslyk-tomasz-005305">BaDAP</a></li>
+<li><a href="https://orcid.org/0000-0001-9901-5859">ORCID</a></li>
+<li><a href="https://scholar.google.com/citations?user=vVNfDj4AAAAJ">Google Scholar</a></li>
+<li><a href="https://www.scopus.com/authid/detail.uri?authorId=56149002100">Scopus</a></li>
+<li><a href="https://www.webofscience.com/wos/author/record/B-3242-2019">Web of Science</a></li>
+<li><a href="https://openalex.org/A5086765766">OpenAlex</a></li>
+<li><a href="https://www.smrfoundation.org/research-atlas/author/tomasz-maslyk/">NodeXL Research Atlas</a></li>
+</ul>
+</div>
 </section>
 <div class="profile-bio">
 <p>A sociologist and university professor at the Faculty of Humanities, AGH University of Krakow. His research focuses on civic engagement, social and institutional trust, political participation, and attitudes towards state institutions. He conducts research on the social functioning of people with disabilities, with particular emphasis on their agency, participation in public life, social support networks, and labour market situation. His research interests also include social cohesion and social change in rural areas. He specialises in social research methodology, with a particular focus on the quantitative analysis of empirical data, including survey data. In his research, he employs taxonomic methods, multivariate data analysis, and statistical modelling techniques.</p>
@@ -155,7 +270,22 @@ ul.task-list li input[type="checkbox"] {
 <section id="dr-dariusz-szklarczyk" class="level3 profile-details">
 <h3 data-anchor-id="dr-dariusz-szklarczyk">dr Dariusz Szklarczyk</h3>
 <p><a href="mailto:dszklarczyk@agh.edu.pl">dszklarczyk@agh.edu.pl</a></p>
-<p><a href="https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/dszklarczyk">AGH profile</a>&nbsp;· <a href="https://orcid.org/0000-0001-8859-9932">ORCID</a></p>
+<div class="profile-links">
+<p><strong>Profiles</strong></p>
+<ul>
+<li><a href="https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/dszklarczyk">WH AGH</a></li>
+<li><a href="https://skos.agh.edu.pl/osoba/dariusz-szklarczyk-9979.html">SkOs AGH</a></li>
+<li><a href="https://badap.agh.edu.pl/autor/szklarczyk-dariusz-055990">BaDAP</a></li>
+<li><a href="https://orcid.org/0000-0001-8859-9932">ORCID</a></li>
+<li><a href="https://www.scopus.com/authid/detail.uri?authorId=55803077000">Scopus</a></li>
+<li><a href="https://www.webofscience.com/wos/author/record/HHM-5315-2022">Web of Science</a></li>
+<li><a href="https://www.researchgate.net/profile/Dariusz-Szklarczyk">ResearchGate</a></li>
+<li><a href="https://www.linkedin.com/in/dariuszszklarczyk">LinkedIn</a></li>
+<li><a href="https://jagiellonian.academia.edu/DariuszSzklarczyk">Academia.edu</a></li>
+<li><a href="https://redakcja.parp.gov.pl/component/publications/author/dariusz-szklarczyk">PARP</a></li>
+<li><a href="https://polish-sociological-review.eu/Author-dariusz-szklarczyk/135473">Polish Sociological Review</a></li>
+</ul>
+</div>
 </section>
 <div class="profile-bio">
 <p>An organisational sociologist and assistant professor at the Faculty of Humanities, AGH University of Krakow. He specialises in economic sociology and innovation studies. His research focuses on cross-sector collaboration within helix models, social innovation, and regional innovation policy. He has extensive experience in the analysis and evaluation of public policies, particularly those related to innovation, economic development, and the labour market. He also conducts organisational research on leadership competencies, employee well-being, and resilience. A specialist and consultant in social research methodology and data analysis, covering quantitative, qualitative, and mixed methods. His interests include survey methodology, sampling, case study methodology, qualitative comparative analysis (QCA), and statistical data analysis in R, including modelling and statistical inference based on incomplete and imperfect data (e.g.&nbsp;non-probability samples). He frequently goes running in the forest and loves the Wolski Forest and its inhabitants.</p>
@@ -166,7 +296,15 @@ ul.task-list li input[type="checkbox"] {
 <section id="mgr-antonina-michalska-sabal" class="level3 profile-details">
 <h3 data-anchor-id="mgr-antonina-michalska-sabal">mgr Antonina Michalska-Sabal</h3>
 <p><a href="mailto:michalskasabal@agh.edu.pl">michalskasabal@agh.edu.pl</a></p>
-<p><a href="https://wh.agh.edu.pl/wydzial/doktoranci">AGH&nbsp;Faculty of Humanities doctoral student directory</a></p>
+<div class="profile-links">
+<p><strong>Profiles</strong></p>
+<ul>
+<li><a href="https://wh.agh.edu.pl/wydzial/doktoranci/michalskasabal">WH AGH</a></li>
+<li><a href="https://badap.agh.edu.pl/autor/michalska-sabal-antonina-065674">BaDAP</a></li>
+<li><a href="https://orcid.org/0009-0007-7900-8177">ORCID</a></li>
+<li><a href="https://www.linkedin.com/in/antonina-michalska-sabal-58b381b5">LinkedIn</a></li>
+</ul>
+</div>
 </section>
 <div class="profile-bio">
 <p>A PhD student at the AGH Doctoral School, sociologist, and social researcher. Her research interests focus on the labour market, its transformations and socioeconomic determinants, emerging technologies in the workplace, and public policies in the fields of employment and adult education. She is an enthusiast of survey research, secondary data analysis, official statistics, and mixed research methods. She enjoys exploring and using unconventional data sources in social research. Her interests include integrating business analytics methods and tools into social research practice. She has extensive professional experience in data analysis, data management, and process automation. Her competencies include statistical data analysis, data processing and visualisation, reporting automation, and the application of artificial intelligence in analytical work. She also has experience in agile project management, consulting, and adult education. Her academic interests compete successfully with her passion for playing the drums, jazz, spending time with friends, and forest walks. She feels at home in the forest!</p>
@@ -176,9 +314,19 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="../assets/images/members/kstawarz.png" class="profile-photo img-fluid" alt="Portrait of Krzysztof Tomasz Stawarz"></p>
 <section id="mgr-krzysztof-tomasz-stawarz" class="level3 profile-details">
 <h3 data-anchor-id="mgr-krzysztof-tomasz-stawarz">mgr Krzysztof Tomasz Stawarz</h3>
-<p>Master’s degree&nbsp;· lab member</p>
 <p><a href="mailto:stawarzk@outlook.com">stawarzk@outlook.com</a></p>
-<p><a href="https://wh.agh.edu.pl/dla-mediow/kstawarz">AGH profile</a></p>
+<div class="profile-links">
+<p><strong>Profiles</strong></p>
+<ul>
+<li><a href="https://wh.agh.edu.pl/dla-mediow/kstawarz">WH AGH</a></li>
+<li><a href="https://badap.agh.edu.pl/autor/stawarz-krzysztof-tomasz-072838">BaDAP</a></li>
+<li><a href="https://orcid.org/0009-0007-7038-6120">ORCID</a></li>
+<li><a href="https://www.researchgate.net/profile/Krzysztof-Stawarz">ResearchGate</a></li>
+<li><a href="https://www.linkedin.com/in/stawarzkrzysztof">LinkedIn</a></li>
+<li><a href="https://github.com/stawarzkrzysztof">GitHub</a></li>
+<li><a href="https://dblp.org/pid/421/6286">DBLP</a></li>
+</ul>
+</div>
 </section>
 <div class="profile-bio">
 <p>A graduate of the Faculty of Humanities, AGH University of Krakow, with a master’s degree in Social Informatics (specialisation: Artificial Intelligence and Data Mining). His research interests lie at the intersection of social sciences and information science. He is particularly interested in data visualisation, information perception and communication, official statistics, open data, and the general public’s ability to understand and use data. He has some experience in conducting research projects using quantitative, qualitative, and mixed methods. In his analytical work, he primarily uses the R and Python programming languages. He is a co-author of academic publications addressing the social, ethical, and legal aspects of artificial intelligence, its applications in the social sciences and humanities, and the use of virtual reality as a medium for philosophical experience and reflection. An admirer of functional design, minimalist aesthetics, and good typography. Outside academia, he is an enthusiast of mechanical keyboards, Casio watches, and, more recently, city cars market. His favourite forest to visit is Lasek Złotoryjski.</p>
@@ -188,33 +336,26 @@ ul.task-list li input[type="checkbox"] {
 <section id="contact" class="level2 page-section">
 <h2 class="page-section" data-anchor-id="contact">Contact</h2>
 <p><strong>Social Analytics Lab</strong><br>
-Department of Society and Technology Studies<br>
+<a href="https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia">Department of Society and Technology Studies</a><br>
 <a href="https://wh.agh.edu.pl/">Faculty of Humanities, AGH&nbsp;University of Krakow</a></p>
-<section id="contact-the-lab" class="level3">
-<h3 data-anchor-id="contact-the-lab">Contact the lab</h3>
-<dl>
-<dt>Postal address</dt>
-<dd>
-<em>To be added.</em>
-</dd>
-<dt>Email</dt>
-<dd>
-<em>To be added.</em>
-</dd>
-</dl>
-</section>
-<section id="communication-channels" class="level3">
-<h3 data-anchor-id="communication-channels">Communication channels</h3>
-<p><em>Links to be added.</em></p>
+<p>Contact email:<br>
+<a href="mailto:tomaslyk@agh.edu.pl">tomaslyk@agh.edu.pl</a></p>
+<section id="lab-profiles" class="level3">
+<h3 data-anchor-id="lab-profiles">Lab profiles</h3>
+<div class="profile-links">
+<ul>
+<li><span class="profile-link-placeholder">LinkedIn</span></li>
+<li><a href="https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spoecznej--social-analytics-lab-00623?limit=20&amp;language=en">BaDAP</a></li>
+<li><a href="https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spolecznej--social-analytics-lab-00623/">AGH research offer</a></li>
+</ul>
+</div>
+
 
 
 </section>
 </section>
 
 </main> <!-- /main -->
-<a class="back-to-top" href="#top">
-  <span aria-hidden="true">↑</span> Back to top
-</a>
 <script type="application/javascript">
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>

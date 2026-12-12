@@ -74,6 +74,35 @@ a:focus-visible, #top:focus-visible {
 
 #top { scroll-margin-top: 2rem; }
 
+.publication-title {
+  margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.publication-title .title {
+  margin: 0 0 .65rem;
+  font-size: clamp(2rem, 4.7vw, 3rem);
+  overflow-wrap: anywhere;
+}
+
+.publication-back, .publication-date {
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.publication-description { margin-bottom: .5rem; }
+.publication-title > :last-child { margin-bottom: 0; }
+
+.quarto-listing .quarto-post .metadata {
+  font-family: inherit;
+}
+
+.quarto-listing:not(:has(.quarto-post)) .listing-no-matching {
+  display: block !important;
+  color: var(--muted);
+}
+
+.quarto-listing + p { margin-top: 1rem; }
+
 #quarto-document-content {
   min-width: 0;
   margin-bottom: var(--section-gap);
@@ -198,6 +227,40 @@ section.page-section {
 .profile h3 { margin: 0 0 .45rem; }
 .profile h3 + p { color: var(--muted); }
 .profile :is(.profile-details, .profile-bio) > :last-child { margin-bottom: 0; }
+
+.profile-links {
+  min-width: 0;
+  font-size: .875rem;
+}
+
+.profile-links p { margin: 0 0 .4rem; }
+
+.profile-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.profile-links li { min-width: 0; }
+
+.profile-links :is(a, .profile-link-placeholder) {
+  display: block;
+  padding: .2rem .55rem;
+  border-radius: 0;
+  background: var(--lichen);
+  color: var(--forest);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.profile-links .profile-link-placeholder { color: var(--muted); }
+
+.profile-links a:hover, .profile-links a:focus-visible {
+  text-decoration: underline;
+}
 
 /* Powrót na początek strony */
 .quarto-margin-footer {

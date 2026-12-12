@@ -1,0 +1,14 @@
+---
+title: "News headline goes here"
+description: "Summarise the news in one or two sentences."
+date: "2000-01-01" # Replace with the publication date in YYYY-MM-DD format.
+draft: true
+---
+
+## What happened
+
+Explain what took place, when and who took part.
+
+## Results and next steps
+
+Describe the outcome or what happens next. Link to the relevant project page if available.

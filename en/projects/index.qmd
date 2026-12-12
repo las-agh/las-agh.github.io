@@ -1,0 +1,14 @@
+---
+title: "Projects"
+description: "Research and analytical projects at the Social Analytics Lab, AGH University of Krakow."
+publication-archive: true
+toc: false
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/projekty/">
+    <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/projects/">
+listing:
+  contents: "*/index.qmd"
+  fields: [title, description, date]
+  sort: "date desc"
+---

@@ -1,0 +1,22 @@
+---
+title: "Project title goes here"
+description: "Summarise the project in one or two sentences."
+date: "2000-01-01" # Replace with the publication date in YYYY-MM-DD format.
+draft: true
+---
+
+## Project aim
+
+Describe the research question or the problem the team is addressing.
+
+## Methods
+
+Describe the data sources, methods and scope of the work.
+
+## Team and partners
+
+List the people and organisations that can be named publicly.
+
+## Results
+
+Describe the current stage of the project or link to published results.

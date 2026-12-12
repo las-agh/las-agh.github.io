@@ -1,0 +1,14 @@
+---
+title: "Tytuł aktualności do uzupełnienia"
+description: "Wpisz jedno lub dwa zdania o tym, czego dotyczy wpis."
+date: "2000-01-01" # Zastąp datą publikacji w formacie RRRR-MM-DD.
+draft: true
+---
+
+## Co się wydarzyło
+
+Napisz, co się stało, kiedy i kto wziął w tym udział.
+
+## Efekty i dalsze kroki
+
+Opisz rezultaty lub kolejne działania. Jeśli dotyczą innego projektu na stronie, dodaj odnośnik.

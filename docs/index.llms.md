@@ -1,0 +1,133 @@
+# ![Laboratorium Analityki Społecznej](./assets/images/logo/logo-pl.svg)
+
+[↑ Wróć na górę](#top)
+
+- [O nas](#about)
+- [Projekty](#projects)
+- [Aktualności](#news)
+- [Zespół](#team)
+- [Kontakt](#contact)
+
+[PL](./) / [EN](./en/)
+
+## O nas
+
+**Laboratorium Analityki Społecznej (LAS)** to grupa badawcza działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). Specjalizujemy się w metodologii badań społecznych oraz zastosowaniu metod ilościowych i obliczeniowych w naukach społecznych. Łączymy klasyczne podejścia badawcze z metodami socjologii obliczeniowej (*computational sociology*), wykorzystując różnorodne źródła danych do opisu, wyjaśniania i modelowania zjawisk oraz procesów społecznych.
+
+Naszym celem jest prowadzenie badań naukowych i stosowanych, realizacja projektów badawczo-analitycznych oraz dostarczanie rzetelnej wiedzy empirycznej na potrzeby środowiska akademickiego, instytucji publicznych, organizacji społecznych i podmiotów gospodarczych. Dążymy do rozwijania i upowszechniania metod analitycznych w naukach społecznych oraz budowania współpracy interdyscyplinarnej na styku nauk społecznych i technologii.
+
+Nasze zainteresowania badawcze i kompetencje obejmują:
+
+- metodologię i projektowanie badań społecznych;
+- badania sondażowe oraz analizę danych zastanych;
+- analizę statystyczną i modelowanie statystyczne;
+- wielowymiarową i konfiguracyjną analizę danych (QCA);
+- obliczeniowe nauki społeczne (*computational social science*);
+- analizę sieci społecznych (SNA);
+- pozyskiwanie i analizę danych ze źródeł cyfrowych;
+- zastosowanie uczenia maszynowego i sztucznej inteligencji w badaniach społecznych;
+- integrację metod ilościowych i jakościowych (*mixed methods*);
+- badania diagnostyczne i ewaluacyjne;
+- wizualizację danych i komunikację wyników badań.
+
+## Projekty
+
+[Wszystkie projekty](projekty/index.llms.md)
+
+## Aktualności
+
+[Wszystkie aktualności](aktualnosci/index.llms.md)
+
+## Zespół
+
+![Miejsce na portret](assets/images/placeholders/placeholder.png)
+
+### Dr hab. Tomasz Masłyk, prof. AGH
+
+**Kierownik laboratorium**
+
+<tomaslyk@agh.edu.pl>
+
+**Profile**
+
+- [WH AGH](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/tomaslyk)
+- [SkOs AGH](https://skos.agh.edu.pl/osoba/tomasz-maslyk-5923.html)
+- [BaDAP](https://badap.agh.edu.pl/autor/maslyk-tomasz-005305)
+- [ORCID](https://orcid.org/0000-0001-9901-5859)
+- [Google Scholar](https://scholar.google.com/citations?user=vVNfDj4AAAAJ)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=56149002100)
+- [Web of Science](https://www.webofscience.com/wos/author/record/B-3242-2019)
+- [OpenAlex](https://openalex.org/A5086765766)
+- [NodeXL Research Atlas](https://www.smrfoundation.org/research-atlas/author/tomasz-maslyk/)
+
+Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyką związaną z aktywnością obywatelską, zaufaniem społecznym i instytucjonalnym, partycypacją polityczną oraz postawami wobec instytucji państwa. Prowadzi badania nad społecznym funkcjonowaniem osób z niepełnosprawnościami, w szczególności ich podmiotowością, uczestnictwem w życiu publicznym, sieciami wsparcia społecznego i sytuacją na rynku pracy. Jego zainteresowania badawcze obejmują także spójność społeczną oraz zmiany społeczne na obszarach wiejskich. Specjalizuje się w metodologii badań społecznych, ze szczególnym uwzględnieniem ilościowej analizy danych empirycznych, w tym danych sondażowych. W swoich badaniach wykorzystuje metody taksonomiczne, wielowymiarową analizę danych oraz techniki modelowania statystycznego.
+
+![Portret Dariusza Szklarczyka](assets/images/members/dszklarczyk.png)
+
+### Dr Dariusz Szklarczyk
+
+<dszklarczyk@agh.edu.pl>
+
+**Profile**
+
+- [WH AGH](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/dszklarczyk)
+- [SkOs AGH](https://skos.agh.edu.pl/osoba/dariusz-szklarczyk-9979.html)
+- [BaDAP](https://badap.agh.edu.pl/autor/szklarczyk-dariusz-055990)
+- [ORCID](https://orcid.org/0000-0001-8859-9932)
+- [Scopus](https://www.scopus.com/authid/detail.uri?authorId=55803077000)
+- [Web of Science](https://www.webofscience.com/wos/author/record/HHM-5315-2022)
+- [ResearchGate](https://www.researchgate.net/profile/Dariusz-Szklarczyk)
+- [LinkedIn](https://www.linkedin.com/in/dariuszszklarczyk)
+- [Academia.edu](https://jagiellonian.academia.edu/DariuszSzklarczyk)
+- [PARP](https://redakcja.parp.gov.pl/component/publications/author/dariusz-szklarczyk)
+- [Polish Sociological Review](https://polish-sociological-review.eu/Author-dariusz-szklarczyk/135473)
+
+Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się w zagadnieniach socjologii ekonomicznej i badaniach innowacji. Zajmuje się współpracą międzysektorową w modelach helisowych, innowacjami społecznymi i regionalną polityką innowacyjną. Posiada bogate doświadczenie w analizie i ewaluacji polityk publicznych, w szczególności dotyczących innowacyjności, rozwoju gospodarczego i rynku pracy. Prowadzi również badania organizacji związane z kompetencjami liderskimi, dobrostanem pracowników oraz rezyliencją. Specjalista i konsultant w dziedzinie metodologii badań społecznych i analizy danych (ilościowych, jakościowych, mieszanych). Interesuje się m.in. metodologią badań sondażowych, doborem próby, metodologią studium przypadku i QCA oraz statystyczną analizą danych w środowisku R, w tym technikami modelowania i wnioskowania z danych niepełnych i niedoskonałych (np. prób nielosowych). Dużo biega po lesie, uwielbia Las Wolski i jego mieszkańców.
+
+![Portret Antoniny Michalskiej-Sabal](assets/images/members/amichalska-sabal.png)
+
+### Mgr Antonina Michalska-Sabal
+
+<michalskasabal@agh.edu.pl>
+
+**Profile**
+
+- [WH AGH](https://wh.agh.edu.pl/wydzial/doktoranci/michalskasabal)
+- [BaDAP](https://badap.agh.edu.pl/autor/michalska-sabal-antonina-065674)
+- [ORCID](https://orcid.org/0009-0007-7900-8177)
+- [LinkedIn](https://www.linkedin.com/in/antonina-michalska-sabal-58b381b5)
+
+Doktorantka Szkoły Doktorskiej AGH, socjolożka i badaczka społeczna. Jej zainteresowania badawcze koncentrują się wokół problematyki rynku pracy, jego przemian i uwarunkowań społeczno-ekonomicznych, nowych technologii w kontekście zawodowym, a także polityk publicznych w obszarze pracy i edukacji dorosłych. Entuzjastka badań sondażowych, analizy danych zastanych, statystyki publicznej oraz mieszanych metod badawczych. Lubi poszukiwać i wykorzystywać niestandardowe źródła danych w badaniach społecznych. Interesuje ją m.in. łączenie metod i narzędzi analityki biznesowej z warsztatem badacza społecznego. Posiada wieloletnie doświadczenie biznesowe w obszarze analizy i zarządzania danymi oraz automatyzacji procesów. Jej kompetencje obejmują statystyczną analizę danych, ich przetwarzanie i wizualizację, automatyzację raportowania oraz wykorzystanie sztucznej inteligencji w pracy analitycznej. Ma również doświadczenie w zwinnym zarządzaniu projektami, doradztwie oraz dydaktyce osób dorosłych. Zainteresowania naukowe skutecznie konkurują z jej zamiłowaniem do perkusji, jazzu, spotkań z przyjaciółmi i leśnych wędrówek. W lesie czuje się dobrze!
+
+![Portret Krzysztofa Tomasza Stawarza](assets/images/members/kstawarz.png)
+
+### Mgr Krzysztof Tomasz Stawarz
+
+<stawarzk@outlook.com>
+
+**Profile**
+
+- [WH AGH](https://wh.agh.edu.pl/dla-mediow/kstawarz)
+- [BaDAP](https://badap.agh.edu.pl/autor/stawarz-krzysztof-tomasz-072838)
+- [ORCID](https://orcid.org/0009-0007-7038-6120)
+- [ResearchGate](https://www.researchgate.net/profile/Krzysztof-Stawarz)
+- [LinkedIn](https://www.linkedin.com/in/stawarzkrzysztof)
+- [GitHub](https://github.com/stawarzkrzysztof)
+- [DBLP](https://dblp.org/pid/421/6286)
+
+Absolwent Wydziału Humanistycznego AGH, magister Informatyki Społecznej (specjalność: Sztuczna Inteligencja i Data Mining). Jego zainteresowania naukowe sytuują się na styku nauk społecznych oraz nauk o informacji. Szczególnie interesuje się wizualizacją danych, percepcją i komunikacją informacji, statystyką publiczną, otwartymi danymi oraz kompetencjami społeczeństwa w zakresie ich rozumienia i wykorzystywania. Posiada podstawowe doświadczenie w realizacji projektów badawczych z wykorzystaniem metod ilościowych, jakościowych i mieszanych. W swoim warsztacie analitycznym wykorzystuje przede wszystkim języki programowania R i Python. Współautor publikacji naukowych poświęconych społecznym, etycznym i prawnym aspektom sztucznej inteligencji, jej zastosowaniom w naukach społecznych i humanistycznych, a także wykorzystaniu rzeczywistości wirtualnej jako narzędzia doświadczenia i refleksji filozoficznej. Miłośnik funkcjonalnego designu, minimalistycznego wzornictwa i dobrej typografii. Prywatnie entuzjasta klawiatur mechanicznych, zegarków Casio oraz, od niedawna, motoryzacji miejskiej. Najchętniej odwiedzanym lasem jest Lasek Złotoryjski.
+
+## Kontakt
+
+**Laboratorium Analityki Społecznej**\
+[Katedra Studiów nad Społeczeństwem i Technologią](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia)\
+[Wydział Humanistyczny AGH w Krakowie](https://wh.agh.edu.pl/)
+
+E-mail korespondencyjny:\
+<tomaslyk@agh.edu.pl>
+
+### Profile laboratorium
+
+- LinkedIn
+- [BaDAP](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spolecznej--social-analytics-lab-00623?language=pl)
+- [Oferta badawcza AGH](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spolecznej--social-analytics-lab-00623/)

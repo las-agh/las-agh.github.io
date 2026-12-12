@@ -1,0 +1,14 @@
+---
+title: "News"
+description: "News, event reports and updates from the Social Analytics Lab, AGH University of Krakow."
+publication-archive: true
+toc: false
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/aktualnosci/">
+    <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/news/">
+listing:
+  contents: "*/index.qmd"
+  fields: [title, description, date]
+  sort: "date desc"
+---

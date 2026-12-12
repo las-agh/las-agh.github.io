@@ -1,0 +1,14 @@
+---
+title: "Projekty"
+description: "Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH."
+publication-archive: true
+toc: false
+include-in-header:
+  text: |
+    <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/projekty/">
+    <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/projects/">
+listing:
+  contents: "*/index.qmd"
+  fields: [title, description, date]
+  sort: "date desc"
+---

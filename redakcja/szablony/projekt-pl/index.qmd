@@ -1,0 +1,22 @@
+---
+title: "Tytuł projektu do uzupełnienia"
+description: "Wpisz jedno lub dwa zdania o projekcie."
+date: "2000-01-01" # Zastąp datą publikacji w formacie RRRR-MM-DD.
+draft: true
+---
+
+## Cel projektu
+
+Opisz pytanie badawcze lub problem, którym zajmuje się zespół.
+
+## Jak pracujemy
+
+Opisz źródła danych, metody i zakres prac.
+
+## Zespół i partnerzy
+
+Wymień osoby i instytucje, które można wskazać publicznie.
+
+## Rezultaty
+
+Opisz stan prac lub dodaj odnośniki do opublikowanych wyników.

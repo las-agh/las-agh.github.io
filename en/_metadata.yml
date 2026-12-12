@@ -4,9 +4,11 @@ language-switch-label: "Language selection"
 language:
   skip-to-content: "Skip to main content"
   toc-title-website: "Table of contents"
+  listing-page-no-matches: "There are no published entries yet."
 open-graph:
   site-name: "Social Analytics Lab"
   locale: en_US
 format:
   html:
     title-prefix: "Social Analytics Lab"
+    margin-footer: ../_includes/back-to-top-en.html

@@ -4,6 +4,10 @@ project:
   render:
     - index.qmd
     - en/index.qmd
+    - "projekty/**/*.qmd"
+    - "aktualnosci/**/*.qmd"
+    - "en/projects/**/*.qmd"
+    - "en/news/**/*.qmd"
   resources:
     - assets/fonts/
     - assets/images/
@@ -12,13 +16,13 @@ project:
 
 website:
   title: "Laboratorium Analityki Społecznej"
-  # W podglądzie pomijamy site-url, żeby Quarto nie generowało mapy witryny.
+  site-url: https://las-agh.github.io/
   description: "Grupa badawcza Wydziału Humanistycznego AGH zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych."
   favicon: assets/images/logo/favicon.svg
   search: false
   open-graph:
     locale: pl_PL
-  llms-txt: false
+  llms-txt: true
 
 format:
   html:
@@ -26,7 +30,10 @@ format:
     theme: default
     minimal: true
     fig-responsive: true
-    css: assets/css/styles-v2.css
+    css: assets/css/site.css
+    canonical-url: true
+    date-format: long
+    margin-footer: _includes/back-to-top-pl.html
     template-partials:
       - /_includes/title-block.html
       - /_includes/toc.html
@@ -45,5 +52,6 @@ language-switch-label: "Wybór języka"
 language:
   skip-to-content: "Przejdź do treści głównej"
   toc-title-website: "Spis treści"
+  listing-page-no-matches: "Nie ma jeszcze opublikowanych wpisów."
 search: false
 image: false

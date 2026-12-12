@@ -1,0 +1,12 @@
+# Laboratorium Analityki Społecznej
+
+> Grupa badawcza Wydziału Humanistycznego AGH zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych.
+
+## Pages
+
+- [News](https://las-agh.github.io/en/news/index.llms.md)
+- [Aktualności](https://las-agh.github.io/aktualnosci/index.llms.md)
+- [Social Analytics Lab](https://las-agh.github.io/en/index.llms.md)
+- [Laboratorium Analityki Społecznej](https://las-agh.github.io/index.llms.md)
+- [Projekty](https://las-agh.github.io/projekty/index.llms.md)
+- [Projects](https://las-agh.github.io/en/projects/index.llms.md)

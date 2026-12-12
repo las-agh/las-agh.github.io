@@ -1,3 +1,25 @@
+$if(publication-page)$
+<header class="publication-title quarto-title-block" id="top" tabindex="-1">
+  <p class="publication-back">
+    $if(publication-archive)$
+      $if(english)$
+      <a href="/en/"><span aria-hidden="true">←</span> Home</a>
+      $else$
+      <a href="/"><span aria-hidden="true">←</span> Strona główna</a>
+      $endif$
+    $else$
+    <a href="$publication-index-url$"><span aria-hidden="true">←</span> $publication-index-label$</a>
+    $endif$
+  </p>
+  <h1 class="title">$title$</h1>
+  $if(description)$
+  <p class="publication-description">$description$</p>
+  $endif$
+  $if(date)$
+  <p class="publication-date">$date$</p>
+  $endif$
+</header>
+$else$
 <header class="site-logo quarto-title-block" id="top" tabindex="-1">
   <h1 class="title">
     $if(english)$
@@ -7,3 +29,7 @@
     $endif$
   </h1>
 </header>
+$endif$
+<a class="back-to-top" href="#top">
+  <span aria-hidden="true">↑</span> $if(english)$Back to top$else$Wróć na górę$endif$
+</a>
