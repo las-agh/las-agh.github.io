@@ -3,6 +3,7 @@ title: "Social Analytics Lab"
 description: "The Social Analytics Lab at AGH University of Krakow uses surveys, statistics and computational methods to study society."
 include-in-header:
   text: |
+    <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/logo/favicon-en.png">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://las-agh.github.io/en/">
     <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">

@@ -1,5 +1,8 @@
 lang: en
 english: true
+include-in-header:
+  text: |
+    <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/logo/favicon-en.png">
 language-switch-label: "Language selection"
 language:
   skip-to-content: "Skip to main content"

@@ -18,7 +18,6 @@ website:
   title: "Laboratorium Analityki Społecznej"
   site-url: https://las-agh.github.io/
   description: "Grupa badawcza Wydziału Humanistycznego AGH zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych."
-  favicon: assets/images/logo/favicon.svg
   search: false
   open-graph:
     locale: pl_PL

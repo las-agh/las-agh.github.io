@@ -1,3 +1,6 @@
 publication-page: true
 publication-index-url: /projekty/
 publication-index-label: Wszystkie projekty
+include-in-header:
+  text: |
+    <link rel="icon" type="image/svg+xml" href="/assets/images/logo/favicon.svg">

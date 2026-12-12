@@ -3,6 +3,7 @@ title: "Laboratorium Analityki Społecznej"
 description: "Laboratorium Analityki Społecznej AGH prowadzi badania społeczne z wykorzystaniem sondaży, statystyki i metod obliczeniowych."
 include-in-header:
   text: |
+    <link rel="icon" type="image/svg+xml" href="/assets/images/logo/favicon.svg">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://las-agh.github.io/">
     <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">

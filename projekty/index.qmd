@@ -5,6 +5,7 @@ publication-archive: true
 toc: false
 include-in-header:
   text: |
+    <link rel="icon" type="image/svg+xml" href="/assets/images/logo/favicon.svg">
     <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/projekty/">
     <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/projects/">
 listing:
