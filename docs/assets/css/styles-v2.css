@@ -66,6 +66,10 @@ a:focus-visible, #top:focus-visible {
   display: block;
   width: min(100%, var(--logo-width));
   height: auto;
+  /* Proporcje polskiego, szerszego znaku wyznaczają wspólny obszar. */
+  aspect-ratio: 790.05667 / 300;
+  object-fit: contain;
+  object-position: left center;
 }
 
 #top { scroll-margin-top: 2rem; }
