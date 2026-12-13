@@ -26,7 +26,7 @@ listing:
 ---
 
 ## About {#about}
-**The Social Analytics Lab (SAL)** is a research group based at the [Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with methods drawn from computational sociology, using diverse data sources to describe, explain and model social phenomena and processes.
+**The Social Analytics Lab (SAL)** is a research group based at the [Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with modern methods of data analysis, using diverse data sources to describe, explain and model social phenomena and processes.
 
 Our aim is to conduct fundamental and applied research, carry out research and analytical projects, and provide reliable empirical evidence for academic institutions, public institutions, civil society organisations and businesses. We are committed to developing and promoting analytical methods in the social sciences and fostering interdisciplinary collaboration at the intersection of society and technology.
 
@@ -36,7 +36,6 @@ Our research interests and areas of expertise include:
 - Survey research and secondary data analysis;
 - Statistical analysis and statistical modelling;
 - Multivariate data analysis and qualitative comparative analysis (QCA);
-- Computational social science;
 - Social network analysis (SNA);
 - Digital data collection and analysis;
 - Applications of machine learning and artificial intelligence in social research;
