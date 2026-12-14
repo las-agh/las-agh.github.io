@@ -44,6 +44,7 @@ class Page(HTMLParser):
         self.archive = False
         self.project_id = ""
         self.date = ""
+        self.agreement_signed = False
         self.updated = ""
         self.heading = ""
         self.description = ""
@@ -85,6 +86,7 @@ class Page(HTMLParser):
                 self.profile["links"].append(href)
         if "publication-start" in classes:
             self.date = attributes.get("datetime", "")
+            self.agreement_signed = "data-agreement-signed" in attributes
         if "publication-updated" in classes:
             self.updated = attributes.get("datetime", "")
         roles = {"person-name", "project-partner", "project-funder", "project-output",

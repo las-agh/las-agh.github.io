@@ -71,7 +71,7 @@ def graph_for(page, translation, home, archive, items):
                 "@type": "ResearchProject",
                 "@id": base + "#project-" + page.project_id,
             })
-            if page.date:
+            if page.date and not page.agreement_signed:
                 entity["foundingDate"] = page.date
             if translation:
                 entity["alternateName"] = translation.heading

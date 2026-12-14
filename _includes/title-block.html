@@ -24,7 +24,7 @@ $if(publication-page)$
   <p class="publication-date">$if(english)$By$else$Autorstwo$endif$ $for(author-meta)$<span class="publication-author">$author-meta$</span>$sep$, $endfor$</p>
   $endif$
   $if(date)$
-  <p class="publication-date">$if(project-page)$$if(english)$Since:$else$Od:$endif$&nbsp;$endif$$if(publication-date)$<time class="publication-start" datetime="$publication-date$">$date$</time>$else$$date$$endif$</p>
+  <p class="publication-date">$if(project-page)$$if(english)$Since:$else$Od:$endif$&nbsp;$endif$$if(publication-date)$<time class="publication-start"$if(agreement-signed)$ data-agreement-signed$endif$ datetime="$publication-date$">$date$</time>$else$$date$$endif$</p>
   $endif$
   $if(content-updated)$
   <p class="publication-date">$if(english)$Updated$else$Aktualizacja$endif$ <time class="publication-updated" datetime="$content-updated$">$content-updated$</time></p>

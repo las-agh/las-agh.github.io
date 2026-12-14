@@ -34,7 +34,7 @@ Our research interests and areas of expertise include:
 
 - [AGH Centre for Accessibility Knowledge (CWD AGH) → Analysis of Polish and European data on disability and barriers to education for the AGH Centre for Accessibility Knowledge. Since: December 14, 2026 ](../en/projects/cwd/)
 - [Agreement with the Kraków Labour Office (GUP) → Joint research with the Kraków Labour Office on the labour market and the effectiveness of employment support, using data from the Syriusz system. Since: September 15, 2026 ](../en/projects/gup/)
-- [Leadership Competency Index (IKL) → Recurring research on leadership competencies in organisations Since: January 1, 2025 ](../en/projects/ikl/)
+- [Leadership Competency Index (IKL) → Recurring research on leadership competencies in organisations Since: February 19, 2025 ](../en/projects/ikl/)
 
 ### Completed projects
 
@@ -80,7 +80,6 @@ A sociologist and university professor at the Faculty of Humanities, AGH Univers
 - [Web of Science](https://www.webofscience.com/wos/author/record/HHM-5315-2022)
 - [ResearchGate](https://www.researchgate.net/profile/Dariusz-Szklarczyk)
 - [LinkedIn](https://www.linkedin.com/in/dariuszszklarczyk)
-- [Academia.edu](https://jagiellonian.academia.edu/DariuszSzklarczyk)
 - [PARP](https://redakcja.parp.gov.pl/component/publications/author/dariusz-szklarczyk)
 - [Polish Sociological Review](https://polish-sociological-review.eu/Author-dariusz-szklarczyk/135473)
 

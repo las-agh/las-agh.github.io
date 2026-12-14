@@ -35,7 +35,7 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 
 - [Centrum Wiedzy o Dostępności AGH (CWD AGH) → Analiza polskich i europejskich danych o niepełnosprawności i barierach w dostępie do kształcenia w ramach projektu CWD AGH. Od: 14 grudnia 2026 ](./projekty/projekt_CWD/)
 - [Porozumienie z Grodzkim Urzędem Pracy (GUP) → Współpraca z Grodzkim Urzędem Pracy w Krakowie nad analizą rynku pracy i skutecznością wsparcia z wykorzystaniem danych z systemu Syriusz. Od: 15 września 2026 ](./projekty/projekt_GUP/)
-- [Indeks Kompetencji Liderskich → Cykliczne badania oczekiwań pracowników i menedżerów wobec liderów oraz kompetencji liderskich ważnych dla organizacji. Od: 1 stycznia 2025 ](./projekty/projekt_IKL/)
+- [Indeks Kompetencji Liderskich → Cykliczne badania oczekiwań pracowników i menedżerów wobec liderów oraz kompetencji liderskich ważnych dla organizacji. Od: 19 lutego 2025 ](./projekty/projekt_IKL/)
 
 ### Ukończone projekty
 
@@ -81,7 +81,6 @@ Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyk�
 - [Web of Science](https://www.webofscience.com/wos/author/record/HHM-5315-2022)
 - [ResearchGate](https://www.researchgate.net/profile/Dariusz-Szklarczyk)
 - [LinkedIn](https://www.linkedin.com/in/dariuszszklarczyk)
-- [Academia.edu](https://jagiellonian.academia.edu/DariuszSzklarczyk)
 - [PARP](https://redakcja.parp.gov.pl/component/publications/author/dariusz-szklarczyk)
 - [Polish Sociological Review](https://polish-sociological-review.eu/Author-dariusz-szklarczyk/135473)
 

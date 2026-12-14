@@ -242,8 +242,13 @@ def main():
                     entity = typed.get(kind, {})
                     dates = doc.values("time", "datetime", **{"class": "publication-start"})
                     field = "datePublished" if archive in NEWS else "foundingDate"
-                    check(len(dates) == 1 and date.fromisoformat(dates[0]).isoformat() == dates[0] == entity.get(field),
-                          f"{path}: missing or mismatched visible ISO date")
+                    agreement_signed = kind == "ResearchProject" and any(
+                        tag == "time" and "data-agreement-signed" in attrs for tag, attrs in doc.tags
+                    )
+                    check(len(dates) == 1 and date.fromisoformat(dates[0]).isoformat() == dates[0],
+                          f"{path}: missing or invalid visible ISO date")
+                    expected_date = None if agreement_signed else dates[0]
+                    check(entity.get(field) == expected_date, f"{path}: mismatched {field}")
                     check(entity.get("url") == url and bool(entity.get("description")), f"{path}: missing {kind} entity")
                     if kind == "ResearchProject":
                         project_id = entity.get("@id", "")
