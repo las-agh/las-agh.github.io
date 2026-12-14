@@ -1,6 +1,6 @@
 [← Wszystkie projekty](../../projekty/)
 
-# Indeks Kompetencji Liderskich
+# Indeks Kompetencji Liderskich (IKL)
 
 Cykliczne badania oczekiwań pracowników i menedżerów wobec liderów oraz kompetencji liderskich ważnych dla organizacji.
 

@@ -1,9 +1,9 @@
 ---
-title: "Indeks Kompetencji Liderskich"
+title: "Indeks Kompetencji Liderskich (IKL)"
 description: "Cykliczne badania oczekiwań pracowników i menedżerów wobec liderów oraz kompetencji liderskich ważnych dla organizacji."
-date: &publication-date "2025-02-19"
+date: "2025-02-19"
 agreement-signed: true
-publication-date: *publication-date
+publication-date: "2025-02-19"
 project-id: ikl
 draft: false
 translation-url: /en/projects/ikl/

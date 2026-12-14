@@ -1,8 +1,8 @@
 ---
 title: "Porozumienie z Grodzkim Urzędem Pracy (GUP)"
 description: "Współpraca z Grodzkim Urzędem Pracy w Krakowie nad analizą rynku pracy i skutecznością wsparcia z wykorzystaniem danych z systemu Syriusz."
-date: &publication-date "2026-09-15"
-publication-date: *publication-date
+date: "2026-09-15"
+publication-date: "2026-09-15"
 project-id: gup
 draft: false
 translation-url: /en/projects/gup/

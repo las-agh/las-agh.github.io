@@ -1,8 +1,8 @@
 ---
 title: "Tytuł projektu do uzupełnienia"
 description: "Wpisz jedno lub dwa zdania o projekcie."
-date: &publication-date "2000-01-01" # Zastąp datą rozpoczęcia projektu w formacie RRRR-MM-DD.
-publication-date: *publication-date
+date: "2000-01-01" # Zastąp datą rozpoczęcia projektu w formacie RRRR-MM-DD.
+publication-date: "2000-01-01"
 project-id: "nazwa-projektu-do-uzupelnienia"
 draft: true
 # translation-url: "/en/projects/nazwa-projektu/"

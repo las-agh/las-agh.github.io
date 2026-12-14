@@ -1,8 +1,8 @@
 ---
 title: "AGH Accessibility Knowledge Centre (CWD AGH)"
 description: "Analysis of Polish and European data on disability and barriers to education for the AGH Accessibility Knowledge Centre."
-date: &publication-date "2026-12-14"
-publication-date: *publication-date
+date: "2026-12-14"
+publication-date: "2026-12-14"
 project-id: cwd
 draft: false
 ---

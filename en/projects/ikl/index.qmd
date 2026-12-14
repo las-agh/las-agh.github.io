@@ -1,9 +1,9 @@
 ---
 title: "Leadership Competence Index (IKL)"
 description: "Recurring research on leadership competencies in organisations"
-date: &publication-date "2025-02-19"
+date: "2025-02-19"
 agreement-signed: true
-publication-date: *publication-date
+publication-date: "2025-02-19"
 project-id: ikl
 draft: false
 ---

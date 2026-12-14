@@ -19,7 +19,7 @@ Projekt trafia na listę w języku, w którym go dodano. Po opublikowaniu pier
 
 ## 2. Uzupełnij plik
 
-Otwórz `index.qmd` w nowym folderze. Na górze, między liniami z trzema myślnikami, wpisz tytuł i jedno- lub dwuzdaniowy opis. W polu `date` podaj datę rozpoczęcia projektu lub datę publikacji aktualności w formacie `RRRR-MM-DD`. Krótki opis pojawi się na listach i w metadanych strony. Zostaw wiersz `publication-date: *publication-date` z szablonu. Pobiera datę z pola `date` na potrzeby odczytu maszynowego. Zostaw `draft: true` na czas pracy.
+Otwórz `index.qmd` w nowym folderze. Na górze, między liniami z trzema myślnikami, wpisz tytuł i jedno- lub dwuzdaniowy opis. W polach `date` i `publication-date` wpisz tę samą datę rozpoczęcia projektu lub publikacji aktualności w formacie `"RRRR-MM-DD"`. Quarto wyświetla datę z pola `date`, a `publication-date` zachowuje ją w formacie do odczytu maszynowego. Krótki opis pojawi się na listach i w metadanych strony. Zostaw `draft: true` na czas pracy.
 
 W projekcie uzupełnij `project-id` krótkim, niezmiennym identyfikatorem, np. `badanie-dojazdow`. W obu językach użyj tego samego identyfikatora. W aktualności możesz dodać `author` z nazwiskiem autora, a po istotnej zmianie treści pole `content-updated` z datą w formacie `RRRR-MM-DD`.
 

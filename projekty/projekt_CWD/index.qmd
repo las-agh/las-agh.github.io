@@ -1,8 +1,8 @@
 ---
 title: "Centrum Wiedzy o Dostępności AGH (CWD AGH)"
 description: "Analiza polskich i europejskich danych o niepełnosprawności i barierach w dostępie do kształcenia w ramach projektu CWD AGH."
-date: &publication-date "2026-12-14"
-publication-date: *publication-date
+date: "2026-12-14"
+publication-date: "2026-12-14"
 project-id: cwd
 draft: false
 translation-url: /en/projects/cwd/

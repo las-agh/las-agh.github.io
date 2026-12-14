@@ -1,8 +1,8 @@
 ---
 title: "Agreement with the Kraków Municipal Labour Office (GUP)"
 description: "Joint research with the Kraków Municipal Labour Office on the labour market and the effectiveness of employment support, using data from the Syriusz system."
-date: &publication-date "2026-09-15"
-publication-date: *publication-date
+date: "2026-09-15"
+publication-date: "2026-09-15"
 project-id: gup
 draft: false
 ---
