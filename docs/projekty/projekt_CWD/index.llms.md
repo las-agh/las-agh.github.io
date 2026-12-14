@@ -6,8 +6,6 @@ Analiza polskich i europejskich danych o niepełnosprawności i barierach w 
 
 Od: 14 grudnia 2026
 
-[↑ Wróć na górę](#top)
-
 - [O projekcie](#o-projekcie)
 
 [PL](../../) / [EN](../../en/)

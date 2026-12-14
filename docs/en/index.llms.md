@@ -1,6 +1,4 @@
-# Social Analytics Lab ![](../assets/images/logo/logo-en.svg)
-
-[↑ Back to top](#top)
+# [Social Analytics Lab ![](../assets/images/logo/logo-en.min.svg)](../en/)
 
 - [About](#about)
 - [Projects](#projects)

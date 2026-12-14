@@ -44,10 +44,10 @@ Odnośnik dodasz zapisem `[Tekst odnośnika](https://adres.pl/)`.
 Zapisz plik. W Positronie wybierz **Terminal → New Terminal** i wklej polecenie:
 
 ```sh
-quarto preview
+quarto preview --profile preview
 ```
 
-Otwórz adres podany w terminalu. Wybierz na stronie **Projekty** i otwórz swój wpis, a w przypadku aktualności wejdź do archiwum lub wpisz jej bezpośredni adres. Sprawdź tytuł, datę, spis treści, zdjęcia i odnośniki. Zmiany zapisane w pliku pojawią się w podglądzie. Aby go zamknąć, naciśnij `Ctrl+C` w terminalu.
+Otwórz adres podany w terminalu. Wybierz na stronie **Projekty** i otwórz swój wpis, a w przypadku aktualności wejdź do archiwum lub wpisz jej bezpośredni adres. Sprawdź tytuł, datę, spis treści, zdjęcia i odnośniki. Profil `preview` zapisuje podgląd w `_site/` i umożliwia automatyczne odświeżanie. Aby go zamknąć, naciśnij `Ctrl+C` w terminalu.
 
 Jeśli dodasz nowy folder w trakcie działania podglądu i wpis się nie pojawi, uruchom `quarto preview` ponownie.
 

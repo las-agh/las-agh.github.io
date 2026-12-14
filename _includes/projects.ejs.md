@@ -1,6 +1,7 @@
 ```{=html}
 <% const english = templateParams?.english; %>
 <% if (items.length) { %>
+<!-- Safari/VoiceOver needs the explicit list role because the cards have no list markers. -->
 <ul class="list project-list" role="list">
 <% for (const item of items) {
   const projectPath = "/" + item.outputHref.replace(/^\//, "").replace(/\/index\.html$/, "/");

@@ -4,8 +4,6 @@
 
 Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH.
 
-[↑ Wróć na górę](#top)
-
 ## Trwające projekty
 
 - [Centrum Wiedzy o Dostępności AGH (CWD AGH) → Analiza polskich i europejskich danych o niepełnosprawności i barierach w dostępie do kształcenia w ramach projektu CWD AGH. Od: 14 grudnia 2026 ](../projekty/projekt_CWD/)

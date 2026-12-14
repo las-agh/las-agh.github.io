@@ -6,8 +6,6 @@ Analysis of Polish and European data on disability and barriers to education for
 
 Since: December 14, 2026
 
-[↑ Back to top](#top)
-
 - [About the project](#about-the-project)
 
 [PL](../../../) / [EN](../../../en/)

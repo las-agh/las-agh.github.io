@@ -7,8 +7,11 @@ from collections import Counter
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
+from struct import unpack_from
 from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree as ET
+
+from site_security import REFERRER_POLICY, content_security_policy
 
 BASE = "https://las-agh.github.io/"
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
@@ -20,11 +23,12 @@ LIMITS = {"noindex", "none", "nofollow", "nosnippet", "max-snippet:0", "noarchiv
 class Document(HTMLParser):
     def __init__(self, path):
         super().__init__()
+        self.html = path.read_text(encoding="utf-8")
         self.tags = []
         self.text = {"title": "", "main": ""}
         self.active = set()
         self.graphs = []
-        self.feed(path.read_text(encoding="utf-8"))
+        self.feed(self.html)
 
     def handle_starttag(self, tag, attrs):
         self.tags.append((tag, dict(attrs)))
@@ -115,6 +119,31 @@ def check_robots(robots, check, urls=()):
             check(not matches or max(matches)[1], f"robots.txt blocks {path} for {bot}")
 
 
+def check_page_security(doc, path, check):
+    policies = [(i, attrs.get("content")) for i, (tag, attrs) in enumerate(doc.tags)
+                if tag == "meta" and attrs.get("http-equiv", "").lower() == "content-security-policy"]
+    first_resource = next(
+        (i for i, (tag, _) in enumerate(doc.tags) if tag in {"link", "style", "script", "body"}),
+        len(doc.tags),
+    )
+    check(len(policies) == 1 and policies[0][0] < first_resource and
+          policies[0][1] == content_security_policy(doc.html), f"{path}: missing, late or incorrect CSP")
+    check(doc.values("meta", "content", name="referrer") == [REFERRER_POLICY],
+          f"{path}: incorrect referrer policy")
+
+
+def check_device_icons(output, check):
+    ico = (output / "favicon.ico").read_bytes()
+    sizes = {tuple(ico[i:i + 2]) for i in range(6, min(len(ico), 54), 16)}
+    check(ico[:6] == b"\0\0\x01\0\x03\0" and sizes == {(16, 16), (32, 32), (48, 48)},
+          "favicon.ico must contain 16, 32 and 48 px icons")
+    for lang in ("pl", "en"):
+        path = output / f"assets/images/logo/apple-touch-icon-{lang}.png"
+        data = path.read_bytes()
+        check(data.startswith(b"\x89PNG\r\n\x1a\n") and len(data) >= 24 and
+              unpack_from(">II", data, 16) == (180, 180), f"{path}: expected a 180 × 180 PNG")
+
+
 def main():
     source = Path(__file__).resolve().parents[1]
     output = Path(sys.argv[1]) if len(sys.argv) > 1 else source / "docs"
@@ -140,7 +169,8 @@ def main():
                 archive_items[archive].add(relative)
     empty_news = {archive + "/index.html" for archive in NEWS if not archive_items[archive]}
     indexable = expected - empty_news
-    actual = {p.relative_to(output).as_posix() for p in output.rglob("*.html")}
+    files = {p.relative_to(output).as_posix() for p in output.rglob("*") if p.is_file()}
+    actual = {path for path in files if path.endswith(".html")}
     verification = {p.name for pattern in ("google*.html", "BingSiteAuth.xml") for p in source.glob(pattern)}
     check(actual - verification - {"404.html"} == expected,
           f"Unexpected/missing output HTML: {sorted((actual - verification - {'404.html'}) ^ expected)}")
@@ -150,6 +180,7 @@ def main():
     for name in verification:
         check((output / name).is_file() and (output / name).read_bytes() == (source / name).read_bytes(),
               f"{name}: verification file missing or changed")
+    check_device_icons(output, check)
 
     sitemap = ET.parse(output / "sitemap.xml").getroot()
     locs = [node.findtext(NS + "loc", default="") for node in sitemap]
@@ -178,19 +209,33 @@ def main():
         canonical = doc.values("link", "href", rel="canonical")
         check(canonical == [url], f"{path}: canonical {canonical} should be {url}")
         check(doc.values("html", "lang") == [lang], f"{path}: invalid lang")
-        icons = [(attrs.get("href", ""), attrs.get("type")) for tag, attrs in doc.tags
+        icons = [(urljoin(url, attrs.get("href", "")), attrs.get("type"), attrs.get("sizes"))
+                 for tag, attrs in doc.tags
                  if tag == "link" and "icon" in attrs.get("rel", "").lower().split()]
         if lang == "en":
-            check(icons == [("/assets/images/logo/favicon-en.png", "image/png")],
-                  f"{path}: expected one English PNG favicon, found {icons}")
+            expected_icons = [(BASE + "assets/images/logo/favicon-en.png", "image/png", "64x64")]
         else:
-            resolved_icons = [(urljoin(url, href), mime) for href, mime in icons]
-            check(resolved_icons == [(urljoin(BASE, "assets/images/logo/favicon.svg"), "image/svg+xml")],
-                  f"{path}: expected one Polish SVG favicon, found {icons}")
+            expected_icons = [
+                (BASE + "favicon.ico", "image/x-icon", "16x16 32x32 48x48"),
+                (BASE + "assets/images/logo/favicon.min.svg", "image/svg+xml", "any"),
+            ]
+        check(icons == expected_icons, f"{path}: incorrect browser icons {icons}")
+        touch_icons = [(urljoin(url, attrs.get("href", "")), attrs.get("sizes")) for tag, attrs in doc.tags
+                       if tag == "link" and attrs.get("rel") == "apple-touch-icon"]
+        check(touch_icons == [(BASE + f"assets/images/logo/apple-touch-icon-{lang}.png", "180x180")],
+              f"{path}: incorrect Apple Touch Icon")
+        check_page_security(doc, path, check)
         check(doc.values("meta", "charset").count("utf-8") == 1, f"{path}: expected UTF-8")
         check(len(doc.values("h1", "id")) == len(doc.values("main", "id")) == 1, f"{path}: expected one h1 and main")
         ids = Counter(attrs["id"] for _, attrs in doc.tags if attrs.get("id"))
         check(all(n == 1 for n in ids.values()), f"{path}: duplicate HTML ids")
+        check(doc.values("a", "href", id="quarto-skip-link") == ["#quarto-document-content"] and
+              "-1" in doc.values("main", "tabindex", id="quarto-document-content"),
+              f"{path}: skip link must reach a focusable main landmark")
+        back_links = [attrs for tag, attrs in doc.tags
+                      if tag == "a" and "back-to-top" in attrs.get("class", "").split()]
+        check(len(back_links) == 1 and back_links[0].get("href") == "#top",
+              f"{path}: expected a single return-to-top link")
         check(doc.text["main"].strip(), f"{path}: main lacks static content")
         for field, raw, seen in (
             ("title", [doc.text["title"]], titles),
@@ -219,6 +264,11 @@ def main():
         for key in ("title", "description", "card", "image", "image:alt"):
             values = doc.values("meta", "content", name="twitter:" + key)
             check(len(values) == 1 and values[0].strip(), f"{path}: missing social card field {key}")
+        for field in ({"property": "og:image"}, {"name": "twitter:image"}):
+            for href in doc.values("meta", "content", **field):
+                target, _ = local_file(output, url, href)
+                check(urlsplit(href).scheme == "https" and target in files,
+                      f"{path}: invalid social preview image {href}")
 
         alternates = [(attrs["hreflang"], attrs.get("href")) for tag, attrs in doc.tags
                       if tag == "link" and attrs.get("rel") == "alternate" and "hreflang" in attrs]
@@ -273,14 +323,19 @@ def main():
 
         links[path] = set()
         for tag, attrs in doc.tags:
+            for name in ("aria-controls", "aria-describedby", "aria-labelledby"):
+                check(set(attrs.get(name, "").split()) <= ids.keys(), f"{path}: unresolved {name}")
             if tag == "img":
                 check("alt" in attrs, f"{path}: img lacks alt")
+                if attrs.get("src", "").endswith((".min.svg", "-footer.webp")) or "profile-photo" in attrs.get("class", "").split():
+                    check(all(attrs.get(key, "").isdigit() and int(attrs[key]) > 0 for key in ("width", "height")),
+                          f"{path}: missing image dimensions for {attrs.get('src')}")
             if tag == "a" and attrs.get("href"):
                 ref = attrs["href"]
                 target, fragment = local_file(output, url, ref)
                 if target:
                     links[path].add(target)
-                    check((output / target).is_file(), f"{path}: broken link {ref}")
+                    check(target in files, f"{path}: broken link {ref}")
                     if target in documents:
                         check("/index.html" not in urlsplit(ref).path and urlsplit(ref).path != "index.html",
                               f"{path}: noncanonical internal link {ref}")
@@ -289,8 +344,10 @@ def main():
             if tag in {"img", "link", "script", "source", "video"}:
                 for key in ("href", "src", "poster", "content"):
                     if attrs.get(key):
-                        target, _ = local_file(output, url, attrs[key])
-                        check(not target or (output / target).is_file(), f"{path}: missing referenced resource {attrs[key]}")
+                        ref = attrs[key]
+                        target, _ = local_file(output, url, ref)
+                        check(urlsplit(ref).scheme != "http", f"{path}: HTTP resource {ref}")
+                        check(not target or target in files, f"{path}: missing referenced resource {ref}")
     for path, alternates in expected_alternates.items():
         required = path in {"index.html", "en/index.html", "projekty/index.html", "en/projects/index.html"}
         translation = documents[path].values("header", "data-translation-url", id="top")

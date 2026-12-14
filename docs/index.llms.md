@@ -1,6 +1,4 @@
-# Laboratorium Analityki Społecznej ![](./assets/images/logo/logo-pl.svg)
-
-[↑ Wróć na górę](#top)
+# [Laboratorium Analityki Społecznej ![](./assets/images/logo/logo-pl.min.svg)](./)
 
 - [O nas](#about)
 - [Projekty](#projects)

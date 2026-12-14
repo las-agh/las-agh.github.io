@@ -6,8 +6,6 @@ Współpraca z Grodzkim Urzędem Pracy w Krakowie nad analizą rynku pracy i 
 
 Od: 15 września 2026
 
-[↑ Wróć na górę](#top)
-
 - [O projekcie](#o-projekcie)
 
 [PL](../../) / [EN](../../en/)

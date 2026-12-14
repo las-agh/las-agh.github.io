@@ -6,8 +6,6 @@ Recurring research on leadership competencies in organisations
 
 Since: February 19, 2025
 
-[↑ Back to top](#top)
-
 - [About the project](#about-the-project)
 
 [PL](../../../) / [EN](../../../en/)

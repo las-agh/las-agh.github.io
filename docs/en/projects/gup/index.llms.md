@@ -6,8 +6,6 @@ Joint research with the Kraków Municipal Labour Office on the labour market and
 
 Since: September 15, 2026
 
-[↑ Back to top](#top)
-
 - [About the project](#about-the-project)
 
 [PL](../../../) / [EN](../../../en/)

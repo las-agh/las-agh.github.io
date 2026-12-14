@@ -11,6 +11,7 @@ project:
     - "en/news/**/*.qmd"
   resources:
     - robots.txt
+    - favicon.ico
     - googled308191f1c24d66c.html
     - assets/fonts/
     - assets/images/
@@ -20,7 +21,7 @@ project:
 
 website:
   title: "Laboratorium Analityki Społecznej"
-  favicon: assets/images/logo/favicon.svg
+  favicon: assets/images/logo/favicon.min.svg
   site-url: https://las-agh.github.io/
   description: "Grupa badawcza Wydziału Humanistycznego AGH, założona w 2026 roku, zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych."
   search: false

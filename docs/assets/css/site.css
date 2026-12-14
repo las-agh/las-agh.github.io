@@ -24,7 +24,7 @@
   font-family: "Quicksand";
   src: url("../fonts/Quicksand.woff2") format("woff2");
   font-weight: 300 700;
-  font-display: block;
+  font-display: swap;
 }
 
 body {
@@ -69,9 +69,14 @@ a[href]:focus-visible, #top:focus-visible {
 
 .site-logo h1 { margin: 0; }
 
-.site-logo img {
+.site-logo .site-home {
   display: block;
   width: min(100%, var(--logo-width));
+}
+
+.site-logo img {
+  display: block;
+  width: 100%;
   height: auto;
   /* Proporcje polskiego, szerszego znaku wyznaczają wspólny obszar. */
   aspect-ratio: 790.05667 / 300;
@@ -101,6 +106,11 @@ a[href]:focus-visible, #top:focus-visible {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: .25rem 1rem;
+}
+
+.publication-back a {
+  display: inline-block;
+  min-block-size: 24px;
 }
 
 .publication-description { margin-bottom: .5rem; }
@@ -163,9 +173,12 @@ a.project-link:is(:hover, :focus-visible) { border-color: var(--forest); }
 .project-empty { margin-bottom: 0; }
 #completed-projects > p:last-child { margin-bottom: 0; }
 
+#quarto-content { min-height: 100vh; }
+
 #quarto-document-content {
   min-width: 0;
   margin-bottom: var(--section-gap);
+  overflow-wrap: anywhere;
 }
 
 /* Hierarchia nagłówków */
@@ -243,6 +256,14 @@ section.page-section {
 /* Kolor aktywnego odnośnika nadpisuje regułę !important z motywu Quarto. */
 #TOC a.active, #TOC a:hover { color: var(--forest) !important; }
 
+.quarto-sidebar-toggle-icon.bi-caret-down-fill::before {
+  display: inline-block;
+  border-inline: .33em solid transparent;
+  border-top: .42em solid currentColor;
+  vertical-align: middle;
+  content: "";
+}
+
 .language-switch {
   display: flex;
   justify-content: flex-end;
@@ -255,7 +276,10 @@ section.page-section {
 
 :is(#TOC, #TOC-body) .language-switch a {
   color: var(--pine);
+  min-inline-size: 24px;
+  min-block-size: 24px;
   padding: .2rem .25rem;
+  text-align: center;
   font-weight: 400;
 }
 
@@ -283,7 +307,6 @@ section.page-section {
   width: var(--portrait-width);
   max-width: 100%;
   height: auto;
-  aspect-ratio: 1500 / 2247;
   object-fit: contain;
 }
 
@@ -310,10 +333,10 @@ section.page-section {
   gap: .4rem .5rem;
   margin: 0;
   padding: 0;
-  list-style: none;
 }
 
 .profile-links li { min-width: 0; }
+.profile-links li::marker { font-size: 0; }
 
 .profile-links a {
   display: block;
@@ -331,7 +354,7 @@ section.page-section {
 }
 
 a.back-to-top {
-  display: none;
+  display: flex;
   justify-content: center;
   align-items: center;
   gap: .5rem;
@@ -342,11 +365,11 @@ a.back-to-top {
   font-weight: 650;
 }
 
-.quarto-margin-footer a.back-to-top { display: flex; }
-
 a.back-to-top:is(:hover, :focus-visible) {
   color: var(--background);
 }
+
+a.back-to-top:focus-visible { box-shadow: 0 0 0 2px var(--background); }
 
 /* Stopka witryny */
 .site-footer {
@@ -388,12 +411,14 @@ a.back-to-top:is(:hover, :focus-visible) {
 
 .site-footer-logos {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 1.25rem;
 }
 
 .site-footer-logos a {
   display: block;
+  max-width: 100%;
   padding: .25rem;
 }
 
@@ -405,7 +430,10 @@ a.back-to-top:is(:hover, :focus-visible) {
 .site-footer-logos img {
   display: block;
   width: auto;
+  max-width: 100%;
   height: 6rem;
+  object-fit: contain;
+  object-position: left center;
 }
 
 .site-footer-logos .site-footer-faculty-logo { height: 5.5rem; }
@@ -443,6 +471,8 @@ a.back-to-top:is(:hover, :focus-visible) {
 }
 
 @media (max-width: 991.98px) {
+  :root { scroll-padding-block-end: 4.5rem; }
+
   #quarto-content {
     display: block;
     width: min(45rem, calc(100% - 2 * var(--gutter)));
@@ -453,7 +483,9 @@ a.back-to-top:is(:hover, :focus-visible) {
     margin-bottom: calc(var(--section-gap) + 2.5rem);
   }
 
-  #quarto-margin-sidebar { display: none; }
+  #quarto-margin-sidebar { display: contents; }
+  #quarto-margin-sidebar > :not(.quarto-margin-footer) { display: none; }
+  .quarto-margin-footer { display: contents; }
 
   #TOC-body {
     display: block;
@@ -470,8 +502,14 @@ a.back-to-top:is(:hover, :focus-visible) {
     position: fixed;
     right: var(--gutter);
     bottom: max(1rem, env(safe-area-inset-bottom));
+    max-inline-size: calc(100% - 2 * var(--gutter));
     z-index: 2;
-    display: flex;
+  }
+
+  /* Odsłoń fokus klawiatury w treści i pokaż odnośnik, gdy sam otrzyma fokus. */
+  :root:has(:is(main, .site-footer) :focus-visible) .back-to-top:not(:focus) {
+    opacity: 0;
+    pointer-events: none;
   }
 
   .site-footer-inner { padding-bottom: 5rem; }

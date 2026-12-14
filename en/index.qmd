@@ -82,7 +82,7 @@ A sociologist and university professor at the Faculty of Humanities, AGH Univers
 :::::
 
 ::::: {#dariusz-szklarczyk .profile}
-![](../assets/images/members/dszklarczyk.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portrait of Dariusz Szklarczyk"}
+![](../assets/images/members/dszklarczyk.webp){.profile-photo width=512 height=767 loading="lazy" decoding="async" fig-alt="Portrait of Dariusz Szklarczyk"}
 
 :::: {.profile-details}
 ### dr [Dariusz Szklarczyk]{.person-name}
@@ -102,7 +102,7 @@ An organisational sociologist and assistant professor at the Faculty of Humaniti
 :::::
 
 ::::: {#antonina-michalska-sabal .profile}
-![](../assets/images/members/amichalska-sabal.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portrait of Antonina Michalska-Sabal"}
+![](../assets/images/members/amichalska-sabal.webp){.profile-photo width=512 height=767 loading="lazy" decoding="async" fig-alt="Portrait of Antonina Michalska-Sabal"}
 
 :::: {.profile-details}
 ### mgr [Antonina Michalska-Sabal]{.person-name}
@@ -122,7 +122,7 @@ A PhD student at the AGH Doctoral School, sociologist, and social researcher. He
 :::::
 
 ::::: {#krzysztof-stawarz .profile}
-![](../assets/images/members/kstawarz.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portrait of Krzysztof Tomasz Stawarz"}
+![](../assets/images/members/kstawarz.webp){.profile-photo width=512 height=767 loading="lazy" decoding="async" fig-alt="Portrait of Krzysztof Tomasz Stawarz"}
 
 :::: {.profile-details}
 ### mgr [Krzysztof Tomasz Stawarz]{.person-name}

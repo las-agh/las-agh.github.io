@@ -6,8 +6,6 @@ Cykliczne badania oczekiwań pracowników i menedżerów wobec liderów oraz ko
 
 Od: 19 lutego 2025
 
-[↑ Wróć na górę](#top)
-
 - [O projekcie](#o-projekcie)
 
 [PL](../../) / [EN](../../en/)

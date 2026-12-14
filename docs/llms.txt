@@ -4,7 +4,7 @@
 
 ## Po polsku
 
-- [Laboratorium Analityki Społecznej](https://las-agh.github.io/): Laboratorium Analityki Społecznej AGH to grupa badawcza założona w 2026 roku. Prowadzimy badania społeczne z wykorzystaniem sondaży, statystyki i metod obliczeniowych.
+- [Laboratorium Analityki Społecznej](https://las-agh.github.io/): Laboratorium Analityki Społecznej AGH bada społeczeństwo za pomocą sondaży, statystyki i metod obliczeniowych. Grupa działa na Wydziale Humanistycznym AGH.
 - [Projekty](https://las-agh.github.io/projekty/): Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH.
 - [Centrum Wiedzy o Dostępności AGH (CWD AGH)](https://las-agh.github.io/projekty/projekt_CWD/): Analiza polskich i europejskich danych o niepełnosprawności i barierach w dostępie do kształcenia w ramach projektu CWD AGH.
 - [Porozumienie z Grodzkim Urzędem Pracy (GUP)](https://las-agh.github.io/projekty/projekt_GUP/): Współpraca z Grodzkim Urzędem Pracy w Krakowie nad analizą rynku pracy i skutecznością wsparcia z wykorzystaniem danych z systemu Syriusz.

@@ -33,16 +33,15 @@ $if(publication-page)$
 $else$
 <header class="site-logo quarto-title-block" id="top" tabindex="-1"$if(translation-url)$ data-translation-url="$translation-url$"$endif$>
   <h1 class="title">
-    <span class="visually-hidden">$title$</span>
-    $if(english)$
-    <img src="/assets/images/logo/logo-en.svg" width="790" height="300" fetchpriority="high" alt="">
-    $else$
-    <img src="/assets/images/logo/logo-pl.svg" width="790" height="300" fetchpriority="high" alt="">
-    $endif$
+    <a class="site-home" href="$if(english)$/en/$else$/$endif$">
+      <span class="visually-hidden">$title$</span>
+      $if(english)$
+      <img src="/assets/images/logo/logo-en.min.svg" width="790" height="300" fetchpriority="high" alt="">
+      $else$
+      <img src="/assets/images/logo/logo-pl.min.svg" width="790" height="300" fetchpriority="high" alt="">
+      $endif$
+    </a>
   </h1>
 </header>
 $endif$
 <script src="/assets/js/project-return.js" defer></script>
-<a class="back-to-top" href="#top">
-  <span aria-hidden="true">↑</span> $if(english)$Back to top$else$Wróć na górę$endif$
-</a>

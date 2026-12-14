@@ -4,8 +4,6 @@
 
 Research and analytical projects at the Social Analytics Lab, AGH University of Krakow.
 
-[↑ Back to top](#top)
-
 ## Ongoing projects
 
 - [AGH Accessibility Knowledge Centre (CWD AGH) → Analysis of Polish and European data on disability and barriers to education for the AGH Accessibility Knowledge Centre. Since: December 14, 2026 ](../../en/projects/cwd/)

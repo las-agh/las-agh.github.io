@@ -2,7 +2,7 @@
 title: "Laboratorium Analityki Społecznej"
 pagetitle: &home-title "Laboratorium Analityki Społecznej AGH"
 title-prefix: *home-title
-description: "Laboratorium Analityki Społecznej AGH to grupa badawcza założona w 2026 roku. Prowadzimy badania społeczne z wykorzystaniem sondaży, statystyki i metod obliczeniowych."
+description: "Laboratorium Analityki Społecznej AGH bada społeczeństwo za pomocą sondaży, statystyki i metod obliczeniowych. Grupa działa na Wydziale Humanistycznym AGH."
 translation-url: "/en/"
 include-after-body: _includes/footer-pl.html
 listing:
@@ -86,7 +86,7 @@ Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyk�
 :::::
 
 ::::: {#dariusz-szklarczyk .profile}
-![](assets/images/members/dszklarczyk.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Dariusza Szklarczyka"}
+![](assets/images/members/dszklarczyk.webp){.profile-photo width=512 height=767 loading="lazy" decoding="async" fig-alt="Portret Dariusza Szklarczyka"}
 
 :::: {.profile-details}
 ### dr [Dariusz Szklarczyk]{.person-name}
@@ -106,7 +106,7 @@ Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się 
 :::::
 
 ::::: {#antonina-michalska-sabal .profile}
-![](assets/images/members/amichalska-sabal.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Antoniny Michalskiej-Sabal"}
+![](assets/images/members/amichalska-sabal.webp){.profile-photo width=512 height=767 loading="lazy" decoding="async" fig-alt="Portret Antoniny Michalskiej-Sabal"}
 
 :::: {.profile-details}
 ### mgr [Antonina Michalska-Sabal]{.person-name}
@@ -126,7 +126,7 @@ Doktorantka Szkoły Doktorskiej AGH, socjolożka i badaczka społeczna. Jej zai
 :::::
 
 ::::: {#krzysztof-stawarz .profile}
-![](assets/images/members/kstawarz.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Krzysztofa Tomasza Stawarza"}
+![](assets/images/members/kstawarz.webp){.profile-photo width=512 height=767 loading="lazy" decoding="async" fig-alt="Portret Krzysztofa Tomasza Stawarza"}
 
 :::: {.profile-details}
 ### mgr [Krzysztof Tomasz Stawarz]{.person-name}

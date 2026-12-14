@@ -10,6 +10,7 @@ from urllib.parse import unquote, urljoin, urlsplit, urlunsplit
 from xml.etree import ElementTree as ET
 
 from site_metadata import graph_for, write_llms
+from site_security import SECURITY_END, SECURITY_START, add_security_metadata
 
 
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -28,6 +29,12 @@ QUARTO_DEFERRED_SCRIPTS = {
     "quarto-html/popper.min.js",
     "bootstrap/bootstrap.min.js",
 }
+BOOTSTRAP_COMPONENTS = {
+    "accordion", "carousel", "dropdown", "modal", "nav-tabs", "offcanvas", "popover", "toast", "tooltip",
+}
+QUARTO_NAV_IDS = {
+    "quarto-header", "quarto-sidebar", "quarto-announcement", "quarto-back-to-top", "quarto-dashboard-header",
+}
 
 
 class Page(HTMLParser):
@@ -35,7 +42,9 @@ class Page(HTMLParser):
         super().__init__()
         self.path = path
         self.original = path.read_text(encoding="utf-8")
-        self.html = re.sub(rf"{SEO_START}.*?{SEO_END}\n?", "", self.original, flags=re.DOTALL)
+        self.html = self.original
+        for start, end in ((SEO_START, SEO_END), (SECURITY_START, SECURITY_END)):
+            self.html = re.sub(rf"{start}.*?{end}\n?", "", self.html, flags=re.DOTALL)
         self.lang = ""
         self.canonical = ""
         self.publication = False
@@ -55,6 +64,10 @@ class Page(HTMLParser):
         self.project_entities = {}
         self.capture = None
         self.tags = []
+        self.classes = set()
+        self.ids = set()
+        self.bootstrap_controls = False
+        self.project_links = False
         self.line_offsets = [0] + [match.end() for match in re.finditer("\n", self.html)]
         self.feed(self.html)
 
@@ -75,6 +88,11 @@ class Page(HTMLParser):
             self.project_id = attributes.get("data-project-id", "")
             self.translation = attributes.get("data-translation-url", "")
         classes = attributes.get("class", "").split()
+        self.classes.update(classes)
+        if attributes.get("id"):
+            self.ids.add(attributes["id"])
+        self.bootstrap_controls |= any(name.startswith("data-bs-") for name in attributes)
+        self.project_links |= "data-project-from" in attributes or "project-back" in classes
         if "profile" in classes and "id" in attributes:
             self.profile = {"slug": attributes["id"], "links": []}
             self.profiles[attributes["id"]] = self.profile
@@ -225,7 +243,11 @@ def normalize_anchor(tag, href, canonical, pages):
     return re.sub(r'(\shref=")[^"]*', lambda match: match[1] + updated, tag, count=1)
 
 
-def optimize_tag(tag, kind, attributes):
+def optimize_tag(tag, kind, attributes, page, needs_popper):
+    href = attributes.get("href", "")
+    if kind == "link" and urlsplit(href).path.endswith("/bootstrap-icons.css"):
+        if not any(cls == "bi" or cls.startswith("bi-") for cls in page.classes):
+            return ""
     if kind == "link" and attributes.get("id") == "quarto-bootstrap":
         # Quarto has already added the hash to the stylesheet filename.
         return re.sub(r'\sappend-hash="true"', "", tag, count=1)
@@ -238,6 +260,18 @@ def optimize_tag(tag, kind, attributes):
         tag = re.sub(r'\stype="(?:application|text)/javascript"', "", tag, count=1)
     src = attributes.get("src", "")
     library = src.partition("site_libs/")[2]
+    if library == "quarto-nav/quarto-nav.js" and not (
+        page.ids & QUARTO_NAV_IDS or "footer" in page.classes
+    ):
+        return ""
+    if library == "bootstrap/bootstrap.min.js" and not (
+        page.bootstrap_controls or page.classes & BOOTSTRAP_COMPONENTS
+    ):
+        return ""
+    if library == "quarto-html/popper.min.js" and not needs_popper:
+        return ""
+    if urlsplit(src).path.endswith("/assets/js/project-return.js") and not page.project_links:
+        return ""
     if library in QUARTO_DEFERRED_SCRIPTS and not {"defer", "async"} & attributes.keys():
         return tag[:-1] + " defer>"
     return tag
@@ -245,15 +279,27 @@ def optimize_tag(tag, kind, attributes):
 
 def normalize_markup(page, pages, output):
     html = page.html
+    # Bootstrap bundles its own Popper. Quarto's separate copy serves its tooltips.
+    needs_popper = any(
+        kind == "script" and "tippy" in attributes.get("src", "").partition("site_libs/")[2]
+        for _, _, kind, attributes in page.tags
+    )
     for offset, tag, kind, attributes in reversed(page.tags):
         if kind == "a" and attributes.get("href"):
             updated = normalize_anchor(tag, attributes["href"], page.canonical, pages)
-        elif kind == "link" and page.lang == "en" and "icon" in attributes.get("rel", "").lower().split():
-            updated = '<link rel="icon" type="image/png" href="/assets/images/logo/favicon-en.png">'
+        elif kind == "link" and "icon" in attributes.get("rel", "").lower().split():
+            updated = ""
         else:
-            updated = optimize_tag(tag, kind, attributes)
+            updated = optimize_tag(tag, kind, attributes, page, needs_popper)
         if updated != tag:
-            html = html[:offset] + updated + html[offset + len(tag):]
+            end = offset + len(tag)
+            if kind == "script" and not updated:
+                # Only discard Quarto's empty external script elements.
+                close = re.match(r"\s*</script\s*>", html[end:], flags=re.IGNORECASE)
+                if close is None:
+                    continue
+                end += close.end()
+            html = html[:offset] + updated + html[end:]
 
     # List.js cannot infer an item template from an empty Quarto listing.
     def fix_listing_script(match):
@@ -293,10 +339,18 @@ def replace_between(html, start, end, value):
     return html
 
 
-def finalize_page(page, pages, translation, output, excluded, archive_lists):
+def finalize_page(page, pages, translation, output, excluded, archive_lists, preview):
     html = normalize_markup(page, pages, output)
     html = re.sub(r' data-listing-file-modified-sort="[^"]*"', "", html)
     head = [SEO_START]
+    if page.lang == "pl":
+        head.extend((
+            '<link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32 48x48">',
+            '<link rel="icon" type="image/svg+xml" href="/assets/images/logo/favicon.min.svg" sizes="any">',
+        ))
+    else:
+        head.append('<link rel="icon" type="image/png" href="/assets/images/logo/favicon-en.png" sizes="64x64">')
+    head.append(f'<link rel="apple-touch-icon" href="/assets/images/logo/apple-touch-icon-{page.lang}.png" sizes="180x180">')
     home = pages.get(urljoin(page.canonical, HOME_PATHS[page.lang]))
     news_url = urljoin(page.canonical, NEWS_PATHS[page.lang])
 
@@ -352,6 +406,7 @@ def finalize_page(page, pages, translation, output, excluded, archive_lists):
 
     head.append(SEO_END)
     html = html.replace("</head>", "\n".join(head) + "\n</head>", 1)
+    html = add_security_metadata(html, preview)
     if html != page.original:
         page.path.write_text(html, encoding="utf-8")
 
@@ -361,9 +416,17 @@ def main():
     source = Path.cwd()
     output = source / os.environ["QUARTO_PROJECT_OUTPUT_DIR"]
     full_render = os.getenv("QUARTO_PROJECT_RENDER_ALL") == "1"
+    preview = "preview" in os.getenv("QUARTO_PROFILE", "").split(",")
     if full_render:
         remove_draft_placeholders(output, source)
     pages = read_sitemap(output)
+    # Empty news archives remain public after being removed from the sitemap.
+    for path in NEWS_PATHS.values():
+        file = output / path.lstrip("/") / "index.html"
+        if file.is_file():
+            page = Page(file)
+            if page.canonical and not page.draft:
+                pages.setdefault(page.canonical, page)
     if not full_render:
         # Quarto drops prior entries without lastmod during incremental renders.
         indexed_paths = {page.path for page in pages.values()}
@@ -380,7 +443,7 @@ def main():
     excluded = {url for url, items in archive_lists.items() if is_news_url(url) and not items}
     pairs = find_translations(pages, source, full_render)
     for canonical, page in pages.items():
-        finalize_page(page, pages, pairs.get(canonical), output, excluded, archive_lists)
+        finalize_page(page, pages, pairs.get(canonical), output, excluded, archive_lists, preview)
     indexable = {url: page for url, page in pages.items() if url not in excluded}
     write_sitemap(output, indexable)
     if any(urlsplit(url).path == "/" for url in indexable):
