@@ -16,8 +16,8 @@
 
 - [Social Analytics Lab](https://las-agh.github.io/en/): The Social Analytics Lab is a research group founded in 2026 at AGH University of Krakow. We use surveys, statistics and computational methods to study society.
 - [Projects](https://las-agh.github.io/en/projects/): Research and analytical projects at the Social Analytics Lab, AGH University of Krakow.
-- [AGH Centre for Accessibility Knowledge (CWD AGH)](https://las-agh.github.io/en/projects/cwd/): Analysis of Polish and European data on disability and barriers to education for the AGH Centre for Accessibility Knowledge.
-- [Agreement with the Kraków Labour Office (GUP)](https://las-agh.github.io/en/projects/gup/): Joint research with the Kraków Labour Office on the labour market and the effectiveness of employment support, using data from the Syriusz system.
-- [Leadership Competency Index (IKL)](https://las-agh.github.io/en/projects/ikl/): Recurring research on leadership competencies in organisations
+- [AGH Accessibility Knowledge Centre (CWD AGH)](https://las-agh.github.io/en/projects/cwd/): Analysis of Polish and European data on disability and barriers to education for the AGH Accessibility Knowledge Centre.
+- [Agreement with the Kraków Municipal Labour Office (GUP)](https://las-agh.github.io/en/projects/gup/): Joint research with the Kraków Municipal Labour Office on the labour market and the effectiveness of employment support, using data from the Syriusz system.
+- [Leadership Competence Index (IKL)](https://las-agh.github.io/en/projects/ikl/): Recurring research on leadership competencies in organisations
 - [Team](https://las-agh.github.io/en/#team)
 - [Contact](https://las-agh.github.io/en/#contact)

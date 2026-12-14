@@ -45,7 +45,7 @@ Brak projektów.
 
 ## Zespół
 
-### Dr hab. Tomasz Masłyk, prof. AGH
+### dr hab. Tomasz Masłyk, prof. AGH
 
 **Kierownik laboratorium**
 
@@ -67,7 +67,7 @@ Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyk�
 
 ![Portret Dariusza Szklarczyka](assets/images/members/dszklarczyk.webp)
 
-### Dr Dariusz Szklarczyk
+### dr Dariusz Szklarczyk
 
 <dszklarczyk@agh.edu.pl>
 
@@ -88,7 +88,7 @@ Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się 
 
 ![Portret Antoniny Michalskiej-Sabal](assets/images/members/amichalska-sabal.webp)
 
-### Mgr Antonina Michalska-Sabal
+### mgr Antonina Michalska-Sabal
 
 <michalskasabal@agh.edu.pl>
 
@@ -103,7 +103,7 @@ Doktorantka Szkoły Doktorskiej AGH, socjolożka i badaczka społeczna. Jej zai
 
 ![Portret Krzysztofa Tomasza Stawarza](assets/images/members/kstawarz.webp)
 
-### Mgr Krzysztof Tomasz Stawarz
+### mgr Krzysztof Tomasz Stawarz
 
 <stawarzk@outlook.com>
 
