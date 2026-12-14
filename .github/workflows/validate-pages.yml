@@ -31,4 +31,4 @@ jobs:
           mv docs "$RUNNER_TEMP/las-tracked-docs"
           quarto render
           python3 _scripts/check_site.py
-          diff -qr --exclude='.DS_Store' "$RUNNER_TEMP/las-tracked-docs" docs
+          python3 _scripts/compare_render.py "$RUNNER_TEMP/las-tracked-docs" docs
