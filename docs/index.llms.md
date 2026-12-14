@@ -132,5 +132,6 @@ E-mail korespondencyjny:\
 ### Profile laboratorium
 
 - [LinkedIn](https://www.linkedin.com/company/las-agh/)
+- [WH AGH](https://wh.agh.edu.pl/nauka-i-badania/las-agh)
 - [BaDAP](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spoecznej--social-analytics-lab-00623?limit=20&language=pl)
 - [Oferta badawcza AGH](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/)

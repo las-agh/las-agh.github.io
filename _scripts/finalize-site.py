@@ -188,7 +188,7 @@ def archive_items(archive, pages):
     return list(items.values())
 
 
-def find_translations(pages, full_render):
+def find_translations(pages, project, full_render):
     pairs = {}
     for page in pages.values():
         if not page.translation:
@@ -197,7 +197,6 @@ def find_translations(pages, full_render):
         target = pages.get(target_url)
         if target is None:
             # An existing translation source may still be a draft.
-            project = Path(os.environ["QUARTO_PROJECT_DIR"])
             path = unquote(urlsplit(target_url).path).lstrip("/")
             if full_render and not (project / path / "index.qmd").is_file():
                 raise ValueError(f"{page.path}: translation-url targets no source: {page.translation!r}")
@@ -354,8 +353,9 @@ def finalize_page(page, pages, translation, output, excluded, archive_lists):
 
 
 def main():
-    output = Path(os.environ["QUARTO_PROJECT_OUTPUT_DIR"])
-    source = Path(os.environ["QUARTO_PROJECT_DIR"])
+    # Quarto runs post-render scripts from the project directory.
+    source = Path.cwd()
+    output = source / os.environ["QUARTO_PROJECT_OUTPUT_DIR"]
     full_render = os.getenv("QUARTO_PROJECT_RENDER_ALL") == "1"
     if full_render:
         remove_draft_placeholders(output, source)
@@ -374,7 +374,7 @@ def main():
         url: archive_items(page, pages) for url, page in pages.items() if page.archive
     }
     excluded = {url for url, items in archive_lists.items() if is_news_url(url) and not items}
-    pairs = find_translations(pages, full_render)
+    pairs = find_translations(pages, source, full_render)
     for canonical, page in pages.items():
         finalize_page(page, pages, pairs.get(canonical), output, excluded, archive_lists)
     indexable = {url: page for url, page in pages.items() if url not in excluded}
