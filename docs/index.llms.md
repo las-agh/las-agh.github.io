@@ -31,6 +31,10 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 
 ## Projekty
 
+### [Indeks Kompetencji Liderskich](projekty/projekt_IKL/index.llms.md)
+
+1 stycznia 2025
+
 [Wszystkie projekty](./projekty/)
 
 ## Aktualności
