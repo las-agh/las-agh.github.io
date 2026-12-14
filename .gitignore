@@ -1,6 +1,8 @@
 # macOS
 .DS_Store
 
+AGENTS.md
+
 # Quarto
 /.quarto/
 /_site/
