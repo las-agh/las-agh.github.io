@@ -1,7 +1,7 @@
 ---
 title: "Porozumienie z Grodzkim Urzędem Pracy (GUP)"
-description: "analizy z wykorzystaniem danych systemu Syriusz"
-date: "2026-09-15" # Zastąp datą publikacji w formacie RRRR-MM-DD.
+description: "Analizy z wykorzystaniem danych systemu Syriusz"
+date: "2026-09-15"
 draft: false
 # translation-url: "/en/projects/nazwa-projektu/"
 ---

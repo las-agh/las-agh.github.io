@@ -14,12 +14,16 @@
   {
     "listing": "/index.html",
     "items": [
+      "/projekty/projekt_CWD/index.html",
+      "/projekty/projekt_GUP/index.html",
       "/projekty/projekt_IKL/index.html"
     ]
   },
   {
     "listing": "/projekty/index.html",
     "items": [
+      "/projekty/projekt_CWD/index.html",
+      "/projekty/projekt_GUP/index.html",
       "/projekty/projekt_IKL/index.html"
     ]
   },

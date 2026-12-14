@@ -12,16 +12,17 @@
 
 ## O nas
 
-**Laboratorium Analityki Społecznej (LAS)** to grupa badawcza działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). Specjalizujemy się w metodologii badań społecznych oraz zastosowaniu metod ilościowych i obliczeniowych w naukach społecznych. Łączymy klasyczne podejścia badawcze z nowoczesnymi metodami analizy danych, wykorzystując różnorodne źródła danych do opisu, wyjaśniania i modelowania zjawisk oraz procesów społecznych.
+**Laboratorium Analityki Społecznej (LAS)** to grupa badawcza działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). Specjalizujemy się w stosowaniu ilościowych, obliczeniowych, konfiguracyjnych i mieszanych metod analizy danych społecznych. Metody dobieramy, a często łączymy, zależnie od pytania badawczego. Jesteśmy otwarci na współpracę z badaczami z różnych tradycji metodologicznych, od konsultacji po wspólne projekty i publikacje.
 
-Naszym celem jest prowadzenie badań naukowych i stosowanych, realizacja projektów badawczo-analitycznych oraz dostarczanie rzetelnej wiedzy empirycznej na potrzeby środowiska akademickiego, instytucji publicznych, organizacji społecznych i podmiotów gospodarczych. Dążymy do rozwijania i upowszechniania metod analitycznych w naukach społecznych oraz budowania współpracy interdyscyplinarnej na styku nauk społecznych i technologii.
+Realizujemy projekty naukowe i badawczo-analityczne dla Uczelni i podmiotów zewnętrznych. Współpracujemy z instytucjami publicznymi, organizacjami i jednostkami uniwersyteckimi. Chcemy dostarczać rzetelnej, transparentnej i powtarzalnej wiedzy opartej na danych oraz rozwijać analitykę społeczną jako obszar ekspertyzy Wydziału Humanistycznego AGH.
 
 Nasze zainteresowania badawcze i kompetencje obejmują:
 
 - metodologię i projektowanie badań społecznych;
-- badania sondażowe oraz analizę danych zastanych;
-- analizę statystyczną i modelowanie statystyczne;
-- wielowymiarową i konfiguracyjną analizę danych (QCA);
+- badania sondażowe;
+- analizę danych zastanych;
+- wielowymiarowe analizy i modelowanie statystyczne;
+- jakościową analizę porównawczą (QCA);
 - analizę sieci społecznych (SNA);
 - pozyskiwanie i analizę danych ze źródeł cyfrowych;
 - zastosowanie uczenia maszynowego i sztucznej inteligencji w badaniach społecznych;
@@ -30,6 +31,18 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 - wizualizację danych i komunikację wyników badań.
 
 ## Projekty
+
+### [Centrum Wiedzy o Dostępności AGH (CWD AGH)](projekty/projekt_CWD/index.llms.md)
+
+Analiza danych zastanych
+
+14 grudnia 2026
+
+### [Porozumienie z Grodzkim Urzędem Pracy (GUP)](projekty/projekt_GUP/index.llms.md)
+
+Analizy z wykorzystaniem danych systemu Syriusz
+
+15 września 2026
 
 ### [Indeks Kompetencji Liderskich](projekty/projekt_IKL/index.llms.md)
 
