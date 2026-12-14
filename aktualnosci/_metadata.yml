@@ -1,6 +1,7 @@
 publication-page: true
 publication-index-url: /aktualnosci/
 publication-index-label: Wszystkie aktualności
+include-after-body: ../_includes/footer-pl.html
 include-in-header:
   text: |
     <link rel="icon" type="image/svg+xml" href="/assets/images/logo/favicon.svg">

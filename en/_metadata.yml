@@ -16,3 +16,4 @@ format:
   html:
     title-prefix: "Social Analytics Lab"
     margin-footer: ../_includes/back-to-top-en.html
+    include-after-body: ../_includes/footer-en.html

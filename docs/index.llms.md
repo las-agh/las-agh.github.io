@@ -4,7 +4,6 @@
 
 - [O nas](#about)
 - [Projekty](#projects)
-- [Aktualności](#news)
 - [Zespół](#team)
 - [Kontakt](#contact)
 
@@ -12,7 +11,7 @@
 
 ## O nas
 
-**Laboratorium Analityki Społecznej (LAS)** to grupa badawcza działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). Specjalizujemy się w stosowaniu ilościowych, obliczeniowych, konfiguracyjnych i mieszanych metod analizy danych społecznych. Metody dobieramy, a często łączymy, zależnie od pytania badawczego. Jesteśmy otwarci na współpracę z badaczami z różnych tradycji metodologicznych, od konsultacji po wspólne projekty i publikacje.
+**Laboratorium Analityki Społecznej (LAS)** to grupa badawcza założona w 2026 roku, działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). Specjalizujemy się w stosowaniu ilościowych, obliczeniowych, konfiguracyjnych i mieszanych metod analizy danych społecznych. Metody dobieramy, a często łączymy, zależnie od pytania badawczego. Jesteśmy otwarci na współpracę z badaczami z różnych tradycji metodologicznych, od konsultacji po wspólne projekty i publikacje.
 
 Realizujemy projekty naukowe i badawczo-analityczne dla Uczelni i podmiotów zewnętrznych. Współpracujemy z instytucjami publicznymi, organizacjami i jednostkami uniwersyteckimi. Chcemy dostarczać rzetelnej, transparentnej i powtarzalnej wiedzy opartej na danych oraz rozwijać analitykę społeczną jako obszar ekspertyzy Wydziału Humanistycznego AGH.
 
@@ -32,31 +31,19 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 
 ## Projekty
 
-### [Centrum Wiedzy o Dostępności AGH (CWD AGH)](projekty/projekt_CWD/index.llms.md)
+### Trwające projekty
 
-Analiza danych zastanych
+- [Centrum Wiedzy o Dostępności AGH (CWD AGH) → Analiza danych zastanych Od: 14 grudnia 2026 ](./projekty/projekt_CWD/?from=pl-home)
+- [Porozumienie z Grodzkim Urzędem Pracy (GUP) → Analizy z wykorzystaniem danych systemu Syriusz Od: 15 września 2026 ](./projekty/projekt_GUP/?from=pl-home)
+- [Indeks Kompetencji Liderskich → Od: 2 lutego 2025 ](./projekty/projekt_IKL/?from=pl-home)
 
-14 grudnia 2026
+### Ukończone projekty
 
-### [Porozumienie z Grodzkim Urzędem Pracy (GUP)](projekty/projekt_GUP/index.llms.md)
-
-Analizy z wykorzystaniem danych systemu Syriusz
-
-15 września 2026
-
-### [Indeks Kompetencji Liderskich](projekty/projekt_IKL/index.llms.md)
-
-1 stycznia 2025
+Brak projektów.
 
 [Wszystkie projekty](./projekty/)
 
-## Aktualności
-
-[Wszystkie aktualności](./aktualnosci/)
-
 ## Zespół
-
-![Miejsce na portret](assets/images/placeholders/placeholder.png)
 
 ### Dr hab. Tomasz Masłyk, prof. AGH
 
@@ -144,6 +131,6 @@ E-mail korespondencyjny:\
 
 ### Profile laboratorium
 
-- LinkedIn
-- [BaDAP](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spolecznej--social-analytics-lab-00623?language=pl)
-- [Oferta badawcza AGH](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spolecznej--social-analytics-lab-00623/)
+- [LinkedIn](https://www.linkedin.com/company/las-agh/)
+- [BaDAP](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spoecznej--social-analytics-lab-00623?limit=20&language=pl)
+- [Oferta badawcza AGH](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/)

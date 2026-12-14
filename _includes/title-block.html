@@ -13,7 +13,11 @@ $if(publication-page)$
       <a href="$archive-translation-url$" hreflang="en" lang="en">English</a>
       $endif$
     $else$
+    $if(project-page)$
+    <a class="project-back" href="$publication-index-url$" data-home-label="$if(english)$Back to the homepage$else$Wróć na stronę główną$endif$"><span aria-hidden="true">←</span> <span class="project-back-label">$publication-index-label$</span></a>
+    $else$
     <a href="$publication-index-url$"><span aria-hidden="true">←</span> $publication-index-label$</a>
+    $endif$
     <!-- translation-link:start --><!-- translation-link:end -->
     $endif$
   </p>
@@ -22,9 +26,14 @@ $if(publication-page)$
   <p class="publication-description">$description$</p>
   $endif$
   $if(date)$
-  <p class="publication-date">$date$</p>
+  <p class="publication-date">$if(project-page)$$if(english)$Since:$else$Od:$endif$&nbsp;$endif$$date$</p>
   $endif$
 </header>
+$if(project-page)$
+$if(publication-archive)$$else$
+<script src="/assets/js/project-return.js" defer></script>
+$endif$
+$endif$
 $else$
 <header class="site-logo quarto-title-block" id="top" tabindex="-1">
   <h1 class="title">

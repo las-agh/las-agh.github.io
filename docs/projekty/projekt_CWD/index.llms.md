@@ -4,7 +4,7 @@
 
 Analiza danych zastanych
 
-14 grudnia 2026
+Od: 14 grudnia 2026
 
 [↑ Wróć na górę](#top)
 

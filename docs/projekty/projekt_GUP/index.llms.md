@@ -4,7 +4,7 @@
 
 Analizy z wykorzystaniem danych systemu Syriusz
 
-15 września 2026
+Od: 15 września 2026
 
 [↑ Wróć na górę](#top)
 

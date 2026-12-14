@@ -4,7 +4,6 @@
 
 - [About](#about)
 - [Projects](#projects)
-- [News](#news)
 - [Team](#team)
 - [Contact](#contact)
 
@@ -12,7 +11,7 @@
 
 ## About
 
-**The Social Analytics Lab (SAL)** is a research group based at the [Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with modern methods of data analysis, using diverse data sources to describe, explain and model social phenomena and processes.
+**The Social Analytics Lab (SAL)** is a research group founded in 2026 and based at the [Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with modern methods of data analysis, using diverse data sources to describe, explain and model social phenomena and processes.
 
 Our aim is to conduct fundamental and applied research, carry out research and analytical projects, and provide reliable empirical evidence for academic institutions, public institutions, civil society organisations and businesses. We are committed to developing and promoting analytical methods in the social sciences and fostering interdisciplinary collaboration at the intersection of society and technology.
 
@@ -31,15 +30,19 @@ Our research interests and areas of expertise include:
 
 ## Projects
 
+### Ongoing projects
+
+- [AGH Centre for Accessibility Knowledge (CWD AGH) → Analysis of existing datasets Since: December 14, 2026 ](../en/projects/cwd/?from=en-home)
+- [Agreement with the Kraków Labour Office (GUP) → Analysis of data from the Syriusz system Since: September 15, 2026 ](../en/projects/gup/?from=en-home)
+- [Leadership Competency Index (IKL) → Recurring research on leadership competencies in organisations Since: January 1, 2025 ](../en/projects/ikl/?from=en-home)
+
+### Completed projects
+
+No projects yet.
+
 [All projects](../en/projects/)
 
-## News
-
-[All news](../en/news/)
-
 ## Team
-
-![Portrait placeholder](../assets/images/placeholders/placeholder.png)
 
 ### dr hab. Tomasz Masłyk, prof. AGH
 
@@ -127,6 +130,6 @@ Contact email:\
 
 ### Lab profiles
 
-- LinkedIn
+- [LinkedIn](https://www.linkedin.com/company/las-agh/)
 - [BaDAP](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spoecznej--social-analytics-lab-00623?limit=20&language=en)
-- [AGH research offer](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spolecznej--social-analytics-lab-00623/)
+- [AGH research offer](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/)

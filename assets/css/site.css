@@ -37,13 +37,20 @@ body {
   :root { scroll-behavior: smooth; }
 }
 
-a, a:hover {
+a[href] {
   color: var(--pine);
+  text-decoration-line: underline;
+  text-decoration-thickness: from-font;
   text-underline-offset: .2em;
 }
 
-a:focus-visible, #top:focus-visible {
-  outline: 2px solid currentColor;
+a[href]:is(:hover, :focus-visible) {
+  color: var(--forest);
+  text-decoration-thickness: .14em;
+}
+
+a[href]:focus-visible, #top:focus-visible {
+  outline: 2px solid var(--forest);
   outline-offset: 3px;
 }
 
@@ -103,12 +110,58 @@ a:focus-visible, #top:focus-visible {
   font-family: inherit;
 }
 
-.quarto-listing:not(:has(.quarto-post)) .listing-no-matching {
+.quarto-listing-container-default:not(:has(.quarto-post)) .listing-no-matching {
   display: block !important;
   color: var(--muted);
 }
 
 .quarto-listing + p { margin-top: 1rem; }
+
+/* Listy projektów */
+.project-list {
+  display: grid;
+  gap: .55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a.project-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: .15rem 1rem;
+  padding: .8rem 1rem;
+  border: 1px solid var(--sage);
+  background: var(--lichen);
+  color: var(--forest);
+  text-decoration-line: none;
+}
+
+.project-link .listing-title {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: from-font;
+  text-underline-offset: .2em;
+}
+
+a.project-link:is(:hover, :focus-visible) { border-color: var(--forest); }
+.project-link:is(:hover, :focus-visible) .listing-title { text-decoration-thickness: .14em; }
+
+.project-arrow { font-size: 1.15rem; }
+.project-link .listing-description, .project-meta { grid-column: 1 / -1; }
+.project-meta, .project-empty { color: var(--muted); }
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem 1rem;
+  font-size: .875rem;
+}
+
+#completed-projects { margin-top: 1.75rem; }
+.project-empty { margin-bottom: 0; }
+#completed-projects > p:last-child { margin-bottom: 0; }
 
 #quarto-document-content {
   min-width: 0;
@@ -172,6 +225,15 @@ section.page-section {
   padding-block: .25rem;
 }
 
+:is(#TOC, #TOC-body) a[href] {
+  text-decoration-line: underline;
+  text-decoration-thickness: from-font;
+}
+
+:is(#TOC, #TOC-body) a[href]:is(:hover, :focus-visible) {
+  text-decoration-thickness: .14em;
+}
+
 #TOC ul > li > a.active {
   border-left-color: var(--forest);
   background: var(--sage);
@@ -195,13 +257,11 @@ section.page-section {
   color: var(--pine);
   padding: .2rem .25rem;
   font-weight: 400;
-  text-decoration: none;
 }
 
 :is(#TOC, #TOC-body) .language-switch a[aria-current="page"] {
   color: var(--forest);
   font-weight: 700;
-  text-decoration: underline;
 }
 
 /* Profile zespołu */
@@ -212,6 +272,8 @@ section.page-section {
   padding-block: 1.5rem;
   border-bottom: 1px solid var(--lichen);
 }
+
+.profile-without-photo { grid-template-columns: minmax(0, 1fr); }
 
 .profile:last-child { border-bottom: 0; }
 .profile > p { margin: 0; }
@@ -253,20 +315,13 @@ section.page-section {
 
 .profile-links li { min-width: 0; }
 
-.profile-links :is(a, .profile-link-placeholder) {
+.profile-links a {
   display: block;
   padding: .2rem .55rem;
   border-radius: 0;
   background: var(--lichen);
   color: var(--forest);
   overflow-wrap: anywhere;
-  text-decoration: none;
-}
-
-.profile-links .profile-link-placeholder { color: var(--muted); }
-
-.profile-links a:hover, .profile-links a:focus-visible {
-  text-decoration: underline;
 }
 
 /* Powrót na początek strony */
@@ -275,7 +330,7 @@ section.page-section {
   padding-top: 1rem;
 }
 
-.back-to-top {
+a.back-to-top {
   display: none;
   justify-content: center;
   align-items: center;
@@ -285,17 +340,75 @@ section.page-section {
   color: var(--background);
   font-size: .875rem;
   font-weight: 650;
-  text-decoration: none;
 }
 
-.quarto-margin-footer .back-to-top { display: flex; }
+.quarto-margin-footer a.back-to-top { display: flex; }
 
-.back-to-top:hover {
+a.back-to-top:is(:hover, :focus-visible) {
   color: var(--background);
-  text-decoration: underline;
 }
 
-.back-to-top:focus-visible { outline-color: var(--forest); }
+/* Stopka witryny */
+.site-footer {
+  background: var(--forest);
+  color: #fff;
+}
+
+.site-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  width: min(60rem, calc(100% - 2 * var(--gutter)));
+  margin-inline: auto;
+  padding-block: 2rem;
+}
+
+.site-footer a[href] { color: inherit; }
+.site-footer a[href]:focus-visible { outline-color: currentColor; }
+.site-footer p { margin: 0; }
+
+.site-footer-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.site-footer-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  list-style: none;
+  margin: .65rem 0 0;
+  padding: 0;
+  font-size: .875rem;
+}
+
+.site-footer-links a { display: inline-block; }
+
+.site-footer-logos {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.site-footer-logos a {
+  display: block;
+  padding: .25rem;
+}
+
+.site-footer-logos a:hover {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+}
+
+.site-footer-logos img {
+  display: block;
+  width: auto;
+  height: 6rem;
+}
+
+.site-footer-logos .site-footer-faculty-logo { height: 5.5rem; }
 
 /* Spis boczny na szerokim ekranie, spis w treści na wąskim. */
 @media (min-width: 992px) {
@@ -335,13 +448,15 @@ section.page-section {
     gap: .15rem 1rem;
   }
 
-  .back-to-top {
+  a.back-to-top {
     position: fixed;
     right: var(--gutter);
     bottom: max(1rem, env(safe-area-inset-bottom));
     z-index: 2;
     display: flex;
   }
+
+  .site-footer-inner { padding-bottom: 5rem; }
 }
 
 @media (max-width: 35rem) {

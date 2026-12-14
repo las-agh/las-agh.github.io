@@ -3,7 +3,7 @@ title: "Porozumienie z Grodzkim Urzędem Pracy (GUP)"
 description: "Analizy z wykorzystaniem danych systemu Syriusz"
 date: "2026-09-15"
 draft: false
-# translation-url: "/en/projects/nazwa-projektu/"
+translation-url: /en/projects/gup/
 ---
 
 ## O projekcie

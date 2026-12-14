@@ -6,18 +6,12 @@ Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH.
 
 [↑ Wróć na górę](#top)
 
-### [Centrum Wiedzy o Dostępności AGH (CWD AGH)](../projekty/projekt_CWD/index.llms.md)
+## Trwające projekty
 
-Analiza danych zastanych
+- [Centrum Wiedzy o Dostępności AGH (CWD AGH) → Analiza danych zastanych Od: 14 grudnia 2026 ](../projekty/projekt_CWD/?from=pl-projects)
+- [Porozumienie z Grodzkim Urzędem Pracy (GUP) → Analizy z wykorzystaniem danych systemu Syriusz Od: 15 września 2026 ](../projekty/projekt_GUP/?from=pl-projects)
+- [Indeks Kompetencji Liderskich → Od: 2 lutego 2025 ](../projekty/projekt_IKL/?from=pl-projects)
 
-14 grudnia 2026
+## Ukończone projekty
 
-### [Porozumienie z Grodzkim Urzędem Pracy (GUP)](../projekty/projekt_GUP/index.llms.md)
-
-Analizy z wykorzystaniem danych systemu Syriusz
-
-15 września 2026
-
-### [Indeks Kompetencji Liderskich](../projekty/projekt_IKL/index.llms.md)
-
-1 stycznia 2025
+Brak projektów.

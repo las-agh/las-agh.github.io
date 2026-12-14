@@ -1,5 +1,6 @@
-"""Use the published canonical URLs in navigation and in Quarto's sitemap."""
+"""Use canonical URLs in navigation and omit hidden archives from public indexes."""
 
+import json
 import os
 import re
 from html import escape
@@ -63,6 +64,10 @@ def directory_url(url):
     return url
 
 
+def is_news_url(url):
+    return urlsplit(url).path.startswith(("/aktualnosci/", "/en/news/"))
+
+
 def read_sitemap(output):
     path = output / "sitemap.xml"
     tree = ET.parse(path)
@@ -85,10 +90,33 @@ def read_sitemap(output):
         if canonical != page.canonical:
             raise ValueError(f"{file}: canonical {page.canonical} does not match {canonical}")
         pages[canonical] = page
+        if is_news_url(canonical):
+            root.remove(entry)
+            continue
         loc.text = canonical
         for lastmod in entry.findall(f"{{{SITEMAP_NS}}}lastmod"):
             entry.remove(lastmod)
     return path, tree, pages
+
+
+def hide_news_from_listing_indexes(output):
+    listings = output / "listings.json"
+    if listings.is_file():
+        original = json.loads(listings.read_text(encoding="utf-8"))
+        listed = [entry for entry in original if not is_news_url(entry["listing"])]
+        if listed != original:
+            listings.write_text(json.dumps(listed, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    llms = output / "llms.txt"
+    if llms.is_file():
+        original = llms.read_text(encoding="utf-8")
+        lines = original.splitlines(keepends=True)
+        listed = "".join(
+            line for line in lines
+            if not (line.startswith("- [") and is_news_url(line.rsplit("](", 1)[-1].rstrip(")\n")))
+        )
+        if listed != original:
+            llms.write_text(listed, encoding="utf-8")
 
 
 def find_translations(pages):
@@ -149,11 +177,25 @@ def normalize_markup(page, pages, output):
             html = html[:offset] + updated + html[offset + len(tag):]
 
     # List.js cannot infer an item template from an empty Quarto listing.
+    def fix_listing_script(match):
+        script = match[0].replace("if (!listingTargetEl) {", "if (!listingTargetEl?.firstElementChild) {")
+        return re.sub(r"[ \t]+$", "", script, flags=re.MULTILINE)
+
     html = re.sub(
-        r"(const listingTargetEl = window\.document\.querySelector\([^;\n]+\);\n\s*)"
-        r"if \(!listingTargetEl\) \{",
-        r"\1if (!listingTargetEl?.firstElementChild) {",
+        r"(^  window\.document\.addEventListener\(\"DOMContentLoaded\", function \(_event\) \{\n"
+        r"    const listingTargetEl = .*?^  \}\);[ \t]*$)(?:\n[ \t]+(?=\n))?",
+        fix_listing_script,
         html,
+        flags=re.MULTILINE | re.DOTALL,
+    )
+
+    # Quarto places include-after-body inside the grid that bounds the sticky sidebar.
+    html = re.sub(
+        r'(\n<footer class="site-footer">.*?</footer>\n)(.*?</div> <!-- /content -->)',
+        r"\2\1",
+        html,
+        count=1,
+        flags=re.DOTALL,
     )
 
     font = output / "assets/fonts/Quicksand.woff2"
@@ -184,7 +226,10 @@ def finalize_page(page, pages, translation, output):
                 )
             path = escape(urlsplit(translation.canonical).path, quote=True)
             lang = translation.lang
-            link = f'<a href="{path}" lang="{lang}" hreflang="{lang}">{LANGUAGE_NAMES[lang]}</a>'
+            link = (
+                f'<a class="publication-translation" href="{path}" lang="{lang}" hreflang="{lang}">'
+                f'{LANGUAGE_NAMES[lang]}</a>'
+            )
         start = html.index(TRANSLATION_START) + len(TRANSLATION_START)
         end = html.index(TRANSLATION_END, start)
         html = html[:start] + link + html[end:]
@@ -212,6 +257,7 @@ def main():
     ET.register_namespace("", SITEMAP_NS)
     ET.indent(tree, space="  ")
     path.write_bytes(ET.tostring(tree.getroot(), encoding="UTF-8", xml_declaration=True) + b"\n")
+    hide_news_from_listing_indexes(output)
 
 
 if __name__ == "__main__":

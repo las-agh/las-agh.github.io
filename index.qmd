@@ -2,7 +2,8 @@
 title: "Laboratorium Analityki Społecznej"
 pagetitle: &home-title "Laboratorium Analityki Społecznej AGH"
 title-prefix: *home-title
-description: "Laboratorium Analityki Społecznej AGH prowadzi badania społeczne z wykorzystaniem sondaży, statystyki i metod obliczeniowych."
+description: "Laboratorium Analityki Społecznej AGH to grupa badawcza założona w 2026 roku. Prowadzimy badania społeczne z wykorzystaniem sondaży, statystyki i metod obliczeniowych."
+include-after-body: _includes/footer-pl.html
 include-in-header:
   - _includes/site-data.html
   - text: |
@@ -13,21 +14,28 @@ include-in-header:
       <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
       <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
 listing:
-  - id: lista-projektow
-    contents: "projekty/*/index.qmd"
-    fields: [title, description, date]
+  - id: ongoing-project-list
+    contents: &projects "projekty/*/index.qmd"
+    template: &project-template _includes/projects.ejs.md
+    template-params: &project-source
+      source: pl-home
+    exclude:
+      project-status: completed
     sort: "date desc"
     max-items: 3
-  - id: lista-aktualnosci
-    contents: "aktualnosci/*/index.qmd"
-    fields: [title, description, date]
+  - id: completed-project-list
+    contents: *projects
+    template: *project-template
+    template-params: *project-source
+    include:
+      project-status: completed
     sort: "date desc"
     max-items: 3
 ---
 
 ## O nas {#about}
 
-**Laboratorium Analityki Społecznej (LAS)** to grupa badawcza działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). 
+**Laboratorium Analityki Społecznej (LAS)** to grupa badawcza założona w 2026 roku, działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia).
 Specjalizujemy się w stosowaniu ilościowych, obliczeniowych, konfiguracyjnych i mieszanych metod analizy danych społecznych. 
 Metody dobieramy, a często łączymy, zależnie od pytania badawczego. Jesteśmy otwarci na współpracę z badaczami z różnych tradycji metodologicznych, od konsultacji po wspólne projekty i publikacje.
 
@@ -49,23 +57,21 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 
 ## Projekty {#projects .page-section}
 
-::: {#lista-projektow}
+### Trwające projekty {#ongoing-projects}
+
+::: {#ongoing-project-list}
+:::
+
+### Ukończone projekty {#completed-projects}
+
+::: {#completed-project-list}
 :::
 
 [Wszystkie projekty](/projekty/)
 
-## Aktualności {#news .page-section}
-
-::: {#lista-aktualnosci}
-:::
-
-[Wszystkie aktualności](/aktualnosci/)
-
 ## Zespół {#team .page-section}
 
-::::: {.profile}
-![](assets/images/placeholders/placeholder.png){.profile-photo loading="lazy" decoding="async" fig-alt="Miejsce na portret"}
-
+::::: {.profile .profile-without-photo}
 :::: {.profile-details}
 ### Dr hab. Tomasz Masłyk, prof. AGH
 
@@ -157,7 +163,7 @@ E-mail korespondencyjny:\
 ### Profile laboratorium {#lab-profiles}
 
 ::: {.profile-links}
-- [LinkedIn]{.profile-link-placeholder}
-- [BaDAP](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spolecznej--social-analytics-lab-00623?language=pl)
-- [Oferta badawcza AGH](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spolecznej--social-analytics-lab-00623/)
+- [LinkedIn](https://www.linkedin.com/company/las-agh/)
+- [BaDAP](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spoecznej--social-analytics-lab-00623?limit=20&language=pl)
+- [Oferta badawcza AGH](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/)
 :::

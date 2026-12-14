@@ -2,7 +2,7 @@
 
 # Indeks Kompetencji Liderskich
 
-1 stycznia 2025
+Od: 2 lutego 2025
 
 [↑ Wróć na górę](#top)
 

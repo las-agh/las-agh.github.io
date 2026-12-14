@@ -1,7 +1,7 @@
 ---
 title: "Project title goes here"
 description: "Summarise the project in one or two sentences."
-date: "2000-01-01" # Replace with the publication date in YYYY-MM-DD format.
+date: "2000-01-01" # Replace with the project start date in YYYY-MM-DD format.
 draft: true
 # translation-url: "/projekty/nazwa-projektu/"
 ---

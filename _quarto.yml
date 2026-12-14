@@ -13,13 +13,14 @@ project:
     - googled308191f1c24d66c.html
     - assets/fonts/
     - assets/images/
+    - assets/js/project-return.js
     - "!assets/**/.gitkeep"
     - "!assets/**/.DS_Store"
 
 website:
   title: "Laboratorium Analityki Społecznej"
   site-url: https://las-agh.github.io/
-  description: "Grupa badawcza Wydziału Humanistycznego AGH zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych."
+  description: "Grupa badawcza Wydziału Humanistycznego AGH, założona w 2026 roku, zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych."
   search: false
   open-graph:
     locale: pl_PL

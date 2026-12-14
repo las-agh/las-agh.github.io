@@ -1,15 +1,11 @@
 [
   {
-    "listing": "/en/news/index.html",
-    "items": []
-  },
-  {
-    "listing": "/aktualnosci/index.html",
-    "items": []
-  },
-  {
     "listing": "/en/index.html",
-    "items": []
+    "items": [
+      "/en/projects/cwd/index.html",
+      "/en/projects/gup/index.html",
+      "/en/projects/ikl/index.html"
+    ]
   },
   {
     "listing": "/index.html",
@@ -29,6 +25,10 @@
   },
   {
     "listing": "/en/projects/index.html",
-    "items": []
+    "items": [
+      "/en/projects/cwd/index.html",
+      "/en/projects/gup/index.html",
+      "/en/projects/ikl/index.html"
+    ]
   }
 ]

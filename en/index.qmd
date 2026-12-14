@@ -2,7 +2,7 @@
 title: "Social Analytics Lab"
 pagetitle: &home-title "Social Analytics Lab | AGH University of Krakow"
 title-prefix: *home-title
-description: "The Social Analytics Lab at AGH University of Krakow uses surveys, statistics and computational methods to study society."
+description: "The Social Analytics Lab is a research group founded in 2026 at AGH University of Krakow. We use surveys, statistics and computational methods to study society."
 include-in-header:
   - ../_includes/site-data.html
   - text: |
@@ -13,20 +13,28 @@ include-in-header:
       <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
       <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
 listing:
-  - id: project-list
-    contents: "projects/*/index.qmd"
-    fields: [title, description, date]
+  - id: ongoing-project-list
+    contents: &projects "projects/*/index.qmd"
+    template: &project-template ../_includes/projects.ejs.md
+    template-params: &english-projects
+      english: true
+      source: en-home
+    exclude:
+      project-status: completed
     sort: "date desc"
     max-items: 3
-  - id: news-list
-    contents: "news/*/index.qmd"
-    fields: [title, description, date]
+  - id: completed-project-list
+    contents: *projects
+    template: *project-template
+    template-params: *english-projects
+    include:
+      project-status: completed
     sort: "date desc"
     max-items: 3
 ---
 
 ## About {#about}
-**The Social Analytics Lab (SAL)** is a research group based at the [Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with modern methods of data analysis, using diverse data sources to describe, explain and model social phenomena and processes.
+**The Social Analytics Lab (SAL)** is a research group founded in 2026 and based at the [Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with modern methods of data analysis, using diverse data sources to describe, explain and model social phenomena and processes.
 
 Our aim is to conduct fundamental and applied research, carry out research and analytical projects, and provide reliable empirical evidence for academic institutions, public institutions, civil society organisations and businesses. We are committed to developing and promoting analytical methods in the social sciences and fostering interdisciplinary collaboration at the intersection of society and technology.
 
@@ -45,23 +53,21 @@ Our research interests and areas of expertise include:
 
 ## Projects {#projects .page-section}
 
-::: {#project-list}
+### Ongoing projects {#ongoing-projects}
+
+::: {#ongoing-project-list}
+:::
+
+### Completed projects {#completed-projects}
+
+::: {#completed-project-list}
 :::
 
 [All projects](/en/projects/)
 
-## News {#news .page-section}
-
-::: {#news-list}
-:::
-
-[All news](/en/news/)
-
 ## Team {#team .page-section}
 
-::::: {.profile}
-![](../assets/images/placeholders/placeholder.png){.profile-photo loading="lazy" decoding="async" fig-alt="Portrait placeholder"}
-
+::::: {.profile .profile-without-photo}
 :::: {.profile-details}
 ### dr hab. Tomasz Masłyk, prof. AGH
 
@@ -154,7 +160,7 @@ Contact email:\
 ### Lab profiles {#lab-profiles}
 
 ::: {.profile-links}
-- [LinkedIn]{.profile-link-placeholder}
+- [LinkedIn](https://www.linkedin.com/company/las-agh/)
 - [BaDAP](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spoecznej--social-analytics-lab-00623?limit=20&language=en)
-- [AGH research offer](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spolecznej--social-analytics-lab-00623/)
+- [AGH research offer](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/)
 :::

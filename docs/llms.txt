@@ -1,12 +1,16 @@
 # Laboratorium Analityki Społecznej
 
-> Grupa badawcza Wydziału Humanistycznego AGH zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych.
+> Grupa badawcza Wydziału Humanistycznego AGH, założona w 2026 roku, zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych.
 
 ## Pages
 
-- [News](https://las-agh.github.io/en/news/index.llms.md)
-- [Aktualności](https://las-agh.github.io/aktualnosci/index.llms.md)
+- [Leadership Competency Index (IKL)](https://las-agh.github.io/en/projects/ikl/index.llms.md)
+- [AGH Centre for Accessibility Knowledge (CWD AGH)](https://las-agh.github.io/en/projects/cwd/index.llms.md)
+- [Indeks Kompetencji Liderskich](https://las-agh.github.io/projekty/projekt_IKL/index.llms.md)
+- [Centrum Wiedzy o Dostępności AGH (CWD AGH)](https://las-agh.github.io/projekty/projekt_CWD/index.llms.md)
 - [Social Analytics Lab](https://las-agh.github.io/en/index.llms.md)
 - [Laboratorium Analityki Społecznej](https://las-agh.github.io/index.llms.md)
 - [Projekty](https://las-agh.github.io/projekty/index.llms.md)
+- [Porozumienie z Grodzkim Urzędem Pracy (GUP)](https://las-agh.github.io/projekty/projekt_GUP/index.llms.md)
+- [Agreement with the Kraków Labour Office (GUP)](https://las-agh.github.io/en/projects/gup/index.llms.md)
 - [Projects](https://las-agh.github.io/en/projects/index.llms.md)

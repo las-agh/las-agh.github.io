@@ -1,9 +1,9 @@
 ---
 title: "Indeks Kompetencji Liderskich"
 description: " "
-date: "2025-01-01" # Zastąp datą publikacji w formacie RRRR-MM-DD.
+date: "2025-01-01"
 draft: false
-# translation-url: "/en/projects/nazwa-projektu/"
+translation-url: /en/projects/ikl/
 ---
 
 ## O projekcie

@@ -3,7 +3,7 @@ title: "Centrum Wiedzy o Dostępności AGH (CWD AGH)"
 description: "Analiza danych zastanych"
 date: "2026-12-14"
 draft: false
-# translation-url: "/en/projects/nazwa-projektu/"
+translation-url: /en/projects/cwd/
 ---
 
 ## O projekcie

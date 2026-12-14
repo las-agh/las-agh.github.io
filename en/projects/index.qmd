@@ -10,7 +10,30 @@ include-in-header:
     <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/projekty/">
     <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/projects/">
 listing:
-  contents: "*/index.qmd"
-  fields: [title, description, date]
-  sort: "date desc"
+  - id: ongoing-project-list
+    contents: &projects "*/index.qmd"
+    template: &project-template ../../_includes/projects.ejs.md
+    template-params: &english-projects
+      english: true
+      source: en-projects
+    exclude:
+      project-status: completed
+    sort: "date desc"
+  - id: completed-project-list
+    contents: *projects
+    template: *project-template
+    template-params: *english-projects
+    include:
+      project-status: completed
+    sort: "date desc"
 ---
+
+## Ongoing projects {#ongoing-projects}
+
+::: {#ongoing-project-list}
+:::
+
+## Completed projects {#completed-projects}
+
+::: {#completed-project-list}
+:::
