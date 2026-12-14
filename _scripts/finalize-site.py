@@ -248,6 +248,8 @@ def normalize_markup(page, pages, output):
     for offset, tag, kind, attributes in reversed(page.tags):
         if kind == "a" and attributes.get("href"):
             updated = normalize_anchor(tag, attributes["href"], page.canonical, pages)
+        elif kind == "link" and page.lang == "en" and "icon" in attributes.get("rel", "").lower().split():
+            updated = '<link rel="icon" type="image/png" href="/assets/images/logo/favicon-en.png">'
         else:
             updated = optimize_tag(tag, kind, attributes)
         if updated != tag:

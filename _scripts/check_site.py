@@ -178,6 +178,15 @@ def main():
         canonical = doc.values("link", "href", rel="canonical")
         check(canonical == [url], f"{path}: canonical {canonical} should be {url}")
         check(doc.values("html", "lang") == [lang], f"{path}: invalid lang")
+        icons = [(attrs.get("href", ""), attrs.get("type")) for tag, attrs in doc.tags
+                 if tag == "link" and "icon" in attrs.get("rel", "").lower().split()]
+        if lang == "en":
+            check(icons == [("/assets/images/logo/favicon-en.png", "image/png")],
+                  f"{path}: expected one English PNG favicon, found {icons}")
+        else:
+            resolved_icons = [(urljoin(url, href), mime) for href, mime in icons]
+            check(resolved_icons == [(urljoin(BASE, "assets/images/logo/favicon.svg"), "image/svg+xml")],
+                  f"{path}: expected one Polish SVG favicon, found {icons}")
         check(doc.values("meta", "charset").count("utf-8") == 1, f"{path}: expected UTF-8")
         check(len(doc.values("h1", "id")) == len(doc.values("main", "id")) == 1, f"{path}: expected one h1 and main")
         ids = Counter(attrs["id"] for _, attrs in doc.tags if attrs.get("id"))
