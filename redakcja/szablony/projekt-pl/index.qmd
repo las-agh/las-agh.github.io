@@ -1,23 +1,26 @@
 ---
-title: "Tytuł projektu do uzupełnienia"
-description: "Wpisz jedno lub dwa zdania o projekcie."
-date: "2000-01-01" # Zastąp datą publikacji w formacie RRRR-MM-DD.
-draft: true
+title: "Indeks kompetencji liderskich"
+description: ""
+date: "2025-01-01" # Zastąp datą publikacji w formacie RRRR-MM-DD.
+draft: false
 # translation-url: "/en/projects/nazwa-projektu/"
 ---
 
-## Cel projektu
+## O projekcie
 
-Opisz pytanie badawcze lub problem, którym zajmuje się zespół.
+Projekt realizowany we współpracy z Leaders Island oraz Wydziałem Zarządzania AGH; badania realizowane cyklicznie w firmach na próbie ok.1500 osób (w tym z branż: IT, motoryzacyjnej, technologicznej, rekrutacyjnej oraz HoReCa/F&B). W badaniach pytamy m.in. o to, czego od liderów oczekują pracownicy oraz ich przełożeni oraz jakie kompetencje są szczególnie istotne dla organizacji. Raporty z dotychczasowych edycji znajdują się na [stronie Partnera](https://leadersisland.com/raport-ikl/) 
 
-## Jak pracujemy
 
-Opisz źródła danych, metody i zakres prac.
 
-## Zespół i partnerzy
 
-Wymień osoby i instytucje, które można wskazać publicznie.
+<!-- ## Jak pracujemy -->
 
-## Rezultaty
+<!-- Opisz źródła danych, metody i zakres prac. -->
 
-Opisz stan prac lub dodaj odnośniki do opublikowanych wyników.
+<!-- ## Zespół i partnerzy -->
+
+<!-- Wymień osoby i instytucje, które można wskazać publicznie. -->
+
+<!-- ## Rezultaty -->
+
+<!-- Opisz stan prac lub dodaj odnośniki do opublikowanych wyników. -->
