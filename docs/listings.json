@@ -13,11 +13,15 @@
   },
   {
     "listing": "/index.html",
-    "items": []
+    "items": [
+      "/projekty/projekt_IKL/index.html"
+    ]
   },
   {
     "listing": "/projekty/index.html",
-    "items": []
+    "items": [
+      "/projekty/projekt_IKL/index.html"
+    ]
   },
   {
     "listing": "/en/projects/index.html",
