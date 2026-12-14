@@ -19,6 +19,7 @@ project:
 
 website:
   title: "Laboratorium Analityki Społecznej"
+  favicon: assets/images/logo/favicon.svg
   site-url: https://las-agh.github.io/
   description: "Grupa badawcza Wydziału Humanistycznego AGH, założona w 2026 roku, zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych."
   search: false

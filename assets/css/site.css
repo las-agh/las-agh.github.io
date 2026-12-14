@@ -420,8 +420,26 @@ a.back-to-top:is(:hover, :focus-visible) {
     padding-bottom: 1.5rem;
   }
 
-  #TOC { margin-top: 1rem; }
+  /* Spis pozostaje przy górze okna, gdy stopka przesuwa panel boczny. */
+  #quarto-margin-sidebar:has(> #TOC) { overflow: visible; }
+
+  #quarto-margin-sidebar > #TOC {
+    position: sticky;
+    top: 2rem;
+    margin-top: 1rem;
+  }
+
   #TOC-body { display: none; }
+}
+
+@media (min-width: 992px) and (max-height: 480px) {
+  #quarto-margin-sidebar > #TOC {
+    top: 1rem;
+    margin-top: 0;
+    padding-block: .5rem;
+    max-height: calc(100dvh - 16rem);
+    overflow-y: auto;
+  }
 }
 
 @media (max-width: 991.98px) {

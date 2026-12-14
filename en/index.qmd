@@ -6,7 +6,6 @@ description: "The Social Analytics Lab is a research group founded in 2026 at AG
 include-in-header:
   - ../_includes/site-data.html
   - text: |
-      <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/logo/favicon-en.png">
       <meta property="og:type" content="website">
       <meta property="og:url" content="https://las-agh.github.io/en/">
       <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">

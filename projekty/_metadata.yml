@@ -3,6 +3,3 @@ project-page: true
 publication-index-url: /projekty/
 publication-index-label: Wszystkie projekty
 include-after-body: ../_includes/footer-pl.html
-include-in-header:
-  text: |
-    <link rel="icon" type="image/svg+xml" href="/assets/images/logo/favicon.svg">

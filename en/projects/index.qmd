@@ -6,7 +6,6 @@ archive-translation-url: /projekty/
 toc: false
 include-in-header:
   text: |
-    <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/logo/favicon-en.png">
     <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/projekty/">
     <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/projects/">
 listing:
