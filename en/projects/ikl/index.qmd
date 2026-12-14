@@ -1,5 +1,5 @@
 ---
-title: "Leadership Competency Index (IKL)"
+title: "Leadership Competence Index (IKL)"
 description: "Recurring research on leadership competencies in organisations"
 date: &publication-date "2025-02-19"
 agreement-signed: true
@@ -12,4 +12,4 @@ draft: false
 
 We run the project in collaboration with [Leaders Island]{.project-partner} and researchers from the AGH Faculty of Management. We conduct recurring studies in companies with a sample of around 1,500 people across sectors including IT, automotive, technology, recruitment, hospitality and food and beverage.
 
-We ask what employees and managers expect from leaders and which leadership competencies matter most to organisations. Reports from previous studies are available on the [Leadership Competency Index reports page](https://leadersisland.com/raport-ikl/){.project-output}.
+We ask what employees and managers expect from leaders and which leadership competencies matter most to organisations. Reports from previous studies are available on the [IKL report page](https://leadersisland.com/en/ikl-report/){.project-output}.
