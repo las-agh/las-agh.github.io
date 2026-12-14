@@ -1,6 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://las-agh.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://las-agh.github.io/en/</loc>
+  </url>
+  <url>
+    <loc>https://las-agh.github.io/en/projects/</loc>
+  </url>
+  <url>
     <loc>https://las-agh.github.io/en/projects/cwd/</loc>
+  </url>
+  <url>
+    <loc>https://las-agh.github.io/en/projects/gup/</loc>
+  </url>
+  <url>
+    <loc>https://las-agh.github.io/en/projects/ikl/</loc>
+  </url>
+  <url>
+    <loc>https://las-agh.github.io/projekty/</loc>
+  </url>
+  <url>
+    <loc>https://las-agh.github.io/projekty/projekt_CWD/</loc>
+  </url>
+  <url>
+    <loc>https://las-agh.github.io/projekty/projekt_GUP/</loc>
+  </url>
+  <url>
+    <loc>https://las-agh.github.io/projekty/projekt_IKL/</loc>
   </url>
 </urlset>

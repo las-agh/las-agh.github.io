@@ -2,12 +2,8 @@
 title: "Projects"
 description: "Research and analytical projects at the Social Analytics Lab, AGH University of Krakow."
 publication-archive: true
-archive-translation-url: /projekty/
+translation-url: "/projekty/"
 toc: false
-include-in-header:
-  text: |
-    <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/projekty/">
-    <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/projects/">
 listing:
   - id: ongoing-project-list
     contents: &projects "*/index.qmd"
@@ -17,6 +13,7 @@ listing:
       source: en-projects
     exclude:
       project-status: completed
+    fields: [title, description, date]
     sort: "date desc"
   - id: completed-project-list
     contents: *projects
@@ -24,6 +21,7 @@ listing:
     template-params: *english-projects
     include:
       project-status: completed
+    fields: [title, description, date]
     sort: "date desc"
 ---
 

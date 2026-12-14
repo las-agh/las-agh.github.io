@@ -3,15 +3,8 @@ title: "Laboratorium Analityki Społecznej"
 pagetitle: &home-title "Laboratorium Analityki Społecznej AGH"
 title-prefix: *home-title
 description: "Laboratorium Analityki Społecznej AGH to grupa badawcza założona w 2026 roku. Prowadzimy badania społeczne z wykorzystaniem sondaży, statystyki i metod obliczeniowych."
+translation-url: "/en/"
 include-after-body: _includes/footer-pl.html
-include-in-header:
-  - _includes/site-data.html
-  - text: |
-      <meta property="og:type" content="website">
-      <meta property="og:url" content="https://las-agh.github.io/">
-      <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/">
-      <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/">
-      <link rel="alternate" hreflang="x-default" href="https://las-agh.github.io/">
 listing:
   - id: ongoing-project-list
     contents: &projects "projekty/*/index.qmd"
@@ -20,6 +13,7 @@ listing:
       source: pl-home
     exclude:
       project-status: completed
+    fields: [title, description, date]
     sort: "date desc"
     max-items: 3
   - id: completed-project-list
@@ -28,13 +22,14 @@ listing:
     template-params: *project-source
     include:
       project-status: completed
+    fields: [title, description, date]
     sort: "date desc"
     max-items: 3
 ---
 
 ## O nas {#about}
 
-**Laboratorium Analityki Społecznej (LAS)** to grupa badawcza założona w 2026 roku, działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia).
+**Laboratorium Analityki Społecznej (LAS)**, po angielsku *Social Analytics Lab*, to grupa badawcza założona w 2026 roku, działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia).
 Specjalizujemy się w stosowaniu ilościowych, obliczeniowych, konfiguracyjnych i mieszanych metod analizy danych społecznych. 
 Metody dobieramy, a często łączymy, zależnie od pytania badawczego. Jesteśmy otwarci na współpracę z badaczami z różnych tradycji metodologicznych, od konsultacji po wspólne projekty i publikacje.
 
@@ -70,9 +65,9 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 
 ## Zespół {#team .page-section}
 
-::::: {.profile .profile-without-photo}
+::::: {#tomasz-maslyk .profile .profile-without-photo}
 :::: {.profile-details}
-### Dr hab. Tomasz Masłyk, prof. AGH
+### Dr hab. [Tomasz Masłyk]{.person-name}, prof. AGH
 
 **Kierownik laboratorium**
 
@@ -90,11 +85,11 @@ Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyk�
 :::
 :::::
 
-::::: {.profile}
+::::: {#dariusz-szklarczyk .profile}
 ![](assets/images/members/dszklarczyk.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Dariusza Szklarczyka"}
 
 :::: {.profile-details}
-### Dr Dariusz Szklarczyk
+### Dr [Dariusz Szklarczyk]{.person-name}
 
 [dszklarczyk@agh.edu.pl](mailto:dszklarczyk@agh.edu.pl)
 
@@ -110,11 +105,11 @@ Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się 
 :::
 :::::
 
-::::: {.profile}
+::::: {#antonina-michalska-sabal .profile}
 ![](assets/images/members/amichalska-sabal.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Antoniny Michalskiej-Sabal"}
 
 :::: {.profile-details}
-### Mgr Antonina Michalska-Sabal
+### Mgr [Antonina Michalska-Sabal]{.person-name}
 
 [michalskasabal@agh.edu.pl](mailto:michalskasabal@agh.edu.pl)
 
@@ -130,11 +125,11 @@ Doktorantka Szkoły Doktorskiej AGH, socjolożka i badaczka społeczna. Jej zai
 :::
 :::::
 
-::::: {.profile}
+::::: {#krzysztof-stawarz .profile}
 ![](assets/images/members/kstawarz.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Krzysztofa Tomasza Stawarza"}
 
 :::: {.profile-details}
-### Mgr Krzysztof Tomasz Stawarz
+### Mgr [Krzysztof Tomasz Stawarz]{.person-name}
 
 [stawarzk@outlook.com](mailto:stawarzk@outlook.com)
 

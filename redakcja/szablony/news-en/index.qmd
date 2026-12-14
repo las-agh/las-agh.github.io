@@ -1,7 +1,8 @@
 ---
 title: "News headline goes here"
 description: "Summarise the news in one or two sentences."
-date: "2000-01-01" # Replace with the publication date in YYYY-MM-DD format.
+date: &publication-date "2000-01-01" # Replace with the publication date in YYYY-MM-DD format.
+publication-date: *publication-date
 draft: true
 # translation-url: "/aktualnosci/nazwa-wpisu/"
 ---

@@ -1,4 +1,4 @@
-[← Home](../../en/) [Polski](../../aktualnosci/)
+[← Home](../../en/)
 
 # News
 

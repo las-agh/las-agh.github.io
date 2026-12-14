@@ -2,7 +2,7 @@
 
 # Agreement with the Kraków Labour Office (GUP)
 
-Analysis of data from the Syriusz system
+Joint research with the Kraków Labour Office on the labour market and the effectiveness of employment support, using data from the Syriusz system.
 
 Since: September 15, 2026
 

@@ -1,16 +1,23 @@
-"""Use canonical URLs in navigation and omit hidden archives from public indexes."""
+"""Finalize metadata and navigation for Quarto’s published HTML."""
 
-import json
 import os
 import re
+from datetime import date
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit, urlunsplit
 from xml.etree import ElementTree as ET
 
+from site_metadata import graph_for, write_llms
+
 
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+NEWS_PATHS = {"pl": "/aktualnosci/", "en": "/en/news/"}
+NEWS_LABELS = {"pl": "Aktualności", "en": "News"}
+HOME_PATHS = {"pl": "/", "en": "/en/"}
+SEO_START = "<!-- site-metadata:start -->"
+SEO_END = "<!-- site-metadata:end -->"
 LANGUAGE_NAMES = {"pl": "Polski", "en": "English"}
 TRANSLATION_START = "<!-- translation-link:start -->"
 TRANSLATION_END = "<!-- translation-link:end -->"
@@ -27,13 +34,25 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.path = path
-        self.html = path.read_text(encoding="utf-8")
+        self.original = path.read_text(encoding="utf-8")
+        self.html = re.sub(rf"{SEO_START}.*?{SEO_END}\n?", "", self.original, flags=re.DOTALL)
         self.lang = ""
         self.canonical = ""
         self.publication = False
         self.translation = ""
         self.draft = False
-        self.open_graph = set()
+        self.archive = False
+        self.project_id = ""
+        self.date = ""
+        self.updated = ""
+        self.heading = ""
+        self.description = ""
+        self.authors = []
+        self.open_graph = {}
+        self.profiles = {}
+        self.profile = None
+        self.project_entities = {}
+        self.capture = None
         self.tags = []
         self.line_offsets = [0] + [match.end() for match in re.finditer("\n", self.html)]
         self.feed(self.html)
@@ -44,11 +63,34 @@ class Page(HTMLParser):
             self.lang = attributes.get("lang", "")
         elif tag == "link" and attributes.get("rel") == "canonical":
             self.canonical = attributes["href"]
-        elif tag == "meta" and attributes.get("property", "").startswith("og:"):
-            self.open_graph.add(attributes["property"])
-        elif tag == "header" and "data-publication" in attributes:
-            self.publication = True
+        elif tag == "meta":
+            if attributes.get("property", "").startswith("og:"):
+                self.open_graph[attributes["property"]] = attributes.get("content", "")
+            if attributes.get("name") == "description":
+                self.description = attributes.get("content", "").strip()
+        elif tag == "header" and attributes.get("id") == "top":
+            self.publication = "data-publication" in attributes
+            self.archive = "data-archive" in attributes
+            self.project_id = attributes.get("data-project-id", "")
             self.translation = attributes.get("data-translation-url", "")
+        classes = attributes.get("class", "").split()
+        if "profile" in classes and "id" in attributes:
+            self.profile = {"slug": attributes["id"], "links": []}
+            self.profiles[attributes["id"]] = self.profile
+        if tag == "section" and attributes.get("id") == "contact":
+            self.profile = None
+        if tag == "a" and self.profile:
+            href = attributes.get("href", "")
+            if urlsplit(href).hostname in {"wh.agh.edu.pl", "badap.agh.edu.pl", "orcid.org"}:
+                self.profile["links"].append(href)
+        if "publication-start" in classes:
+            self.date = attributes.get("datetime", "")
+        if "publication-updated" in classes:
+            self.updated = attributes.get("datetime", "")
+        roles = {"person-name", "project-partner", "project-funder", "project-output",
+                 "publication-author"} & set(classes)
+        if tag == "h1" or roles:
+            self.capture = (tag, next(iter(roles), "heading"), attributes, [])
         if tag in {"a", "link", "script"}:
             line, column = self.getpos()
             self.tags.append(
@@ -57,6 +99,28 @@ class Page(HTMLParser):
         if attributes.get("id") == "quarto-draft-alert":
             self.draft = True
 
+    def handle_data(self, data):
+        if self.capture:
+            self.capture[3].append(data)
+
+    def handle_endtag(self, tag):
+        if self.capture and self.capture[0] == tag:
+            _, role, attributes, text = self.capture
+            name = attributes.get("data-name") or " ".join("".join(text).split())
+            if role == "heading":
+                self.heading = name
+            elif role == "person-name":
+                if self.profile:
+                    self.profile["name"] = name
+            elif role == "publication-author":
+                self.authors.append(name)
+            else:
+                entity = {"@type": "WebPage" if role == "project-output" else "Organization", "name": name}
+                if attributes.get("href"):
+                    entity["url"] = urljoin(self.canonical, attributes["href"])
+                self.project_entities.setdefault(role, []).append(entity)
+            self.capture = None
+
 
 def directory_url(url):
     if url.endswith("/index.html"):
@@ -64,16 +128,25 @@ def directory_url(url):
     return url
 
 
+def remove_draft_placeholders(output, source):
+    for path in output.rglob("*.html"):
+        relative = path.relative_to(output).with_suffix(".qmd")
+        # Quarto's production draft-mode "gone" writes an empty HTML shell.
+        if (source / relative).is_file() and re.fullmatch(
+            r"<!DOCTYPE html>\s*<html\b[^>]*></html>\s*", path.read_text(encoding="utf-8")
+        ):
+            path.unlink()
+            path.with_suffix(".llms.md").unlink(missing_ok=True)
+
+
 def is_news_url(url):
     return urlsplit(url).path.startswith(("/aktualnosci/", "/en/news/"))
 
 
 def read_sitemap(output):
-    path = output / "sitemap.xml"
-    tree = ET.parse(path)
-    root = tree.getroot()
+    root = ET.parse(output / "sitemap.xml").getroot()
     pages = {}
-    for entry in list(root):
+    for entry in root:
         loc = entry.find(f"{{{SITEMAP_NS}}}loc")
         canonical = directory_url(loc.text)
         relative = unquote(urlsplit(canonical).path).lstrip("/")
@@ -81,45 +154,41 @@ def read_sitemap(output):
             relative += "index.html"
         file = output / relative
         if canonical in pages or not file.is_file():
-            root.remove(entry)
             continue
         page = Page(file)
         if page.draft or not page.canonical:
-            root.remove(entry)
             continue
         if canonical != page.canonical:
             raise ValueError(f"{file}: canonical {page.canonical} does not match {canonical}")
         pages[canonical] = page
-        if is_news_url(canonical):
-            root.remove(entry)
-            continue
-        loc.text = canonical
-        for lastmod in entry.findall(f"{{{SITEMAP_NS}}}lastmod"):
-            entry.remove(lastmod)
-    return path, tree, pages
+    return pages
 
 
-def hide_news_from_listing_indexes(output):
-    listings = output / "listings.json"
-    if listings.is_file():
-        original = json.loads(listings.read_text(encoding="utf-8"))
-        listed = [entry for entry in original if not is_news_url(entry["listing"])]
-        if listed != original:
-            listings.write_text(json.dumps(listed, indent=2, ensure_ascii=False), encoding="utf-8")
-
-    llms = output / "llms.txt"
-    if llms.is_file():
-        original = llms.read_text(encoding="utf-8")
-        lines = original.splitlines(keepends=True)
-        listed = "".join(
-            line for line in lines
-            if not (line.startswith("- [") and is_news_url(line.rsplit("](", 1)[-1].rstrip(")\n")))
-        )
-        if listed != original:
-            llms.write_text(listed, encoding="utf-8")
+def write_sitemap(output, pages):
+    ET.register_namespace("", SITEMAP_NS)
+    root = ET.Element(f"{{{SITEMAP_NS}}}urlset")
+    for canonical, page in sorted(pages.items()):
+        entry = ET.SubElement(root, f"{{{SITEMAP_NS}}}url")
+        ET.SubElement(entry, f"{{{SITEMAP_NS}}}loc").text = canonical
+        if page.updated:
+            ET.SubElement(entry, f"{{{SITEMAP_NS}}}lastmod").text = date.fromisoformat(page.updated).isoformat()
+    ET.indent(root, space="  ")
+    (output / "sitemap.xml").write_bytes(ET.tostring(root, encoding="UTF-8", xml_declaration=True) + b"\n")
 
 
-def find_translations(pages):
+def archive_items(archive, pages):
+    items = {}
+    for _, _, tag, attributes in archive.tags:
+        if tag == "a" and attributes.get("href"):
+            target = urlsplit(urljoin(archive.canonical, attributes["href"]))
+            canonical = directory_url(target._replace(query="", fragment="").geturl())
+            item = pages.get(canonical)
+            if item and item.publication and urljoin(item.canonical, "../") == archive.canonical:
+                items[canonical] = item
+    return list(items.values())
+
+
+def find_translations(pages, full_render):
     pairs = {}
     for page in pages.values():
         if not page.translation:
@@ -127,8 +196,15 @@ def find_translations(pages):
         target_url = directory_url(urljoin(page.canonical, page.translation))
         target = pages.get(target_url)
         if target is None:
-            continue  # The other language may still be a draft.
-        if not target.publication or {target.lang, page.lang} != {"pl", "en"}:
+            # An existing translation source may still be a draft.
+            project = Path(os.environ["QUARTO_PROJECT_DIR"])
+            path = unquote(urlsplit(target_url).path).lstrip("/")
+            if full_render and not (project / path / "index.qmd").is_file():
+                raise ValueError(f"{page.path}: translation-url targets no source: {page.translation!r}")
+            continue
+        if (page.publication, page.archive, page.project_id) != (target.publication, target.archive, target.project_id):
+            raise ValueError(f"{page.path}: translation-url targets a different type of page or project")
+        if {target.lang, page.lang} != {"pl", "en"}:
             raise ValueError(f"{page.path}: invalid translation-url {page.translation!r}")
         for source, other in [(page, target), (target, page)]:
             if pairs.setdefault(source.canonical, other) != other:
@@ -207,57 +283,105 @@ def normalize_markup(page, pages, output):
     return html
 
 
-def finalize_page(page, pages, translation, output):
+def replace_between(html, start, end, value):
+    if start in html:
+        first, rest = html.split(start, 1)
+        return first + start + value + end + rest.split(end, 1)[1]
+    return html
+
+
+def finalize_page(page, pages, translation, output, excluded, archive_lists):
     html = normalize_markup(page, pages, output)
-    head = []
-    if "og:url" not in page.open_graph:
-        head.append(f'<meta property="og:url" content="{escape(page.canonical, quote=True)}">')
-    if "og:type" not in page.open_graph:
-        head.append(f'<meta property="og:type" content="{"article" if page.publication else "website"}">')
+    html = re.sub(r' data-listing-file-modified-sort="[^"]*"', "", html)
+    head = [SEO_START]
+    home = pages.get(urljoin(page.canonical, HOME_PATHS[page.lang]))
+    news_url = urljoin(page.canonical, NEWS_PATHS[page.lang])
 
-    if page.publication:
-        html = re.sub(r'\n<link .* data-publication-alternate>', "", html)
-        link = ""
-        if translation:
-            for alternate in sorted((page, translation), key=lambda entry: entry.lang):
-                url = escape(alternate.canonical, quote=True)
-                head.append(
-                    f'<link rel="alternate" hreflang="{alternate.lang}" href="{url}" data-publication-alternate>'
-                )
-            path = escape(urlsplit(translation.canonical).path, quote=True)
-            lang = translation.lang
-            link = (
-                f'<a class="publication-translation" href="{path}" lang="{lang}" hreflang="{lang}">'
-                f'{LANGUAGE_NAMES[lang]}</a>'
+    href = NEWS_PATHS[page.lang]
+    news_link = f'<li><a href="{href}">{NEWS_LABELS[page.lang]}</a></li>' if archive_lists.get(news_url) else ""
+    html = replace_between(html, "<!-- news-link:start -->", "<!-- news-link:end -->", news_link)
+
+    link = ""
+    if translation:
+        path = escape(urlsplit(translation.canonical).path, quote=True)
+        lang = translation.lang
+        link = (
+            f'<a class="publication-translation" href="{path}" lang="{lang}" hreflang="{lang}">'
+            f'{LANGUAGE_NAMES[lang]}</a>'
+        )
+        if page.canonical not in excluded and translation.canonical not in excluded:
+            alternates = {page.lang: page.canonical, lang: translation.canonical}
+            if page == home:
+                alternates["x-default"] = alternates["pl"]
+            for code, url in sorted(alternates.items()):
+                head.append(f'<link rel="alternate" hreflang="{code}" href="{escape(url, quote=True)}">')
+            locale = escape(translation.open_graph.get("og:locale", ""), quote=True)
+            if locale:
+                head.append(f'<meta property="og:locale:alternate" content="{locale}">')
+    html = replace_between(html, TRANSLATION_START, TRANSLATION_END, link)
+    if translation and page.publication:
+        for code, alternate in ((page.lang, page), (translation.lang, translation)):
+            path = escape(urlsplit(alternate.canonical).path, quote=True)
+            html = re.sub(
+                rf'(<a href=")[^"]*(" hreflang="{code}" lang="{code}" aria-label="{code.upper()} — )',
+                lambda match: match[1] + path + match[2], html,
             )
-        start = html.index(TRANSLATION_START) + len(TRANSLATION_START)
-        end = html.index(TRANSLATION_END, start)
-        html = html[:start] + link + html[end:]
 
-    if head:
-        html = html.replace("</head>", "\n".join(head) + "\n</head>", 1)
-    if html != page.html:
+    is_news_article = page.publication and is_news_url(page.canonical)
+    metadata = {
+        "og:url": page.canonical,
+        "og:type": "article" if is_news_article else "website",
+    }
+    if is_news_article and page.date:
+        metadata["article:published_time"] = page.date
+    if is_news_article and page.updated:
+        metadata["article:modified_time"] = page.updated
+    head.extend(
+        f'<meta property="{name}" content="{escape(value, quote=True)}">'
+        for name, value in metadata.items()
+    )
+    if page.canonical in excluded:
+        head.append('<meta name="robots" content="noindex, follow">')
+    elif home:
+        archive = pages.get(urljoin(page.canonical, "../")) if page.publication else None
+        data = graph_for(page, translation, home, archive, archive_lists.get(page.canonical, []))
+        head.append(f'<script type="application/ld+json">{data}</script>')
+
+    head.append(SEO_END)
+    html = html.replace("</head>", "\n".join(head) + "\n</head>", 1)
+    if html != page.original:
         page.path.write_text(html, encoding="utf-8")
 
 
 def main():
     output = Path(os.environ["QUARTO_PROJECT_OUTPUT_DIR"])
-    path, tree, pages = read_sitemap(output)
-    if os.getenv("QUARTO_PROJECT_RENDER_ALL") != "1":
-        # A partial sitemap may omit a translation rendered in an earlier run.
+    source = Path(os.environ["QUARTO_PROJECT_DIR"])
+    full_render = os.getenv("QUARTO_PROJECT_RENDER_ALL") == "1"
+    if full_render:
+        remove_draft_placeholders(output, source)
+    pages = read_sitemap(output)
+    if not full_render:
+        # Quarto drops prior entries without lastmod during incremental renders.
         indexed_paths = {page.path for page in pages.values()}
         for file in output.rglob("*.html"):
             if file not in indexed_paths:
                 page = Page(file)
                 if page.canonical and not page.draft:
-                    pages.setdefault(page.canonical, page)
-    pairs = find_translations(pages)
+                    relative = file.relative_to(output).with_suffix(".qmd")
+                    if (source / relative).is_file():
+                        pages.setdefault(page.canonical, page)
+    archive_lists = {
+        url: archive_items(page, pages) for url, page in pages.items() if page.archive
+    }
+    excluded = {url for url, items in archive_lists.items() if is_news_url(url) and not items}
+    pairs = find_translations(pages, full_render)
     for canonical, page in pages.items():
-        finalize_page(page, pages, pairs.get(canonical), output)
-    ET.register_namespace("", SITEMAP_NS)
-    ET.indent(tree, space="  ")
-    path.write_bytes(ET.tostring(tree.getroot(), encoding="UTF-8", xml_declaration=True) + b"\n")
-    hide_news_from_listing_indexes(output)
+        finalize_page(page, pages, pairs.get(canonical), output, excluded, archive_lists)
+    indexable = {url: page for url, page in pages.items() if url not in excluded}
+    write_sitemap(output, indexable)
+    if any(urlsplit(url).path == "/" for url in indexable):
+        write_llms(output, indexable)
+    (output / "robots.txt").write_bytes((source / "robots.txt").read_bytes())
 
 
 if __name__ == "__main__":

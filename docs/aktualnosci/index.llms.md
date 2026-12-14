@@ -1,4 +1,4 @@
-[← Strona główna](../) [English](../en/news/)
+[← Strona główna](../)
 
 # Aktualności
 

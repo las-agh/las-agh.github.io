@@ -1,16 +1,23 @@
-# Laboratorium Analityki Społecznej
+# Laboratorium Analityki Społecznej AGH / Social Analytics Lab
 
-> Grupa badawcza Wydziału Humanistycznego AGH, założona w 2026 roku, zajmująca się ilościowymi i obliczeniowymi metodami badań społecznych.
+> Grupa badawcza Wydziału Humanistycznego AGH w Krakowie. Research group at the Faculty of Humanities, AGH University of Krakow.
 
-## Pages
+## Po polsku
 
-- [Leadership Competency Index (IKL)](https://las-agh.github.io/en/projects/ikl/index.llms.md)
-- [AGH Centre for Accessibility Knowledge (CWD AGH)](https://las-agh.github.io/en/projects/cwd/index.llms.md)
-- [Indeks Kompetencji Liderskich](https://las-agh.github.io/projekty/projekt_IKL/index.llms.md)
-- [Centrum Wiedzy o Dostępności AGH (CWD AGH)](https://las-agh.github.io/projekty/projekt_CWD/index.llms.md)
-- [Social Analytics Lab](https://las-agh.github.io/en/index.llms.md)
-- [Laboratorium Analityki Społecznej](https://las-agh.github.io/index.llms.md)
-- [Projekty](https://las-agh.github.io/projekty/index.llms.md)
-- [Porozumienie z Grodzkim Urzędem Pracy (GUP)](https://las-agh.github.io/projekty/projekt_GUP/index.llms.md)
-- [Agreement with the Kraków Labour Office (GUP)](https://las-agh.github.io/en/projects/gup/index.llms.md)
-- [Projects](https://las-agh.github.io/en/projects/index.llms.md)
+- [Laboratorium Analityki Społecznej](https://las-agh.github.io/): Laboratorium Analityki Społecznej AGH to grupa badawcza założona w 2026 roku. Prowadzimy badania społeczne z wykorzystaniem sondaży, statystyki i metod obliczeniowych.
+- [Projekty](https://las-agh.github.io/projekty/): Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH.
+- [Centrum Wiedzy o Dostępności AGH (CWD AGH)](https://las-agh.github.io/projekty/projekt_CWD/): Analiza polskich i europejskich danych o niepełnosprawności i barierach w dostępie do kształcenia w ramach projektu CWD AGH.
+- [Porozumienie z Grodzkim Urzędem Pracy (GUP)](https://las-agh.github.io/projekty/projekt_GUP/): Współpraca z Grodzkim Urzędem Pracy w Krakowie nad analizą rynku pracy i skutecznością wsparcia z wykorzystaniem danych z systemu Syriusz.
+- [Indeks Kompetencji Liderskich](https://las-agh.github.io/projekty/projekt_IKL/): Cykliczne badania oczekiwań pracowników i menedżerów wobec liderów oraz kompetencji liderskich ważnych dla organizacji.
+- [Zespół](https://las-agh.github.io/#team)
+- [Kontakt](https://las-agh.github.io/#contact)
+
+## In English
+
+- [Social Analytics Lab](https://las-agh.github.io/en/): The Social Analytics Lab is a research group founded in 2026 at AGH University of Krakow. We use surveys, statistics and computational methods to study society.
+- [Projects](https://las-agh.github.io/en/projects/): Research and analytical projects at the Social Analytics Lab, AGH University of Krakow.
+- [AGH Centre for Accessibility Knowledge (CWD AGH)](https://las-agh.github.io/en/projects/cwd/): Analysis of Polish and European data on disability and barriers to education for the AGH Centre for Accessibility Knowledge.
+- [Agreement with the Kraków Labour Office (GUP)](https://las-agh.github.io/en/projects/gup/): Joint research with the Kraków Labour Office on the labour market and the effectiveness of employment support, using data from the Syriusz system.
+- [Leadership Competency Index (IKL)](https://las-agh.github.io/en/projects/ikl/): Recurring research on leadership competencies in organisations
+- [Team](https://las-agh.github.io/en/#team)
+- [Contact](https://las-agh.github.io/en/#contact)

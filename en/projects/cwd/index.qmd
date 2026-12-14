@@ -1,13 +1,15 @@
 ---
 title: "AGH Centre for Accessibility Knowledge (CWD AGH)"
-description: "Analysis of existing datasets"
-date: "2026-12-14"
+description: "Analysis of Polish and European data on disability and barriers to education for the AGH Centre for Accessibility Knowledge."
+date: &publication-date "2026-12-14"
+publication-date: *publication-date
+project-id: cwd
 draft: false
 ---
 
 ## About the project
 
-As part of the AGH Centre for Accessibility Knowledge (CWD AGH) project, we will collect and analyse existing datasets on disability. The project is funded by the National Centre for Research and Development under the European Funds for Social Development 2021–2027 programme.
+As part of the AGH Centre for Accessibility Knowledge (CWD AGH) project, we will collect and analyse existing datasets on disability. The project is funded by the [National Centre for Research and Development]{.project-funder} under the European Funds for Social Development 2021–2027 programme.
 
 The work planned for 2027 includes identifying, selecting and assessing the availability and quality of Polish and European data sources on people with disabilities. We will then analyse access to education, focusing on the types, scale and variation of barriers faced by students, young people, people in employment and jobseekers.
 

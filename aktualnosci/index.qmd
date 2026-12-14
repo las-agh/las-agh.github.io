@@ -2,12 +2,8 @@
 title: "Aktualności"
 description: "Wiadomości, relacje z wydarzeń i informacje o działalności Laboratorium Analityki Społecznej AGH."
 publication-archive: true
-archive-translation-url: /en/news/
+translation-url: "/en/news/"
 toc: false
-include-in-header:
-  text: |
-    <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/aktualnosci/">
-    <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/news/">
 listing:
   contents: "*/index.qmd"
   fields: [title, description, date]

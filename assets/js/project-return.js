@@ -1,4 +1,13 @@
 {
+  document.addEventListener("click", (event) => {
+    const project = event.target.closest("a[data-project-from]");
+    if (project) {
+      const url = new URL(project.href);
+      url.searchParams.set("from", project.dataset.projectFrom);
+      project.href = url.href;
+    }
+  });
+
   const destinations = new Map([
     ["pl-home", { path: "/#projects", lang: "pl", home: true }],
     ["pl-projects", { path: "/projekty/", lang: "pl" }],
@@ -8,8 +17,8 @@
   const source = new URLSearchParams(window.location.search).get("from");
   const destination = destinations.get(source);
 
-  if (destination) {
-    const back = document.querySelector(".project-back");
+  const back = document.querySelector(".project-back");
+  if (destination && back) {
     back.href = destination.path;
     back.hreflang = destination.lang;
     if (destination.home) {

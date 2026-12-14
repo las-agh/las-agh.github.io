@@ -11,7 +11,7 @@
 
 ## O nas
 
-**Laboratorium Analityki Społecznej (LAS)** to grupa badawcza założona w 2026 roku, działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). Specjalizujemy się w stosowaniu ilościowych, obliczeniowych, konfiguracyjnych i mieszanych metod analizy danych społecznych. Metody dobieramy, a często łączymy, zależnie od pytania badawczego. Jesteśmy otwarci na współpracę z badaczami z różnych tradycji metodologicznych, od konsultacji po wspólne projekty i publikacje.
+**Laboratorium Analityki Społecznej (LAS)**, po angielsku *Social Analytics Lab*, to grupa badawcza założona w 2026 roku, działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). Specjalizujemy się w stosowaniu ilościowych, obliczeniowych, konfiguracyjnych i mieszanych metod analizy danych społecznych. Metody dobieramy, a często łączymy, zależnie od pytania badawczego. Jesteśmy otwarci na współpracę z badaczami z różnych tradycji metodologicznych, od konsultacji po wspólne projekty i publikacje.
 
 Realizujemy projekty naukowe i badawczo-analityczne dla Uczelni i podmiotów zewnętrznych. Współpracujemy z instytucjami publicznymi, organizacjami i jednostkami uniwersyteckimi. Chcemy dostarczać rzetelnej, transparentnej i powtarzalnej wiedzy opartej na danych oraz rozwijać analitykę społeczną jako obszar ekspertyzy Wydziału Humanistycznego AGH.
 
@@ -33,9 +33,9 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 
 ### Trwające projekty
 
-- [Centrum Wiedzy o Dostępności AGH (CWD AGH) → Analiza danych zastanych Od: 14 grudnia 2026 ](./projekty/projekt_CWD/?from=pl-home)
-- [Porozumienie z Grodzkim Urzędem Pracy (GUP) → Analizy z wykorzystaniem danych systemu Syriusz Od: 15 września 2026 ](./projekty/projekt_GUP/?from=pl-home)
-- [Indeks Kompetencji Liderskich → Od: 1 stycznia 2025 ](./projekty/projekt_IKL/?from=pl-home)
+- [Centrum Wiedzy o Dostępności AGH (CWD AGH) → Analiza polskich i europejskich danych o niepełnosprawności i barierach w dostępie do kształcenia w ramach projektu CWD AGH. Od: 14 grudnia 2026 ](./projekty/projekt_CWD/)
+- [Porozumienie z Grodzkim Urzędem Pracy (GUP) → Współpraca z Grodzkim Urzędem Pracy w Krakowie nad analizą rynku pracy i skutecznością wsparcia z wykorzystaniem danych z systemu Syriusz. Od: 15 września 2026 ](./projekty/projekt_GUP/)
+- [Indeks Kompetencji Liderskich → Cykliczne badania oczekiwań pracowników i menedżerów wobec liderów oraz kompetencji liderskich ważnych dla organizacji. Od: 1 stycznia 2025 ](./projekty/projekt_IKL/)
 
 ### Ukończone projekty
 

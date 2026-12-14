@@ -32,6 +32,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js" defer></script>
+<link href="../assets/images/logo/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-listing/list.min.js" defer></script>
 <script src="../site_libs/quarto-listing/quarto-listing.js" defer></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
@@ -66,9 +67,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-website','listing-format','listing-lang','listing-language-switch-label','listing-language','listing-search','listing-engines','listing-publication-page','listing-project-page','listing-publication-index-url','listing-publication-index-label','listing-include-after-body','listing-include-in-header','listing-title','listing-description','listing-title-en','listing-description-en','listing-date','listing-draft','listing-path','listing-outputHref','listing-date-modified','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-translation-url',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-title','listing-description','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
 
-      searchColumns: ["listing-project","listing-website","listing-format","listing-lang","listing-language-switch-label","listing-language","listing-search","listing-engines","listing-publication-page","listing-project-page","listing-publication-index-url","listing-publication-index-label","listing-include-after-body","listing-include-in-header","listing-title","listing-description","listing-title-en","listing-description-en","listing-date","listing-draft","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-translation-url"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-lang","listing-language-switch-label","listing-language","listing-search","listing-engines","listing-publication-page","listing-project-page","listing-publication-index-url","listing-publication-index-label","listing-include-after-body","listing-title","listing-description","listing-date","listing-publication-date","listing-project-id","listing-draft","listing-translation-url","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -88,7 +89,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-description','listing-date',{ data: ['index'] },{ data: ['categories'] }],
 
       searchColumns: [],
     };
@@ -101,9 +102,6 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
-<link rel="icon" type="image/svg+xml" href="../assets/images/logo/favicon.svg">
-<link rel="alternate" hreflang="pl" href="https://las-agh.github.io/projekty/">
-<link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/projects/">
 
 
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -115,9 +113,20 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:locale" content="pl_PL">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Projekty – Laboratorium Analityki Społecznej">
+<meta name="twitter:description" content="Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH.">
+<meta name="twitter:image" content="https://las-agh.github.io/assets/images/logo/social-preview.png">
+<meta name="twitter:image:alt" content="Logo Laboratorium Analityki Społecznej AGH">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://las-agh.github.io/projekty/">
+<!-- site-metadata:start -->
+<link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/projects/">
+<link rel="alternate" hreflang="pl" href="https://las-agh.github.io/projekty/">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:url" content="https://las-agh.github.io/projekty/">
 <meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://las-agh.github.io/#website", "url": "https://las-agh.github.io/", "name": "Laboratorium Analityki Społecznej AGH", "alternateName": "Social Analytics Lab", "inLanguage": ["pl", "en"], "publisher": {"@id": "https://las-agh.github.io/#laboratorium"}}, {"@type": "ResearchOrganization", "@id": "https://las-agh.github.io/#laboratorium", "url": "https://las-agh.github.io/", "name": "Laboratorium Analityki Społecznej", "foundingDate": "2026", "email": "tomaslyk@agh.edu.pl", "alternateName": ["Social Analytics Lab", "LAS", "SAL"], "logo": "https://las-agh.github.io/assets/images/logo/logo-pl.svg", "sameAs": ["https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spoecznej--social-analytics-lab-00623?limit=20&language=pl", "https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/"], "parentOrganization": {"@id": "https://las-agh.github.io/#katedra"}}, {"@type": "Organization", "name": "Katedra Studiów nad Społeczeństwem i Technologią", "alternateName": "Department of Society and Technology Studies", "url": "https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia", "@id": "https://las-agh.github.io/#katedra", "parentOrganization": {"@id": "https://las-agh.github.io/#wydzial"}}, {"@type": "EducationalOrganization", "name": "Wydział Humanistyczny AGH", "alternateName": "Faculty of Humanities, AGH University of Krakow", "url": "https://wh.agh.edu.pl/", "@id": "https://las-agh.github.io/#wydzial", "parentOrganization": {"@id": "https://las-agh.github.io/#agh"}}, {"@type": "CollegeOrUniversity", "@id": "https://las-agh.github.io/#agh", "name": "Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie", "alternateName": "AGH University of Krakow", "url": "https://www.agh.edu.pl/"}, {"@type": "CollectionPage", "@id": "https://las-agh.github.io/projekty/#webpage", "url": "https://las-agh.github.io/projekty/", "name": "Projekty", "description": "Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH.", "inLanguage": "pl", "isPartOf": {"@id": "https://las-agh.github.io/#website"}, "publisher": {"@id": "https://las-agh.github.io/#laboratorium"}, "mainEntity": {"@id": "https://las-agh.github.io/projekty/#items"}, "breadcrumb": {"@id": "https://las-agh.github.io/projekty/#breadcrumbs"}}, {"@type": "ItemList", "@id": "https://las-agh.github.io/projekty/#items", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@id": "https://las-agh.github.io/projekty/projekt_CWD/#webpage"}}, {"@type": "ListItem", "position": 2, "item": {"@id": "https://las-agh.github.io/projekty/projekt_GUP/#webpage"}}, {"@type": "ListItem", "position": 3, "item": {"@id": "https://las-agh.github.io/projekty/projekt_IKL/#webpage"}}]}, {"@type": "BreadcrumbList", "@id": "https://las-agh.github.io/projekty/#breadcrumbs", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Laboratorium Analityki Społecznej", "item": "https://las-agh.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Projekty", "item": "https://las-agh.github.io/projekty/"}]}]}</script>
+<!-- site-metadata:end -->
 </head>
 
 <body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Przejdź do treści głównej</a>
@@ -137,15 +146,15 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header class="publication-title quarto-title-block" id="top" tabindex="-1">
+<header class="publication-title quarto-title-block" id="top" tabindex="-1" data-archive="" data-translation-url="/en/projects/">
   <p class="publication-back">
                 <a href="../"><span aria-hidden="true">←</span> Strona główna</a>
-                  <a href="../en/projects/" hreflang="en" lang="en">English</a>
-            </p>
+              <!-- translation-link:start --><a class="publication-translation" href="/en/projects/" lang="en" hreflang="en">English</a><!-- translation-link:end -->
+  </p>
   <h1 class="title display-7">Projekty</h1>
     <p class="publication-description">Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH.</p>
-    </header>
-
+        </header>
+<script src="../assets/js/project-return.js" defer=""></script>
 <a class="back-to-top" href="#top">
   <span aria-hidden="true">↑</span> Wróć na górę
 </a>
@@ -157,12 +166,12 @@ ul.task-list li input[type="checkbox"] {
 
 <ul class="list project-list" role="list">
 
-  <li data-index="0" data-listing-date-sort="1797202800000" data-listing-file-modified-sort="1797265355557" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="119">
-    <a class="project-link" href="../projekty/projekt_CWD/?from=pl-projects">
+  <li data-index="0" data-listing-date-sort="1797202800000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="117">
+    <a class="project-link" href="../projekty/projekt_CWD/" data-project-from="pl-projects">
       <span class="listing-title">Centrum Wiedzy o Dostępności AGH (CWD AGH)</span>
       <span class="project-arrow" aria-hidden="true">→</span>
 
-      <span class="listing-description">Analiza danych zastanych</span>
+      <span class="listing-description">Analiza polskich i&nbsp;europejskich danych o&nbsp;niepełnosprawności i&nbsp;barierach w&nbsp;dostępie do kształcenia w&nbsp;ramach projektu CWD AGH.</span>
 
       <span class="project-meta">
         <span class="listing-date">Od:&nbsp;14 grudnia 2026</span>
@@ -171,12 +180,12 @@ ul.task-list li input[type="checkbox"] {
     </a>
   </li>
 
-  <li data-index="1" data-listing-date-sort="1789423200000" data-listing-file-modified-sort="1797265355580" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="109">
-    <a class="project-link" href="../projekty/projekt_GUP/?from=pl-projects">
+  <li data-index="1" data-listing-date-sort="1789423200000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="117">
+    <a class="project-link" href="../projekty/projekt_GUP/" data-project-from="pl-projects">
       <span class="listing-title">Porozumienie z Grodzkim Urzędem Pracy (GUP)</span>
       <span class="project-arrow" aria-hidden="true">→</span>
 
-      <span class="listing-description">Analizy z wykorzystaniem danych systemu Syriusz</span>
+      <span class="listing-description">Współpraca z&nbsp;Grodzkim Urzędem Pracy w&nbsp;Krakowie nad analizą rynku pracy i&nbsp;skutecznością wsparcia z&nbsp;wykorzystaniem danych z&nbsp;systemu Syriusz.</span>
 
       <span class="project-meta">
         <span class="listing-date">Od:&nbsp;15 września 2026</span>
@@ -185,10 +194,12 @@ ul.task-list li input[type="checkbox"] {
     </a>
   </li>
 
-  <li data-index="2" data-listing-date-sort="1735686000000" data-listing-file-modified-sort="1797265874235" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="61">
-    <a class="project-link" href="../projekty/projekt_IKL/?from=pl-projects">
+  <li data-index="2" data-listing-date-sort="1735686000000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="66">
+    <a class="project-link" href="../projekty/projekt_IKL/" data-project-from="pl-projects">
       <span class="listing-title">Indeks Kompetencji Liderskich</span>
       <span class="project-arrow" aria-hidden="true">→</span>
+
+      <span class="listing-description">Cykliczne badania oczekiwań pracowników i&nbsp;menedżerów wobec liderów oraz kompetencji liderskich ważnych dla organizacji.</span>
 
       <span class="project-meta">
         <span class="listing-date">Od:&nbsp;1 stycznia 2025</span>
@@ -227,6 +238,7 @@ ul.task-list li input[type="checkbox"] {
       <nav class="site-footer-links" aria-label="Odnośniki w stopce">
         <ul role="list">
           <li><a href="../projekty/">Projekty</a></li>
+          <!-- news-link:start --><!-- news-link:end -->
           <li><a href="../#lab-profiles">Profile laboratorium</a></li>
           <li><a href="../#contact">Kontakt</a></li>
           <li><a href="mailto:tomaslyk@agh.edu.pl?subject=Dost%C4%99pno%C5%9B%C4%87%20witryny%20LAS">Zgłoś problem z&nbsp;dostępnością</a></li>

@@ -11,7 +11,7 @@
 
 ## About
 
-**The Social Analytics Lab (SAL)** is a research group founded in 2026 and based at the [Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with modern methods of data analysis, using diverse data sources to describe, explain and model social phenomena and processes.
+**The Social Analytics Lab (SAL)**, known in Polish as *Laboratorium Analityki Społecznej* (LAS), is a research group founded in 2026 and based at the [Department of Society and Technology Studies within the Faculty of Humanities at AGH University of Krakow](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia). We specialise in social research methodology and the application of quantitative and computational methods in the social sciences. We combine traditional research approaches with modern methods of data analysis, using diverse data sources to describe, explain and model social phenomena and processes.
 
 Our aim is to conduct fundamental and applied research, carry out research and analytical projects, and provide reliable empirical evidence for academic institutions, public institutions, civil society organisations and businesses. We are committed to developing and promoting analytical methods in the social sciences and fostering interdisciplinary collaboration at the intersection of society and technology.
 
@@ -32,9 +32,9 @@ Our research interests and areas of expertise include:
 
 ### Ongoing projects
 
-- [AGH Centre for Accessibility Knowledge (CWD AGH) → Analysis of existing datasets Since: December 14, 2026 ](../en/projects/cwd/?from=en-home)
-- [Agreement with the Kraków Labour Office (GUP) → Analysis of data from the Syriusz system Since: September 15, 2026 ](../en/projects/gup/?from=en-home)
-- [Leadership Competency Index (IKL) → Recurring research on leadership competencies in organisations Since: January 1, 2025 ](../en/projects/ikl/?from=en-home)
+- [AGH Centre for Accessibility Knowledge (CWD AGH) → Analysis of Polish and European data on disability and barriers to education for the AGH Centre for Accessibility Knowledge. Since: December 14, 2026 ](../en/projects/cwd/)
+- [Agreement with the Kraków Labour Office (GUP) → Joint research with the Kraków Labour Office on the labour market and the effectiveness of employment support, using data from the Syriusz system. Since: September 15, 2026 ](../en/projects/gup/)
+- [Leadership Competency Index (IKL) → Recurring research on leadership competencies in organisations Since: January 1, 2025 ](../en/projects/ikl/)
 
 ### Completed projects
 

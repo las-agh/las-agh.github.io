@@ -10,6 +10,7 @@ project:
     - "en/projects/**/*.qmd"
     - "en/news/**/*.qmd"
   resources:
+    - robots.txt
     - googled308191f1c24d66c.html
     - assets/fonts/
     - assets/images/
@@ -25,6 +26,10 @@ website:
   search: false
   open-graph:
     locale: pl_PL
+    image: assets/images/logo/social-preview.png
+    image-alt: "Logo Laboratorium Analityki Społecznej AGH"
+  twitter-card:
+    card-style: summary_large_image
     image: assets/images/logo/social-preview.png
     image-alt: "Logo Laboratorium Analityki Społecznej AGH"
   llms-txt: true

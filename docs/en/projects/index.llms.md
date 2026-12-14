@@ -1,4 +1,4 @@
-[← Home](../../en/) [Polski](../../projekty/)
+[← Home](../../en/)
 
 # Projects
 
@@ -8,9 +8,9 @@ Research and analytical projects at the Social Analytics Lab, AGH University of 
 
 ## Ongoing projects
 
-- [AGH Centre for Accessibility Knowledge (CWD AGH) → Analysis of existing datasets Since: December 14, 2026 ](../../en/projects/cwd/?from=en-projects)
-- [Agreement with the Kraków Labour Office (GUP) → Analysis of data from the Syriusz system Since: September 15, 2026 ](../../en/projects/gup/?from=en-projects)
-- [Leadership Competency Index (IKL) → Recurring research on leadership competencies in organisations Since: January 1, 2025 ](../../en/projects/ikl/?from=en-projects)
+- [AGH Centre for Accessibility Knowledge (CWD AGH) → Analysis of Polish and European data on disability and barriers to education for the AGH Centre for Accessibility Knowledge. Since: December 14, 2026 ](../../en/projects/cwd/)
+- [Agreement with the Kraków Labour Office (GUP) → Joint research with the Kraków Labour Office on the labour market and the effectiveness of employment support, using data from the Syriusz system. Since: September 15, 2026 ](../../en/projects/gup/)
+- [Leadership Competency Index (IKL) → Recurring research on leadership competencies in organisations Since: January 1, 2025 ](../../en/projects/ikl/)
 
 ## Completed projects
 

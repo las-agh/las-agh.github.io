@@ -2,7 +2,7 @@
 
 # AGH Centre for Accessibility Knowledge (CWD AGH)
 
-Analysis of existing datasets
+Analysis of Polish and European data on disability and barriers to education for the AGH Centre for Accessibility Knowledge.
 
 Since: December 14, 2026
 

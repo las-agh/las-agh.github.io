@@ -2,12 +2,8 @@
 title: "Projekty"
 description: "Projekty badawcze i analityczne Laboratorium Analityki Społecznej AGH."
 publication-archive: true
-archive-translation-url: /en/projects/
+translation-url: "/en/projects/"
 toc: false
-include-in-header:
-  text: |
-    <link rel="alternate" hreflang="pl" href="https://las-agh.github.io/projekty/">
-    <link rel="alternate" hreflang="en" href="https://las-agh.github.io/en/projects/">
 listing:
   - id: ongoing-project-list
     contents: &projects "*/index.qmd"
@@ -16,6 +12,7 @@ listing:
       source: pl-projects
     exclude:
       project-status: completed
+    fields: [title, description, date]
     sort: "date desc"
   - id: completed-project-list
     contents: *projects
@@ -23,6 +20,7 @@ listing:
     template-params: *project-source
     include:
       project-status: completed
+    fields: [title, description, date]
     sort: "date desc"
 ---
 

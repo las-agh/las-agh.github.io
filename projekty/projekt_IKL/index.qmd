@@ -1,11 +1,13 @@
 ---
 title: "Indeks Kompetencji Liderskich"
-description: " "
-date: "2025-01-01"
+description: "Cykliczne badania oczekiwań pracowników i menedżerów wobec liderów oraz kompetencji liderskich ważnych dla organizacji."
+date: &publication-date "2025-01-01"
+publication-date: *publication-date
+project-id: ikl
 draft: false
 translation-url: /en/projects/ikl/
 ---
 
 ## O projekcie
 
-Projekt realizowany we współpracy z Leaders Island oraz Wydziałem Zarządzania AGH; badania realizowane cyklicznie w firmach na próbie ok.1500 osób (w tym z branż: IT, motoryzacyjnej, technologicznej, rekrutacyjnej oraz HoReCa/F&B). W badaniach pytamy m.in. o to, czego od liderów oczekują pracownicy oraz ich przełożeni oraz jakie kompetencje są szczególnie istotne dla organizacji. Raporty z dotychczasowych edycji znajdują się na [stronie Partnera](https://leadersisland.com/raport-ikl/).
+Projekt realizowany we współpracy z [Leaders Island]{.project-partner} oraz [Wydziałem Zarządzania AGH]{.project-partner data-name="Wydział Zarządzania AGH"}; badania realizowane cyklicznie w firmach na próbie ok. 1 500 osób (w tym z branż: IT, motoryzacyjnej, technologicznej, rekrutacyjnej oraz HoReCa/F&B). W badaniach pytamy m.in. o to, czego od liderów oczekują pracownicy oraz ich przełożeni oraz jakie kompetencje są szczególnie istotne dla organizacji. Raporty z dotychczasowych edycji znajdują się na [stronie raportów Indeksu Kompetencji Liderskich](https://leadersisland.com/raport-ikl/){.project-output}.

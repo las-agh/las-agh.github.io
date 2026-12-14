@@ -7,7 +7,9 @@ language:
   listing-page-no-matches: "There are no published entries yet."
 open-graph:
   site-name: "Social Analytics Lab"
-  locale: en_US
+  locale: en_GB
+  image-alt: "Social Analytics Lab logo"
+twitter-card:
   image-alt: "Social Analytics Lab logo"
 format:
   html:

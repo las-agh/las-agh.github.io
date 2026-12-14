@@ -1,5 +1,9 @@
 [
   {
+    "listing": "/en/news/index.html",
+    "items": []
+  },
+  {
     "listing": "/en/index.html",
     "items": [
       "/en/projects/cwd/index.html",
@@ -22,6 +26,10 @@
       "/projekty/projekt_GUP/index.html",
       "/projekty/projekt_IKL/index.html"
     ]
+  },
+  {
+    "listing": "/aktualnosci/index.html",
+    "items": []
   },
   {
     "listing": "/en/projects/index.html",

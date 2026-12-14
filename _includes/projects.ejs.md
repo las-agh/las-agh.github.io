@@ -6,7 +6,7 @@
   const projectPath = "/" + item.outputHref.replace(/^\//, "").replace(/\/index\.html$/, "/");
 %>
   <li <%= metadataAttrs(item) %>>
-    <a class="project-link" href="<%- projectPath %>?from=<%- templateParams.source %>">
+    <a class="project-link" href="<%= projectPath %>" data-project-from="<%= templateParams.source %>">
       <span class="listing-title"><%- item.title %></span>
       <span class="project-arrow" aria-hidden="true">→</span>
 <% if (item.description?.trim()) { %>

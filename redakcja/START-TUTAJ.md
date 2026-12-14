@@ -2,7 +2,7 @@
 
 Otwórz główny folder pobranego repozytorium w Positronie przez **File → Open Folder**. Szablony są w folderze [szablony](szablony/).
 
-Jeśli konfigurujesz komputer po raz pierwszy, zainstaluj [Positron](https://positron.posit.co/), [Quarto](https://quarto.org/docs/get-started/) i [Python 3.9 lub nowszy](https://www.python.org/downloads/). Quarto używa Pythona po renderze do aktualizacji mapy witryny i odnośników językowych.
+Jeśli konfigurujesz komputer po raz pierwszy, zainstaluj [Positron](https://positron.posit.co/), [Quarto](https://quarto.org/docs/get-started/) i [Python 3.10 lub nowszy](https://www.python.org/downloads/). Quarto używa Pythona po renderze do aktualizacji mapy witryny i odnośników językowych.
 
 ## 1. Skopiuj folder szablonu
 
@@ -15,11 +15,13 @@ Jeśli konfigurujesz komputer po raz pierwszy, zainstaluj [Positron](https://pos
 
 W Eksploratorze plików lub Finderze skopiuj cały folder i zmień nazwę kopii na krótką nazwę wpisu. Użyj małych liter bez polskich znaków, a słowa połącz myślnikami. Na przykład nowy projekt może znaleźć się w `projekty/badanie-dojazdow/index.qmd`. Nazwa folderu staje się częścią adresu strony, więc wybierz ją przed pierwszą publikacją.
 
-Projekt trafia na listę w języku, w którym go dodano. Aktualności są dostępne pod bezpośrednimi adresami.
+Projekt trafia na listę w języku, w którym go dodano. Po opublikowaniu pierwszej aktualności w danym języku stopka pokazuje odnośnik do jej archiwum.
 
 ## 2. Uzupełnij plik
 
-Otwórz `index.qmd` w nowym folderze. Na górze, między liniami z trzema myślnikami, wpisz tytuł i jedno- lub dwuzdaniowy opis. W polu `date` podaj datę rozpoczęcia projektu lub datę publikacji aktualności w formacie `RRRR-MM-DD`. Krótki opis pojawi się na listach i w metadanych strony. Zostaw `draft: true` na czas pracy.
+Otwórz `index.qmd` w nowym folderze. Na górze, między liniami z trzema myślnikami, wpisz tytuł i jedno- lub dwuzdaniowy opis. W polu `date` podaj datę rozpoczęcia projektu lub datę publikacji aktualności w formacie `RRRR-MM-DD`. Krótki opis pojawi się na listach i w metadanych strony. Zostaw wiersz `publication-date: *publication-date` z szablonu. Pobiera datę z pola `date` na potrzeby odczytu maszynowego. Zostaw `draft: true` na czas pracy.
+
+W projekcie uzupełnij `project-id` krótkim, niezmiennym identyfikatorem, np. `badanie-dojazdow`. W obu językach użyj tego samego identyfikatora. W aktualności możesz dodać `author` z nazwiskiem autora, a po istotnej zmianie treści pole `content-updated` z datą w formacie `RRRR-MM-DD`.
 
 Nowy projekt trafia do listy „Trwające projekty”. Po zakończeniu projektu dodaj w metadanych `project-status: completed`. Jeśli projekt ma opublikowane tłumaczenie, ustaw ten status w obu wersjach.
 
@@ -45,16 +47,16 @@ Zapisz plik. W Positronie wybierz **Terminal → New Terminal** i wklej poleceni
 quarto preview
 ```
 
-Otwórz adres podany w terminalu. Wybierz na stronie **Projekty** i otwórz swój wpis, a w przypadku aktualności wpisz jej bezpośredni adres. Sprawdź tytuł, datę, spis treści, zdjęcia i odnośniki. Zmiany zapisane w pliku pojawią się w podglądzie. Aby go zamknąć, naciśnij `Ctrl+C` w terminalu.
+Otwórz adres podany w terminalu. Wybierz na stronie **Projekty** i otwórz swój wpis, a w przypadku aktualności wejdź do archiwum lub wpisz jej bezpośredni adres. Sprawdź tytuł, datę, spis treści, zdjęcia i odnośniki. Zmiany zapisane w pliku pojawią się w podglądzie. Aby go zamknąć, naciśnij `Ctrl+C` w terminalu.
 
 Jeśli dodasz nowy folder w trakcie działania podglądu i wpis się nie pojawi, uruchom `quarto preview` ponownie.
 
-Szkic pojawia się w podglądzie, a pełny render pomija jego treść na publicznych listach i w mapie witryny. Samo repozytorium jest publiczne, więc nie wysyłaj do niego prywatnych notatek ani plików zawierających dane poufne.
+Szkic pojawia się w podglądzie, a pełny render wyklucza go z publicznego wyniku, list i mapy witryny. Samo repozytorium jest publiczne, więc nie wysyłaj do niego prywatnych notatek ani plików zawierających dane poufne.
 
 ## 4. Przekaż wpis do publikacji
 
 1. Po sprawdzeniu wpisu zmień `draft: true` na `draft: false`, zapisz plik i zakończ podgląd.
-2. W terminalu w głównym folderze repozytorium uruchom `quarto render`. Strona publiczna powstanie w `docs/`. Pliki w tym folderze generuje Quarto, a poprawki treści wprowadzaj w swoim `index.qmd`.
+2. W terminalu w głównym folderze repozytorium uruchom `quarto render`. Strona publiczna powstanie w `docs/`. Uruchom następnie `python3 _scripts/check_site.py`. Pliki w `docs/` generuje Quarto, a poprawki treści wprowadzaj w swoim `index.qmd`.
 3. Przekaż właścicielowi repozytorium folder wpisu lub zmiany do przejrzenia. Publikacja następuje po wysłaniu zatwierdzonych źródeł i wygenerowanych plików `docs/` na gałąź obsługiwaną przez GitHub Pages.
 
 Listy aktualizują się automatycznie. Strony główne pokazują do trzech najnowszych opublikowanych projektów w każdej podsekcji, a podstrony projektów zawierają pełne listy.
