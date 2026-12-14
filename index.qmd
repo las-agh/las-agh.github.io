@@ -67,7 +67,7 @@ Nasze zainteresowania badawcze i kompetencje obejmują:
 
 ::::: {#tomasz-maslyk .profile .profile-without-photo}
 :::: {.profile-details}
-### Dr hab. [Tomasz Masłyk]{.person-name}, prof. AGH
+### dr hab. [Tomasz Masłyk]{.person-name}, prof. AGH
 
 **Kierownik laboratorium**
 
@@ -89,7 +89,7 @@ Socjolog, profesor AGH na Wydziale Humanistycznym AGH. Zajmuje się problematyk�
 ![](assets/images/members/dszklarczyk.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Dariusza Szklarczyka"}
 
 :::: {.profile-details}
-### Dr [Dariusz Szklarczyk]{.person-name}
+### dr [Dariusz Szklarczyk]{.person-name}
 
 [dszklarczyk@agh.edu.pl](mailto:dszklarczyk@agh.edu.pl)
 
@@ -109,7 +109,7 @@ Socjolog organizacji, adiunkt na Wydziale Humanistycznym AGH. Specjalizuje się 
 ![](assets/images/members/amichalska-sabal.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Antoniny Michalskiej-Sabal"}
 
 :::: {.profile-details}
-### Mgr [Antonina Michalska-Sabal]{.person-name}
+### mgr [Antonina Michalska-Sabal]{.person-name}
 
 [michalskasabal@agh.edu.pl](mailto:michalskasabal@agh.edu.pl)
 
@@ -129,7 +129,7 @@ Doktorantka Szkoły Doktorskiej AGH, socjolożka i badaczka społeczna. Jej zai
 ![](assets/images/members/kstawarz.webp){.profile-photo loading="lazy" decoding="async" fig-alt="Portret Krzysztofa Tomasza Stawarza"}
 
 :::: {.profile-details}
-### Mgr [Krzysztof Tomasz Stawarz]{.person-name}
+### mgr [Krzysztof Tomasz Stawarz]{.person-name}
 
 [stawarzk@outlook.com](mailto:stawarzk@outlook.com)
 

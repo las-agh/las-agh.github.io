@@ -30,5 +30,5 @@ We specialise in quantitative, computational, configurational and mixed methods 
 
 ---
 
-This repository contains the source code of the official bilingual website of the Social Analytics Lab (LAS/SAL), built by [Mgr Krzysztof Tomasz Stawarz](https://www.linkedin.com/in/stawarzkrzysztof/) with [Quarto 1.11.9](https://quarto.org/) on 12th December 2026 and hosted for free on [GitHub Pages](https://pages.github.com/).
+This repository contains the source code of the official bilingual website of the Social Analytics Lab (LAS/SAL), built by [mgr Krzysztof Tomasz Stawarz](https://www.linkedin.com/in/stawarzkrzysztof/) with [Quarto 1.11.9](https://quarto.org/) on 12th December 2026 and hosted for free on [GitHub Pages](https://pages.github.com/).
 %EOF
