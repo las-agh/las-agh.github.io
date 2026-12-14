@@ -23,12 +23,10 @@ We specialise in quantitative, computational, configurational and mixed methods 
 - [Contact and collaboration](https://las-agh.github.io/en/#contact)
 
 ## Official profiles
-
-- [AGH University of Krakow](https://www.agh.edu.pl/)
-- [Faculty of Humanities, AGH](https://wh.agh.edu.pl/)
-- [AGH Authors and Publications Database (BaDAP)](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spolecznej--social-analytics-lab-00623?language=pl)
-- [AGH Research Offer](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spolecznej--social-analytics-lab-00623/)
 - [LinkedIn](https://www.linkedin.com/company/las-agh/)
+- [Faculty of Humanities, AGH](https://wh.agh.edu.pl/nauka-i-badania/las-agh)
+- [AGH Authors and Publications Database (BaDAP)](https://badap.agh.edu.pl/autorzy/zespoly/laboratorium-analityki-spoecznej--social-analytics-lab-00623?limit=20&language=pl)
+- [AGH Research Offer](https://oferta-badawcza.agh.edu.pl/research-teams/laboratorium-analityki-spoecznej--social-analytics-lab-00623/)
 
 ---
 
