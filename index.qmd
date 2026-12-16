@@ -30,7 +30,7 @@ listing:
 ## O nas {#about}
 
 **Laboratorium Analityki Społecznej (LAS)**, po angielsku *Social Analytics Lab*, to grupa badawcza założona w 2026 roku, działająca przy [Katedrze Studiów nad Społeczeństwem i Technologią na Wydziale Humanistycznym AGH w Krakowie](https://wh.agh.edu.pl/wydzial/pracownicy-naukowi/katedra-studiow-nad-spoleczenstwem-i-technologia).
-Specjalizujemy się w stosowaniu ilościowych, obliczeniowych, konfiguracyjnych i mieszanych metod analizy danych społecznych. 
+Specjalizujemy się w stosowaniu ilościowych, konfiguracyjnych i mieszanych metod analizy danych społecznych. 
 Metody dobieramy, a często łączymy, zależnie od pytania badawczego. Jesteśmy otwarci na współpracę z badaczami z różnych tradycji metodologicznych, od konsultacji po wspólne projekty i publikacje.
 
 Realizujemy projekty naukowe i badawczo-analityczne dla Uczelni i podmiotów zewnętrznych. Współpracujemy z instytucjami publicznymi, organizacjami i jednostkami uniwersyteckimi. Chcemy dostarczać rzetelnej, transparentnej i powtarzalnej wiedzy opartej na danych oraz rozwijać analitykę społeczną jako obszar ekspertyzy Wydziału Humanistycznego AGH.
