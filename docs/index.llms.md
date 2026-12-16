@@ -124,7 +124,7 @@ Absolwent Wydziału Humanistycznego AGH, magister Informatyki Społecznej (specj
 [Wydział Humanistyczny AGH w Krakowie](https://wh.agh.edu.pl/)
 
 E-mail korespondencyjny:\
-<tomaslyk@agh.edu.pl>
+<lasagh@agh.edu.pl>
 
 ### Profile laboratorium
 

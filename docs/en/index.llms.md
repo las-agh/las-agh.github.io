@@ -123,7 +123,7 @@ A graduate of the Faculty of Humanities, AGH University of Krakow, with a master
 [Faculty of Humanities, AGH University of Krakow](https://wh.agh.edu.pl/)
 
 Contact email:\
-<tomaslyk@agh.edu.pl>
+<lasagh@agh.edu.pl>
 
 ### Lab profiles
 
